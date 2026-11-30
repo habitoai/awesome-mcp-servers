@@ -1048,6 +1048,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) - Hosted MCP server for researching company registrations, executives, court records, and financial data.
 - [VidWords](https://github.com/haljishi/vidwords-mcp) - Hosted YouTube MCP server for searching channel transcripts, reading captions, and analyzing video frames with timestamp citations.
 - [InfraNodus MCP Server](https://github.com/infranodus/mcp-server-infranodus) - Connects AI assistants to InfraNodus knowledge graphs, text-network analysis, and graph exploration tools.
+- [AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker) - Hosted, read-only MCP server for searching a CC BY 4.0 catalog of AI-enabled scientific discoveries, open research questions and vulnerabilities.
 
 - [Astronomy Oracle](https://github.com/gregario/astronomy-oracle) - Provides astronomical catalog data and observing-session visibility planning.
 - [Data Aggregator MCP](https://github.com/musharna/data-aggregator-mcp) - Searches and retrieves research data across archives, omics registries, and scholarly literature.
