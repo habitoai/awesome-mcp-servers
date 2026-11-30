@@ -360,7 +360,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [mcp-k8s](https://github.com/silenceper/mcp-k8s) - Discovers Kubernetes API resources, reads or changes cluster objects, and manages Helm workflows.
 - [MKP Kubernetes MCP](https://github.com/StacklokLabs/mkp) - Lists, reads, and applies Kubernetes resources and executes commands in pods through the Kubernetes API.
-- [NodeRings](https://noderings.com/mcp) - Official hosted MCP server for the NodeRings hosting marketplace: search plans, create and manage VMs, snapshots, DNS zones and records, and support tickets over Streamable HTTP with OAuth.
+- [NodeRings](https://noderings.com/mcp) - Official hosted MCP server for the NodeRings hosting marketplace: search plans, create and manage VMs, snapshots, DNS zones and records with GeoDNS routing, and support tickets over Streamable HTTP with OAuth.
 - [Qiniu MCP](https://github.com/qiniu/qiniu-mcp-server) - Connects to Qiniu storage, CDN, media processing, and live-streaming services through authenticated API tools.
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - Provides MCP tools for interacting with the Terraform ecosystem.
 - [Google Cloud CLI MCP Server](https://github.com/googleapis/gcloud-mcp/tree/main/packages/gcloud-mcp) - Exposes Google Cloud CLI operations to MCP clients.
