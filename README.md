@@ -64,6 +64,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Accessibility
 - [a11y-toolkit](https://github.com/kinti/a11y-toolkit) - Audits web accessibility, checks color contrast and keyboard behavior, and generates WCAG evidence reports.
+- [Arteon Tools](https://arteontools.com/ai-assistants) - Free hosted MCP server (no API key) that checks WCAG contrast and converts colors, plus unit conversion, word counts and readability scores.
 
 ### Aerospace and Space
 - [Orbit Sentinel MCP](https://github.com/viventine-space/orbit-sentinel-mcp) - Queries space regulatory filings and licensing data from FCC, ITU, UNOOSA, and FAA sources through the Orbit Sentinel API.
