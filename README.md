@@ -1075,6 +1075,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Discourse](https://github.com/AshDevFr/discourse-mcp-server) - Searches Discourse forum posts via the Model Context Protocol (MCP)
 - [DuckDuckGo MCP Search Server](https://github.com/zhsama/duckduckgo-mpc-server/) - Provides DuckDuckGo web search functionality via the Model Context Protocol
 - [DuckDuckGo MCP Server](https://github.com/nickclyde/duckduckgo-mcp-server) - A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing.
+- [EffectHub](https://effecthub.net/mcp) - Hosted, read-only MCP server (free, no auth) to search a catalog of 3,393 AI tools, read tool cards with pricing, Effect and Trust scores, list alternatives and compare tools.
 - [Elasticsearch MCP Server](https://github.com/cr7258/elasticsearch-mcp-server) - A Model Context Protocol (MCP) server implementation that provides Elasticsearch interaction.
 - [Everything Search Server](https://github.com/mamertofabian/mcp-everything-search) - Provides fast cross-platform file searching on Windows, macOS, and Linux
 - [Glean](https://github.com/longyi1207/glean-mcp-server) - Provides search and chatbot functionality via a Glean API-integrated MCP server
