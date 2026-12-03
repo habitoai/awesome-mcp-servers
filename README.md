@@ -434,6 +434,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Mailtrap MCP](https://github.com/mailtrap/mailtrap-mcp) - Official server for managing Mailtrap email delivery and testing workflows.
 
 - [iMessage MCP](https://github.com/wyattjoh/imessage-mcp) - Provides read-only access to the local macOS iMessage database.
+- [SendForMe](https://sendforme.co/?ref=awesome-mcp-habitoai) - Your AI agent writes the letter or you bring a PDF. We print it, mail it First-Class or Certified, and track it to the mailbox. Hosted remote MCP server; paid, $2.49 per letter.
 
 ### Container Registries
 
