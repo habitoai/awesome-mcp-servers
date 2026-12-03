@@ -974,7 +974,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Networking
 
-- [Coronium Proxy MCP](https://github.com/coroniumio/coronium-proxy-mcp) - Manages dedicated 4G/5G mobile proxy lines: owned proxies with HTTP/SOCKS5 settings, health tests, IP rotation, replacement, live plans and stock, and support tickets; purchases stay off unless enabled.
+- [Coronium Proxy MCP](https://github.com/coroniumio/coronium-proxy-mcp) - Manages dedicated 4G/5G mobile proxy lines: owned proxies with HTTP/SOCKS5 settings, health tests, IP rotation, replacement, live plans and stock, and support tickets; purchases stay off unless enabled, and accounts are funded by card, crypto, Stripe MPP or x402 USDC on Base through the REST API.
 - [Hetzner DNS MCP](https://github.com/ni-c/hetzner-dns-mcp) - Inspects and manages Hetzner Cloud DNS zones and record sets, with a read-only mode and confirmed writes.
 - [Junos MCP Server](https://github.com/Juniper/junos-mcp-server) - Connects MCP clients to Juniper devices for Junos configuration and operational commands.
 - [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server) - Retrieves network inventory and related data from NetBox through a read-only MCP server.
