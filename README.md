@@ -312,6 +312,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [kintone MCP Server (official)](https://github.com/kintone/mcp-server) - Official server for working with kintone apps and records through MCP tools.
 - [Taskade Workspace MCP](https://github.com/Taskade/mcp) - Official workspace server with tools for projects, tasks, agents, webhooks, knowledge bases, templates, and media.
+- [MimikFlow](https://mimikflow.com/features/mcp) - Hosted MCP server (Streamable HTTP, OAuth 2.1) to work sales leads: dated buying signals, post engagers and profile visitors, multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings.
 
 ### CAD and Design
 
