@@ -952,6 +952,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP Proxy for AWS](https://github.com/aws/mcp-proxy-for-aws) - Client-side proxy and library for connecting AI applications and agent frameworks to MCP servers hosted on AWS.
 
 - [Elicitly](https://github.com/elicitly/elicitly) - Provides a local human-in-the-loop elicitation server for agent questions and approvals.
+- [MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency security and reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension auditing MCP configs and AI agent rules (`AGENTS.md`, `.cursorrules`) against 16 rules with `--fix` auto-remediation.
 - [MCP Hangar](https://github.com/mcp-hangar/mcp-hangar) - Applies policy to MCP server fleets and provides attributable audit and SIEM export.
 - [MCP Triage](https://github.com/neufagents/mcp-triage) - Scans MCP client configurations and offers cautious fixes, with dry-run enabled by default.
 - [Reloaderoo](https://github.com/cameroncooke/reloaderoo) - Proxies MCP tools, resources, and prompts while allowing a child server to restart without reconnecting the client; includes CLI inspection commands.
