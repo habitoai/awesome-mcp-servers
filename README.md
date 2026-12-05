@@ -1089,6 +1089,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Scholarly](https://github.com/adityak74/mcp-scholarly) - A MCP server to search for accurate academic articles.
 - [SearXNG MCP](https://github.com/ihor-sokoliuk/mcp-searxng) - Provides web search functionality via the SearXNG API using the Model Context Protocol
 - [SearxNG MCP Server](https://github.com/SecretiveShell/MCP-searxng) - MCP server for connecting agentic systems to search systems via searXNG
+- [Scaff Search](https://search.scaff.dev) - Free web search API and MCP server for AI agents. No API key required. Provides web, news, and image search with a hosted Streamable HTTP MCP endpoint at `https://search.scaff.dev/mcp`.
 - [Tavily MCP Server](https://github.com/kshern/mcp-tavily.git) - Provides advanced search and content extraction via the Tavily API, using the Model Context Protocol (MCP)
 - [Tavily search](https://github.com/RamXX/mcp-tavily) - An MCP server for Tavily's search API
 - [Tavily Search Server](https://github.com/Tomatio13/mcp-server-tavily) - Provides AI-powered search results, including text, URIs, and titles, via the Tavily API
@@ -1474,16 +1475,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
