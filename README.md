@@ -1271,8 +1271,9 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Web Scraping
 
-- [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Search, scrape, crawl, and map websites, and return structured data from page content through Firecrawl's API.
 - [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) - Provides public web search, page scraping, structured data extraction, and browser automation tools.
+- [CraftCamp Apify Web Intelligence MCP Servers](https://github.com/CraftCamp1/apify-mcp-servers) - Five hosted Streamable HTTP MCP servers on Apify (plus zero-dependency Node.js stdio bridge) for multi-ATS career jobs, domain contact and DNS email hygiene enrichment, Shopify store analytics, technical SEO and `llms.txt` audits, and iOS/Android app store intelligence.
+- [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Search, scrape, crawl, and map websites, and return structured data from page content through Firecrawl's API.
 - [Olostep MCP](https://github.com/olostep/olostep-mcp-server) - Searches the web, scrapes pages, crawls sites, maps URLs, and runs batch extraction through the Olostep API.
 - [Supadata MCP](https://github.com/supadata-ai/mcp) - Retrieves video transcripts and media metadata, scrapes or crawls websites, and extracts structured content through the Supadata API.
 
