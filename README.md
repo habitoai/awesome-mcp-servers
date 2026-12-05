@@ -1243,6 +1243,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [12306 MCP](https://github.com/Joooook/12306-mcp) - Searches and filters China Railway 12306 train ticket information, including transfer routes.
 
 - [Chelaile Transit MCP](https://github.com/PeanutSplash/chelaile-mcp) - Provides real-time Chinese bus and metro arrivals, stops, search, and route planning.
+- [Weeple Logistics Tools](https://github.com/peeyushx/weeple-mcp) - Hosted MCP server with 217 logistics calculators (CFT, CBM, freight, customs duty), India pincode search and transport quote links. Remote, no auth.
 
 ### Version Control
 
