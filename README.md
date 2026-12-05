@@ -931,6 +931,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Imagician](https://github.com/flowy11/imagician) - Edits local images with resizing, cropping, format conversion, compression, rotation, flipping, metadata inspection, and batch resizing.
 - [Klaket](https://github.com/huseyinstif/klaket) - Turns video files or URLs into timestamped, structured data for LLM workflows.
 - [Kokoro TTS MCP Server](https://github.com/mberg/kokoro-tts-mcp) - Generates MP3 speech using the Kokoro text-to-speech model.
+- [NukeBG](https://nukebg.com/mcp-server) - Official hosted MCP server that removes image backgrounds, erases objects by description, and upscales images 2x/4x, with transparent PNG/WebP or marketplace-ready white output.
 - [Oh My Cassette](https://github.com/Cassette-Editor/oh-my-cassette) - MCP-assisted video editing for turning raw clips into a finished cut.
 - [Sayglyph](https://github.com/DamienDrash/sayglyph) - Local dictation tools from the Sayglyph app: transcribes audio files with Whisper, cleans up text with a local LLM, and manages dictionary and snippets; offline, with no microphone or typing tools.
 - [Slideshot](https://github.com/06ketan/slideshot) - Converts HTML slides and carousels into PNG, WebP, PDF, or PPTX.
