@@ -810,6 +810,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [BizHawk MCP](https://github.com/dmang-dev/mcp-bizhawk) - Connects AI clients to the BizHawk multi-system emulator and its tools.
 - [CozyVTT MCP](https://github.com/yanjingzhaisun/cozyvtt-mcp) - Bridges MCP clients to self-hosted CozyVTT campaigns, chat, and dice rolls.
+- [threenative-asset-mcp](https://github.com/ThreeNativeHQ/threenative-asset-mcp) - Searches, inspects, and downloads game-ready 3D models, textures, HDRIs, animations, and audio; converts owned Unreal/Fab and Unity packs to GLB. Experimental.
 
 ### Healthcare
 
