@@ -1011,6 +1011,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [CKAN MCP Server](https://github.com/ondata/ckan-mcp-server) - Searches CKAN portals for datasets and metadata, explores organizations and tags, and queries DataStore tables.
 - [Colombian Legislation MCP](https://github.com/Angelthebestone/Normativa-colombiana-MCP) - Searches Colombian legislation and case law across official sources.
 - [U.S. Government Open Data MCP](https://github.com/lzinga/us-gov-open-data-mcp) - Queries 40+ U.S. government and international data APIs across economic, legislative, health, environmental, and spending domains with 300+ tools.
+- [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) - Hosted remote MCP server for read-only US government and SEC data: SAM.gov contracts, USAspending awards, Grants.gov, House STOCK Act trades, lobbying filings and SEC EDGAR filings, with OAuth or an API key and a free tier.
 - [Luxembourg MCP](https://github.com/amirdaraee/luxembourg-mcp) - Provides MCP access to Luxembourg public datasets from government data systems.
 
 ### Project Management
