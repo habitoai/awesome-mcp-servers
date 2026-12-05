@@ -1010,6 +1010,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [CalDAV MCP](https://github.com/dominik1001/caldav-mcp) - Lists calendars and manages calendar events and tasks on authenticated CalDAV servers.
 - [ExcelMCP](https://github.com/haris-musa/excel-mcp-server) - Reads and writes Microsoft Excel workbooks through MCP.
 - [Microsoft 365 MCP Server](https://github.com/Softeria/ms-365-mcp-server) - Connects MCP clients to Microsoft 365 and Office services through Microsoft Graph, with a read-only mode.
+- [forms.](https://github.com/benjammartin/formsdot-mcp) - Remote Streamable HTTP server (no auth) at `https://app.formsdot.com/mcp` that fills official U.S. government PDFs (W-9, W-4, 1040, DS-82, 4868, 8821, 8822, SS-4, W-7, AR-11) from a chat and returns a private review link; preview is free, $4.90 per downloaded form.
 - [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) - Connects AI clients to Gmail, Calendar, Drive, Docs, Sheets, and other Google Workspace services.
 - [Paperless-NGX MCP](https://github.com/baruchiro/paperless-mcp) - Searches and manages Paperless-NGX documents, tags, correspondents, document types, notes, and custom fields through its API.
 - [Scan MCP](https://github.com/jacksenechal/scan-mcp) - Discovers scanners, starts and monitors scan jobs, and produces multipage TIFF documents and per-job capture artifacts.
