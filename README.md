@@ -1103,6 +1103,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Scholarly](https://github.com/adityak74/mcp-scholarly) - A MCP server to search for accurate academic articles.
 - [SearXNG MCP](https://github.com/ihor-sokoliuk/mcp-searxng) - Provides web search functionality via the SearXNG API using the Model Context Protocol
 - [SearxNG MCP Server](https://github.com/SecretiveShell/MCP-searxng) - MCP server for connecting agentic systems to search systems via searXNG
+- [SitePatent](https://sitepatent.com/mcp) - Searches a screened directory of startups, SaaS products and tools, with product profiles, alternatives, categories and trending lists. Hosted Streamable HTTP endpoint at `https://sitepatent.com/api/mcp`, read-only, no account or API key.
 - [Tavily MCP Server](https://github.com/kshern/mcp-tavily.git) - Provides advanced search and content extraction via the Tavily API, using the Model Context Protocol (MCP)
 - [Tavily search](https://github.com/RamXX/mcp-tavily) - An MCP server for Tavily's search API
 - [Tavily Search Server](https://github.com/Tomatio13/mcp-server-tavily) - Provides AI-powered search results, including text, URIs, and titles, via the Tavily API
