@@ -879,6 +879,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [xCOMET MCP Server](https://github.com/shuji-bonji/xcomet-mcp-server) - Evaluates translation quality with explainable xCOMET scores.
 
 ### Legal
+- [404ME](https://github.com/DamienDrash/404me) - Local stdio server (Rust, alpha) for drafting GDPR objection and erasure requests to data brokers and people-search sites, tracking deadlines and preparing complaints to data protection authorities; no tool sends, deletes or gives legal assessments.
 - [Australian Law MCP](https://github.com/ChangkeunJ/australian-law-mcp) - Searches Australian federal legislation, retrieves current or historical provisions, checks citations, and compares legislative versions.
 - [CanLII MCP](https://github.com/Vaquill-AI/canlii-mcp) - Browses Canadian court decisions and legislation metadata and retrieves citation relationships; requires a CanLII API key.
 - [Fonciq](https://github.com/fonciq-dev/fonciq-mcp) - Connecteur MCP indépendant pour consulter le Registre foncier du Québec (index des immeubles, lots, documents) depuis votre assistant IA. / Independent MCP connector for Québec land registry lookups from your AI assistant.
