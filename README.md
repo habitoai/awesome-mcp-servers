@@ -682,6 +682,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [AntV Chart MCP Server](https://github.com/antvis/mcp-server-chart) - Generates charts and visualizations with AntV chart libraries.
 - [Charted](https://github.com/marzukia/charted) - Creates charts from structured data or CSV as SVG, HTML, or PNG through MCP tools.
 - [Draw.io MCP Server](https://github.com/lgazo/drawio-mcp-server) - Creates and edits diagrams in Draw.io through an MCP server.
+- [drawchi](https://github.com/yuseferi/drawchi) - Creates and edits Excalidraw diagrams in local folders or GitHub repositories through MCP, keeping them editable in Excalidraw.
 - [ECharts MCP](https://github.com/hustcc/mcp-echarts) - Generates ECharts visualizations and validates chart configurations through chart-specific MCP tools.
 - [Excalidraw Architect MCP](https://github.com/BV-Venky/excalidraw-architect-mcp) - Creates and modifies Excalidraw diagrams, converts Mermaid syntax, and exports diagrams as SVG or PNG.
 - [Mermaid Project MCP](https://github.com/GittyBurstein/mermaid-mcp-server) - Generates Mermaid diagrams from local projects or GitHub repositories and renders them through Kroki.
