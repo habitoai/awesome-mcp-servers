@@ -943,6 +943,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP Triage](https://github.com/neufagents/mcp-triage) - Scans MCP client configurations and offers cautious fixes, with dry-run enabled by default.
 - [Reloaderoo](https://github.com/cameroncooke/reloaderoo) - Proxies MCP tools, resources, and prompts while allowing a child server to restart without reconnecting the client; includes CLI inspection commands.
 - [ToolHive](https://github.com/stacklok/toolhive) - Runs MCP servers in isolated containers and can aggregate backend tools into virtual MCP servers, with local and Kubernetes runtimes.
+- [Universal MCP](https://github.com/LancasterAgentic/universalmcp) - Free remote Streamable HTTP MCP gateway (`https://api.universalmcp.app/mcp`) connecting Claude, ChatGPT, Gemini, Cursor, and VS Code to 167,000+ business software tools via OAuth 2.1 with read-only defaults, per-user permissions, and zero stored business records.
 
 ### Monitoring
 
