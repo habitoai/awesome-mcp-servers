@@ -582,6 +582,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Package Registry MCP](https://github.com/Artmann/package-registry-mcp) - Searches package registries, retrieves package versions and metadata, and queries GitHub Security Advisories across multiple language ecosystems.
 - [Ref MCP](https://github.com/ref-tools/ref-tools-mcp) - Searches technical documentation and retrieves linked pages as Markdown through the Ref API; requires a Ref API key.
 - [Semgrep](https://github.com/semgrep/mcp) - [beta] Use Semgrep in LLMs using MCP framework
+- [StormEval](https://github.com/marginsystems/stormeval-bench) - Open AI code review benchmark to fetch benchmark PR tracks, inspect published leaderboard scores, and submit tool reviews for free sponsored GPT-5.2 judging via hosted Streamable HTTP or local `uvx` stdio.
 - [Stripe](https://github.com/stripe/agent-toolkit) - Python and TypeScript library for integrating the Stripe API into agentic workflows
 - [UnifAI](https://github.com/unifai-network/unifai-mcp-server) - Simplifies multi-chain protocol (MCP) client development with TypeScript and Python SDKs
 - [VeyraX](https://github.com/VeyraX/veyrax-mcp) - Unifies access to tools across MCP-compatible environments like Claude and VS Code, eliminating multiple authentications
