@@ -932,6 +932,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Audiobookshelf MCP](https://github.com/ni-c/audiobookshelf-mcp) - Lets agents browse a self-hosted Audiobookshelf library and listening history.
 - [AutoEQ MCP](https://github.com/verIdyia/autoeq-mcp) - Searches the AutoEQ headphone and IEM database for equalization settings.
+- [ClipSwarm](https://github.com/marginsystems/clipswarm-mcp) - Turns YouTube, Kick, and Twitch streams into captioned vertical shorts, edits clips with an AI clip editor, schedules social posts, and shares public watch links; hosted Streamable HTTP endpoint with OAuth 2.1 (`https://clipswarm.ai/v1/mcp`) or local `npx -y clipswarm-mcp`; requires a ClipSwarm account.
 - [FableCut](https://github.com/ronak-create/FableCut) - Lets AI agents edit browser-based video projects through an editable timeline.
 - [ImageSorcery MCP](https://github.com/sunriseapps/imagesorcery-mcp) - Provides local image-processing tools for MCP clients.
 - [Imagician](https://github.com/flowy11/imagician) - Edits local images with resizing, cropping, format conversion, compression, rotation, flipping, metadata inspection, and batch resizing.
