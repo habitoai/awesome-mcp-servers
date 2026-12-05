@@ -87,6 +87,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [gotoHuman](https://github.com/gotohuman/gotohuman-mcp-server) - Facilitates human review of AI-generated content and automated actions via asynchronous webhooks
 - [IBM wxflows](https://github.com/IBM/wxflows/tree/main/examples/mcp/javascript) - Examples and tutorials for building AI applications with watsonx.ai Flows Engine
 - [Inkeep](https://github.com/inkeep/mcp-server-python) - Provides a Retrieval Augmented Generation (RAG) server for accessing product documentation via the Model Context Protocol (MCP)
+- [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) - Lists model prices, generates text and media, polls tasks, and reads API-key usage through Kunavo; generation uses prepaid credits.
 - [Langfuse MCP Server](https://github.com/langfuse/mcp-server-langfuse) - Model Context Protocol (MCP) Server for Langfuse Prompt Management. This server allows you to access and manage your Langfuse prompts through the Model Context Protocol.
 - [Lingo.dev](https://github.com/lingodotdev/lingo.dev/blob/main/mcp.md) - ⚡️ AI localization toolkit for web & mobile. Translate instantly from CI/CD, using the best LLM models.
 - [Magic Hour](https://magichour.ai) - Official [hosted MCP server](https://github.com/magichourhq/magic-hour-mcp) for AI video, image, and audio generation and editing
