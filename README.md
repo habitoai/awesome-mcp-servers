@@ -1137,6 +1137,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Descope](https://github.com/descope-sample-apps/descope-mcp-server) - Provides a server interface for interacting with Descope's Management APIs to search and retrieve project information
 - [DNStwist MCP Server](https://github.com/BurtTheCoder/mcp-dnstwist) - MCP server for dnstwist, a powerful DNS fuzzing tool that helps detect typosquatting, phishing, and corporate espionage.
 - [DomScan](https://github.com/estevecastells/domscan-mcp) - MCP server for domain intelligence: availability, DNS, WHOIS/RDAP, SSL, subdomains, valuation, email security and typosquatting/brand protection.
+- [Ironheights MCP](https://github.com/Frank-Masciopinto/ironheights) - Built into the Ironheights CLI (`ironheights mcp`, npm `ironheights`); `check_skill` returns an allow/blocked verdict on an agent skill folder or ClawHub skill before install, and `tool_manifest_check` pins MCP tool descriptions to catch drift. Local, rule-based, Apache-2.0.
 - [Maigret MCP Server](https://github.com/BurtTheCoder/mcp-maigret) - MCP server for maigret, a powerful OSINT tool that collects user account information from various public sources.
 - [MCP Audit](https://github.com/P4ST4S/mcp-audit) - Transparent stdio and HTTP proxy for MCP traffic that records signed audit logs, redacts payloads, and applies configurable tool policies and rate limits.
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manage / Proxy / Secure your MCP Servers
