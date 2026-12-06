@@ -940,6 +940,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Oh My Cassette](https://github.com/Cassette-Editor/oh-my-cassette) - MCP-assisted video editing for turning raw clips into a finished cut.
 - [Sayglyph](https://github.com/DamienDrash/sayglyph) - Local dictation tools from the Sayglyph app: transcribes audio files with Whisper, cleans up text with a local LLM, and manages dictionary and snippets; offline, with no microphone or typing tools.
 - [Slideshot](https://github.com/06ketan/slideshot) - Converts HTML slides and carousels into PNG, WebP, PDF, or PPTX.
+- [MartLLM MCP](https://martllm.com/docs/mcp) - Hosted Streamable HTTP server that generates and edits images and starts video and music jobs on paid MartLLM models, with price quotes, a balance check and a `max_cost` cap per call.
 - [VideoGen MCP](https://github.com/video-gen/videogen-mcp) - Generate, edit, caption, and export videos and media through stdio or hosted HTTP; [setup and documentation](https://videogen.io/videogen-mcp).
 - [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 
