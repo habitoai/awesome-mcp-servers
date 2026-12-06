@@ -1192,6 +1192,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Posthive](https://github.com/AstaBlackClove/posthive) - Self-hosted social media scheduling and publishing with MCP tools for managing posts.
 - [Velog MCP](https://github.com/milcho0604/velog-mcp) - Reads, drafts, publishes, and backs up Velog articles.
 - [Wenyan MCP Server](https://github.com/caol64/wenyan-mcp) - Formats Markdown and prepares content for publication to WeChat and other supported platforms.
+- [Viewlify](https://github.com/benjaminb10/viewlify-mcp) - Hosted MCP server for public TikTok data: videos that beat their creator's usual views (the outlier multiple), plus trending videos, hashtags and sounds by niche. Free preview without a key.
 
 ### Sports and Fitness
 
