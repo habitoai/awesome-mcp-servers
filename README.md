@@ -267,6 +267,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Placid.app](https://github.com/felores/placid-mcp-server) - Generate image and video creatives using Placid.app templates in MCP compatible hosts
 - [Rijksmuseum MCP](https://github.com/r-huijts/rijksmuseum-mcp) - Rijksmuseum MCP integration for artwork exploration and analysis
 - [ScoreLook](https://scorelook.fr/scorelook-mcp) - French AI styling atelier (Capucine): complete sourced outfits, piece hubs, shopping criteria and weather-aware looks. Remote MCP at https://scorelook.fr/mcp (no auth, read-only).
+- [VibeProductions](https://vibeproductions.app/mcp) - Official remote MCP server that turns a one-line premise into a finished vertical AI drama episode: script, consistent cast, sets, storyboard, video, voices and captions. Endpoint: `https://vibeproductions.app/api/mcp` (Bearer API key). [Repo](https://github.com/augustin-v/vibeproductions-mcp)
 - [VideoOverlayKit](https://github.com/alichherawalla/video-overlay-kit) - Local MCP server for rendering animated b-roll overlays for short-form and landscape videos.
 - [ElevenLabs (hosted MCP)](https://elevenlabs.io/docs/agents-platform/operate/hosted-mcp) - Official OAuth-hosted MCP server for speech generation and audio processing. Endpoint: `https://api.elevenlabs.io/v1/mcp`.
 
