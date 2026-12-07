@@ -782,6 +782,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Ulule](https://developers.ulule.com/docs/mcp) - OAuth 2.1 MCP server for crowdfunding workflows: create or update proposals, edit project titles and descriptions, and draft news updates.
 
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) - Provides trading, portfolio, and market data tools for Alpaca accounts.
+- [TokenRadar](https://github.com/xgbtxy/tokenradar) - Zero-dependency AI API FinOps and LLM cost observatory MCP server (Official MCP Registry `io.github.xgbtxy/tokenradar` v2.1.3) for 80/20 hybrid model routing, pricing floor redlines, and BSC/TON payment verification.
 
 - [QuickBooks Online MCP Server](https://github.com/intuit/quickbooks-online-mcp-server) - Exposes QuickBooks Online accounting operations and financial reports through MCP.
 - [Alpha Vantage MCP Server](https://github.com/alphavantage/alpha_vantage_mcp) - Provides financial market data tools through Alpha Vantage APIs.
@@ -1168,6 +1169,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Auth0 MCP Server](https://github.com/auth0/auth0-mcp-server) - Manages Auth0 tenants, users, applications, and related identity resources.
 - [Caido MCP Server](https://github.com/c0tton-fluff/caido-mcp-server) - Inspects and analyzes Caido HTTP traffic and security findings through MCP.
 - [radare2 MCP Server](https://github.com/radareorg/radare2-mcp) - Exposes radare2 analysis tools for inspecting binaries and reverse engineering.
+- [TON Omniston AI Guard](https://github.com/xgbtxy/ton-omniston-ai-guard) - Zero-dependency TON DeFi pre-signature security and cross-aggregator quote guard MCP server (Official MCP Registry `io.github.xgbtxy/ton-omniston-ai-guard` v1.1.1) screening STON.fi / Omniston and swap.coffee routes, Jetton mint/admin risks, and SHA-256 audit receipts.
 - [AWS CloudTrail MCP Server](https://github.com/awslabs/mcp/tree/main/src/cloudtrail-mcp-server) - Searches AWS account activity and CloudTrail Lake events for auditing and troubleshooting.
 - [Hex-Rays IDA MCP Server](https://github.com/HexRaysSA/ida-mcp) - Exposes IDA databases and reverse-engineering tools through the IDA Pro plugin.
 - [Infisical MCP Server](https://github.com/Infisical/infisical-mcp-server) - Accesses Infisical projects, environments, and secrets, with optional tool allowlisting and secret-value masking.
