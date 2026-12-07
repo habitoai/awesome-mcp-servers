@@ -310,6 +310,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [ERPNext MCP Server](https://github.com/rakeshgangwar/erpnext-mcp-server) - Queries and manages ERPNext documents, reports, and whitelisted methods.
 - [Eventtia MCP Server (official)](https://github.com/Eventtia/connect-mcp-server) - Manages events, attendees, registrations, agendas, check-ins and payments on Eventtia through a hosted remote server with OAuth sign-in.
 - [Kontent.ai MCP](https://github.com/kontent-ai/mcp-server) - Creates and manages Kontent.ai content items, content types, languages, taxonomies, and publishing workflows.
+- [miow](https://miow.me/docs/agents) - Hosted MCP server that builds and edits small-business websites and wikis as data: create a site, write its pages, move an existing Squarespace, Wix or MediaWiki site in, and hand the owner a claim link. Endpoint: `https://miow.me/mcp`.
 - [Odoo MCP Server](https://github.com/ivnvxd/mcp-server-odoo) - Connects AI assistants to Odoo ERP records for search, retrieval, and data management.
 
 - [kintone MCP Server (official)](https://github.com/kintone/mcp-server) - Official server for working with kintone apps and records through MCP tools.
@@ -748,6 +749,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Base Free USDC Transfer](https://github.com/magnetai/mcp-free-usdc-transfer) - MCP (Model Context Protocol) server - free usdc transfer powered by Coinbase CDP
 - [Bitcoin MCP Server](https://github.com/AbdelStark/bitcoin-mcp) - Bitcoin & Lightning Network MCP Server.
 - [BSC-MCP Server](https://github.com/TermiX-official/bsc-mcp) - Executes Binance Smart Chain transactions, including BNB and BEP-20 token transfers, via the Model Context Protocol
+- [Caper](https://caper.network/AGENTS.md) - Hosted MCP server for Caper, perpetual funding and governance for on-chain organizations on Radix: read a reference wiki on DAO governance and DeSci, and launch, trade and vote in a caper on Radix's test network. Reading needs no account or key. Endpoint: `https://caper.network/api/mcp`.
 - [Claude Crypto Trader](https://github.com/SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop.git) - Provides real-time cryptocurrency market data and historical charts via the CoinGecko API for Claude Desktop
 - [Claude YFinance Trader](https://github.com/SaintDoresh/YFinance-Trader-MCP-ClaudeDesktop.git) - Provides real-time stock data, company information, and trading capabilities within Claude Desktop
 - [CoinCap Data Server](https://github.com/QuantGeekDev/coincap-mcp) - A coincap mcp server to access crypto data from coincap API
@@ -820,6 +822,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Healthcare
 
+- [AcuiQ](https://acuiq.com/AGENTS.md) - Hosted MCP server, no account or key, that matches a symptom to the acupuncture points and herbal protocols published sources report for it, each row with its source, the kind of source and a caveat. Endpoint: `https://acuiq.com/api/mcp`.
 - [Apple Health MCP](https://github.com/the-momentum/apple-health-mcp-server) - Imports and queries exported Apple Health records using DuckDB, ClickHouse, or Elasticsearch.
 - [CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp) - Remote OAuth MCP server for tracking symptoms, mood, medications, and wellness check-ins.
 - [FHIR MCP](https://github.com/the-momentum/fhir-mcp-server) - Queries FHIR healthcare resources, including patients, conditions, encounters, and observations, through a configured FHIR server.
@@ -862,6 +865,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Obsidian Markdown Notes](https://github.com/calclavia/mcp-obsidian) - A connector for Claude Desktop to read and search an Obsidian vault.
 - [Open Index](https://github.com/DrDroidLab/open-index) - Structured context graph for domain-specific agents with hybrid search and validated read/write MCP tools.
 - [PIF](https://github.com/hungryrobot1/MCP-PIF) - A MCP implementation of the personal intelligence framework (PIF)
+- [RADIX Wiki](https://radix.wiki/contents/resources/mcp-server) - Hosted MCP server, no account or key, to search and read the community wiki for Radix DLT: the protocol, Scrypto and the projects built on it. Endpoint: `https://radix.wiki/api/mcp`.
 - [XMind](https://github.com/apeyroux/mcp-xmind) - Analyzes and queries XMind mind maps, enabling smart searches, task management, and multi-file analysis
 - [ContextStream](https://github.com/contextstream/mcp-server) - Persistent project memory and semantic code search across connected repositories, documents, and conversations.
 - [Memxus](https://github.com/gpitrella/memxus-remote-mcp) - Remote persistent memory MCP server that carries context across coding agents and can connect GitHub and Notion sources.
