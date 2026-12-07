@@ -782,7 +782,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Ulule](https://developers.ulule.com/docs/mcp) - OAuth 2.1 MCP server for crowdfunding workflows: create or update proposals, edit project titles and descriptions, and draft news updates.
 
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) - Provides trading, portfolio, and market data tools for Alpaca accounts.
-- [TokenRadar](https://github.com/xgbtxy/tokenradar) - Zero-dependency AI API FinOps and LLM cost observatory MCP server (Official MCP Registry `io.github.xgbtxy/tokenradar` v2.1.3) for 80/20 hybrid model routing, pricing floor redlines, and BSC/TON payment verification.
+- [TokenRadar](https://github.com/xgbtxy/tokenradar) - Zero-dependency AI API FinOps and LLM cost observatory MCP server (Official MCP Registry `io.github.xgbtxy/tokenradar` v2.1.3) exposing 3 read-only MCP tools (`estimate_llm_cost`, `check_ai_floor_redline`, `list_official_free_credits`) for 12-model cost estimation, 80/20 hybrid routing, pricing floor redlines, and official free-credit anchors.
 
 - [QuickBooks Online MCP Server](https://github.com/intuit/quickbooks-online-mcp-server) - Exposes QuickBooks Online accounting operations and financial reports through MCP.
 - [Alpha Vantage MCP Server](https://github.com/alphavantage/alpha_vantage_mcp) - Provides financial market data tools through Alpha Vantage APIs.
