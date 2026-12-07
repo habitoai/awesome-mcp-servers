@@ -807,6 +807,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [LiteMCP](https://github.com/wong2/litemcp) - A TypeScript framework for building MCP servers elegantly
 - [MCP Unity](https://github.com/CoderGamester/mcp-unity) - MCP Server to integrate Unity Editor game engine with different AI Model clients (e.g. Claude Desktop, Windsurf, Cursor)
 - [ObsidianMCP](https://github.com/StevenStavrakis/obsidian-mcp) - A simple MCP server for Obsidian
+- [Open Web Arcade](https://github.com/marginsystems/openwebarcade-mcp) - Publishes a browser (HTML5) game to Open Web Arcade from an agent: submits the listing, uploads the zip build and cover, checks review status, ships new versions and edits the listing, hosted at `https://openwebarcade.com/mcp` with no sign-in.
 - [Open-Sourced MCP Servers Directory](https://github.com/chatmcp/mcp-directory) - directory for Awesome MCP Servers
 - [OpenDota](https://github.com/asusevski/opendota-mcp-server) - Provides real-time Dota 2 statistics and match data via a Model Context Protocol server
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) - Sports odds, player props, public event discovery, and account usage through a Python stdio server; account data tools use each user's own API key and allowances.
