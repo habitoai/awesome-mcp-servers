@@ -820,6 +820,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Healthcare
 
+- [AcuiQ](https://acuiq.com/AGENTS.md) - Hosted MCP server, no account or key, that matches a symptom to the acupuncture points and herbal protocols published sources report for it, each row with its source, the kind of source and a caveat. Endpoint: `https://acuiq.com/api/mcp`.
 - [Apple Health MCP](https://github.com/the-momentum/apple-health-mcp-server) - Imports and queries exported Apple Health records using DuckDB, ClickHouse, or Elasticsearch.
 - [CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp) - Remote OAuth MCP server for tracking symptoms, mood, medications, and wellness check-ins.
 - [FHIR MCP](https://github.com/the-momentum/fhir-mcp-server) - Queries FHIR healthcare resources, including patients, conditions, encounters, and observations, through a configured FHIR server.
