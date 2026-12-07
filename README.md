@@ -1233,6 +1233,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Macuse](https://macuse.app) - Complete MCP server for macOS with native app integrations (Calendar, Mail, Notes, Reminders, Messages) and UI automation capabilities. Works with Claude Desktop, Cursor, and Raycast.
 - [SimControl](https://github.com/JoshuaRileyDev/simulator-mcp-server) - Programmatically controls iOS simulators, enabling actions like booting, installing apps, and launching them
 - [SwiftMCPGUI](https://github.com/NakaokaRei/swift-mcp-gui.git) - Programmatically controls macOS mouse and keyboard via the Model Context Protocol (MCP)
+- [Tarmac](https://github.com/ACCSCI/Tarmac) - Agent-first multi-device control plane whose standard stdio MCP server exposes 14 tools for fleet inspection, service deployment and logs, secret injection, remote command execution, and scheduled tasks.
 - [TaskWarrior MCP](https://github.com/awwaiid/mcp-server-taskwarrior) - MCP Server for TaskWarrior!
 - [TermCtrlMCP](https://github.com/GongRzhe/terminal-controller-mcp) - A Model Context Protocol (MCP) server that enables secure terminal command execution, directory navigation, and file system operations through a standardized interface.
 - [Terraform MCP](https://github.com/nwiizo/tfmcp) - 🌍 Terraform Model Context Protocol (MCP) Tool - An experimental CLI tool that enables AI assistants to manage and operate Terraform environments. Supports reading Terraform configurations, analyzing plans, applying configurations, and managing state with Claude Desktop integration. ⚡️
