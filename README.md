@@ -313,6 +313,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Odoo MCP Server](https://github.com/ivnvxd/mcp-server-odoo) - Connects AI assistants to Odoo ERP records for search, retrieval, and data management.
 
 - [kintone MCP Server (official)](https://github.com/kintone/mcp-server) - Official server for working with kintone apps and records through MCP tools.
+- [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Read German public tenders and available evidence for your SovSales Radar profile. Hosted read-only Streamable HTTP server (`https://api.sovereignsalesswarm.de/mcp`) with OAuth 2.1 sign-in; Official MCP Registry `de.sovereignsalesswarm/sovsales-radar`.
 - [Taskade Workspace MCP](https://github.com/Taskade/mcp) - Official workspace server with tools for projects, tasks, agents, webhooks, knowledge bases, templates, and media.
 
 ### CAD and Design
