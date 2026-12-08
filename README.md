@@ -197,7 +197,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Notion MCP Server](https://github.com/suekou/mcp-notion-server) - Enables Claude to interact with Notion workspaces via the Notion API
 - [Oat++ MCP](https://github.com/oatpp/oatpp-mcp) - Anthropic's Model Context Protocol implementation for Oat++
 - [OneNote](https://github.com/rajvirtual/MCP-Servers/tree/master/onenote) - A Model Context Protocol (MCP) server that provides AI assistants with access to Microsoft OneNote. This server enables AI models to read from and write to OneNote notebooks, sections, and pages.
-- [OpenAny](https://github.com/openanysi/openany-mcp) - The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs; pay per use, no subscriptions. Hosted MCP server: https://mcp.openany.si/ (no key needed to connect).
+- [OpenAny](https://github.com/siopenany/openany-mcp) - The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs; pay per use, no subscriptions. Hosted MCP server: https://mcp.openany.si/ (no key needed to connect).
 - [OpenAI MCP Assistant](https://github.com/andybrandt/mcp-simple-openai-assistant) - MCP server that gives Claude ability to use OpenAI's GPTs assistants
 - [OpenAI WebSearch MCP](https://github.com/ConechoAI/openai-websearch-mcp) - openai websearch tool as mcp server
 - [OpenAI WebSearch Tool](https://github.com/ConechoAI/openai-websearch-mcp/) - openai websearch tool as mcp server
