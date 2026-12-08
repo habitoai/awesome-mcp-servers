@@ -957,6 +957,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Reloaderoo](https://github.com/cameroncooke/reloaderoo) - Proxies MCP tools, resources, and prompts while allowing a child server to restart without reconnecting the client; includes CLI inspection commands.
 - [ToolHive](https://github.com/stacklok/toolhive) - Runs MCP servers in isolated containers and can aggregate backend tools into virtual MCP servers, with local and Kubernetes runtimes.
 
+- [PlugMCP directory MCP](https://github.com/plugmcp-ai/plugmcp-mcp) - Remote MCP server that searches the PlugMCP directory of MCP servers and agent skills, compares servers, shows recently added servers, and returns the install config for the client. Endpoint: `https://plugmcp.ai/mcp-server`; works without a key.
 ### Monitoring
 
 <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" alt="Monitoring animation" width="400">
