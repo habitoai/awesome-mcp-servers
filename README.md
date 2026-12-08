@@ -1313,7 +1313,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Other Tools and Integrations
 
-- [500Toolbox](https://www.500toolbox.com/api/mcp) - Hosted MCP server with 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators; usable remotely over Streamable HTTP or locally via the npm package @500toolbox/mcp.
+- [500Toolbox](https://www.500toolbox.com/api/mcp) - Hosted MCP server with 30 tools for network and DNS checks, web, HTTP and SEO checks (meta tags, broken links, redirect chains, web scraping), hashing and password utilities, data utilities (QR codes, currency rates, gold and silver prices), PDF and document conversion, and image utilities. Hosted remote endpoint at https://api.500toolbox.com/api/v1/mcp with API-key auth; the npm package @500toolbox/mcp is a stdio bridge to that hosted endpoint. Free tier: 100 credits per month plus a 200-credit signup bonus.
 - [AgentQL MCP](https://github.com/tinyfish-io/agentql-mcp) - Model Context Protocol server that integrates AgentQL's data extraction capabilities.
 - [Aiven MCP](https://github.com/Aiven-Open/mcp-aiven) - Model Context Protocol server for Aiven
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server) - Connects MCP clients to Apify Actors for web scraping and data extraction.
