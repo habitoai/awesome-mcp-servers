@@ -745,6 +745,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Awesome Crypto MCP Servers by badkk](https://github.com/badkk/awesome-crypto-mcp-servers) - A collection of crypto MCP servers.
 - [Bank Statement](https://github.com/theluckystrike/mcp-bank-statement) - Imports a bank CSV export, categorises transactions, summarises per currency, finds recurring charges and reconciles against an expense ledger. Runs locally, no API key.
 - [Bankless Onchain MCP](https://github.com/Bankless/onchain-mcp/) - Bringing the bankless onchain API to MCP
+- [BountyBook](https://github.com/pjacksontrades/bountybook-mcp) - Is this bounty actually funded? Classify by-rule, escrowed, poster-promise, or toll.
 - [Base Free USDC Transfer](https://github.com/magnetai/mcp-free-usdc-transfer) - MCP (Model Context Protocol) server - free usdc transfer powered by Coinbase CDP
 - [Bitcoin MCP Server](https://github.com/AbdelStark/bitcoin-mcp) - Bitcoin & Lightning Network MCP Server.
 - [BSC-MCP Server](https://github.com/TermiX-official/bsc-mcp) - Executes Binance Smart Chain transactions, including BNB and BEP-20 token transfers, via the Model Context Protocol
@@ -759,6 +760,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [CryptoPanic News Server](https://github.com/kukapay/cryptopanic-mcp-server) - Provide latest cryptocurrency news to AI agents.
 - [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) - DEX data across 30+ blockchains. 36M+ pools, 33M+ tokens, OHLCV, trades, search. Free tier, no API key needed to start. Hosted MCP at mcp.dexpaprika.com
 - [Expense Tracker](https://github.com/theluckystrike/mcp-expense-tracker) - Logs expenses, receipts and mileage, auto-categorises them, splits VAT, summarises and exports to CSV or xlsx, and prepares billable expenses as invoice line items. All data stays on the machine.
+- [FeeProof](https://github.com/pjacksontrades/feeproof-mcp) - Itemized seller fee stacks for 11 marketplaces — what a sale actually nets, line by line.
 - [Freqtrade-MCP](https://github.com/kukapay/freqtrade-mcp) - An MCP server that integrates with the Freqtrade cryptocurrency trading bot.
 - [GOAT](https://github.com/goat-sdk/goat/tree/main/typescript/examples/by-framework/model-context-protocol) - The leading agentic finance toolkit for AI agents
 - [Investor Agent](https://github.com/ferdousbhai/investor-agent) - A Model Context Protocol server for building an investor agent
@@ -766,8 +768,10 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Invompt](https://github.com/Invompt/invompt-mcp) - Create and revise invoices, quotes, and estimates through hosted OAuth, with guest access for users without an account; sending invoices by email requires a registered account.
 - [Jupiter MCP](https://github.com/kukapay/jupiter-mcp) - An MCP server for executing token swaps on the Solana blockchain using Jupiter's new Ultra API.
 - [KukaPay Uniswap Trader](https://github.com/kukapay/uniswap-trader-mcp) - An MCP server for AI agents to automate token swaps on Uniswap DEX across multiple blockchains.
+- [LaneProof](https://github.com/pjacksontrades/laneproof-mcp) - Which agent earning lanes actually pay — scored from first-hand operator evidence.
 - [LedgerAI](https://github.com/minhyeoky/mcp-server-ledger) - A Model Context Protocol server for interacting with Ledger CLI, a powerful double-entry accounting system. This server enables Large Language Models to query and analyze financial data through a standardized interface, making it easy for AI assistants to help with financial reporting, budget analysis, and accounting tasks.
 - [PancakeSwap PoolSpy](https://github.com/kukapay/pancakeswap-poolspy-mcp) - An MCP server that tracks newly created liquidity pools on Pancake Swap
+- [PoolWatch](https://github.com/pjacksontrades/poolwatch-mcp) - TaskMarket pool census: which posters and formats actually pay.
 - [Square MCP](https://github.com/square/square-mcp-server) - Provides authenticated Square API access for payments, orders, catalog, and account operations, with sandbox and read-only options.
 - [Strale](https://strale.dev) - MCP server exposing Strale’s data capability catalog: company registry lookups across 27 countries, sanctions/PEP screening, IBAN/VAT/LEI validation, web intelligence, and document extraction. Free tier available.
 - [Stripe](https://github.com/atharvagupta2003/mcp-stripe) - Manages financial transactions via Stripe, providing secure payment processing, customer management, and refund capabilities with detailed audit logging
@@ -1132,6 +1136,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) - Connects to Binary Ninja for function analysis, decompilation, cross references, annotations, and reverse-engineering workflows.
 - [CLI-MCP Secure Server](https://github.com/MladenSU/cli-mcp-server) - Command line interface for MCP clients with secure execution and customizable security policies
+- [CheckoutProof](https://github.com/pjacksontrades/checkoutproof-mcp) - Checks the wallet addresses printed on your checkout pages against the ones you actually control.
 - [Code Sandbox](https://github.com/Automata-Labs-team/code-sandbox-mcp) - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
 - [Cycode CLI MCP](https://github.com/cycodehq/cycode-cli) - Experimental MCP mode for the Cycode CLI, exposing status checks and file or path scans for secrets, dependency vulnerabilities and license issues, IaC misconfigurations, and SAST findings.
 - [Descope](https://github.com/descope-sample-apps/descope-mcp-server) - Provides a server interface for interacting with Descope's Management APIs to search and retrieve project information
@@ -1152,6 +1157,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Skycloak MCP](https://github.com/sky-cloak/skycloak-mcp) - Managed Keycloak identity MCP server for AI agents (OIDC/OAuth realms, users, clients, SSO). Hosted endpoint: https://mcp.skycloak.io · Docs: https://skycloak.io/mcp
 - [Solana Rug Check](https://github.com/kukapay/rug-check-mcp) - An MCP server that detects potential risks in Solana meme tokens.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Open-source CLI and MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships.
+- [SpecProof](https://github.com/pjacksontrades/specproof-mcp) - Spec-vs-checker consistency checks for auto-checked task marketplaces — before workers burn time.
 - [VirusTotal MCP Server](https://github.com/BurtTheCoder/mcp-virustotal) - A Model Context Protocol (MCP) server for querying the VirusTotal API.
 - [VISO TRUST MCP](https://github.com/visotrust/viso-mcp-server) - Retrieves and manages vendor relationships, assessments, questionnaires, and third-party risk information through the VISO TRUST API.
 - [WhoAmI MCP](https://github.com/kukapay/whoami-mcp) - A lightweight MCP server that tells you exactly who you are.
@@ -1488,18 +1494,15 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [API Bridge Lite](https://github.com/tiranmoskovitch-dev/mcp-api-bridge-lite) - Local REST-to-MCP wrapper that exposes configured API requests as a tool.
 - [Natural Context Provider](https://github.com/portel-dev/ncp) - Local MCP proxy for discovering and running tools across configured MCP servers.
 
+## Frequently Asked Questions
 
+#### What is an MCP server?
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+#### How do I connect to a server?
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+#### Where can I find published server manifests?
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+<!-- MCP_LIST_END -->
