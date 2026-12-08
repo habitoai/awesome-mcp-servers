@@ -1271,6 +1271,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Web Scraping
 
+- [agentsvc.io](https://agentsvc.io) - Remote MCP server with 133 pay-per-call tools: web scraping, crawling and search, PDF and OCR extraction, plus data and crypto lookups, paid per call with x402 or a prepaid credit token.
 - [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Search, scrape, crawl, and map websites, and return structured data from page content through Firecrawl's API.
 - [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) - Provides public web search, page scraping, structured data extraction, and browser automation tools.
 - [Olostep MCP](https://github.com/olostep/olostep-mcp-server) - Searches the web, scrapes pages, crawls sites, maps URLs, and runs batch extraction through the Olostep API.
