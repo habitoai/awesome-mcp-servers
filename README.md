@@ -761,6 +761,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Expense Tracker](https://github.com/theluckystrike/mcp-expense-tracker) - Logs expenses, receipts and mileage, auto-categorises them, splits VAT, summarises and exports to CSV or xlsx, and prepares billable expenses as invoice line items. All data stays on the machine.
 - [Freqtrade-MCP](https://github.com/kukapay/freqtrade-mcp) - An MCP server that integrates with the Freqtrade cryptocurrency trading bot.
 - [GOAT](https://github.com/goat-sdk/goat/tree/main/typescript/examples/by-framework/model-context-protocol) - The leading agentic finance toolkit for AI agents
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (keyless docs + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
 - [Investor Agent](https://github.com/ferdousbhai/investor-agent) - A Model Context Protocol server for building an investor agent
 - [Invoice](https://github.com/theluckystrike/mcp-invoice) - Creates real A4 PDF invoices from chat: clients, sequential numbering with numbers never reused, discounts, per-rate VAT lines and totals in integer minor units, plus payment and overdue tracking. Data stays in local JSON files.
 - [Invompt](https://github.com/Invompt/invompt-mcp) - Create and revise invoices, quotes, and estimates through hosted OAuth, with guest access for users without an account; sending invoices by email requires a registered account.
