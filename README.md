@@ -905,6 +905,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Marketing
 
+- [BeReach](https://github.com/bereach-ai/bereach-claude-plugin) - Hosted remote MCP server (Streamable HTTP, OAuth) at `https://mcp.bereach.ai/mcp`: describe your ideal customer in one sentence or paste a LinkedIn post, and it finds the matching people and companies, reads profiles, lists who reacted to a post, surfaces buying signals and work emails, and helps write the first message. Free trial.
 - [Get MCP Ads — Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) - Query Google Ads performance, Shopping and Performance Max reports, with optional preview-first campaign writes.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server for querying advertising, web analytics and CRM data connected to an Improvado account.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to run audits, keyword research, meta tag optimization, schema markup, and paid-ad management.
