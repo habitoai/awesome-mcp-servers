@@ -1494,44 +1494,15 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [API Bridge Lite](https://github.com/tiranmoskovitch-dev/mcp-api-bridge-lite) - Local REST-to-MCP wrapper that exposes configured API requests as a tool.
 - [Natural Context Provider](https://github.com/portel-dev/ncp) - Local MCP proxy for discovering and running tools across configured MCP servers.
 
-
-
 ## Frequently Asked Questions
 
-
-
-
-
 #### What is an MCP server?
-
-
 An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
 
-
-
-
-
 #### How do I connect to a server?
-
-
 Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
 
-
-
-
-
 #### Where can I find published server manifests?
-
-
 The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
 
-
-
-
-
 <!-- MCP_LIST_END -->
-
-
-
-
-
