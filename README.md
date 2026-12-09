@@ -1313,6 +1313,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Other Tools and Integrations
 
+- [500Toolbox](https://www.500toolbox.com/api/mcp) - Hosted MCP server with 30 tools for network and DNS checks, web, HTTP and SEO checks (meta tags, broken links, redirect chains, web scraping), hashing and password utilities, data utilities (QR codes, currency rates, gold and silver prices), PDF and document conversion, and image utilities. Hosted remote endpoint at https://api.500toolbox.com/api/v1/mcp with API-key auth; the npm package @500toolbox/mcp is a stdio bridge to that hosted endpoint. Free tier: 100 credits per month plus a 200-credit signup bonus.
 - [AgentQL MCP](https://github.com/tinyfish-io/agentql-mcp) - Model Context Protocol server that integrates AgentQL's data extraction capabilities.
 - [Aiven MCP](https://github.com/Aiven-Open/mcp-aiven) - Model Context Protocol server for Aiven
 - [Apify MCP Server](https://github.com/apify/apify-mcp-server) - Connects MCP clients to Apify Actors for web scraping and data extraction.
@@ -1490,16 +1491,21 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+#### What is an MCP server?
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+#### How do I connect to a server?
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+#### Where can I find published server manifests?
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+<!-- MCP_LIST_END -->
+
+
+
