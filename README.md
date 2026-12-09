@@ -1076,6 +1076,8 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Arduino MCP](https://github.com/vishalmysore/choturobo) - Integrates AI assistants with Arduino-based robotics boards.
 - [ROS MCP Server](https://github.com/robotmcp/ros-mcp-server) - Connects MCP clients to ROS robots to work with topics, services, actions, parameters, and sensor data.
+- [BestRobotMower.co](https://bestrobotmower.co/api/mcp) - Open remote MCP server (no API key required) for comparing 79 wire-free RTK, LiDAR, and AI vision robot lawn mowers across US, EU, UK, AU, and NZ with daily store prices, slope/area specs, and verified checkout codes.
+
 
 ### Search
 
