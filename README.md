@@ -330,6 +330,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Figwright](https://github.com/awdr74100/figwright) - Provides two-way Figma integration through an MCP server and companion plugin.
 - [Mint MCP Server](https://mcp.mint.gg/) - Hosted Streamable HTTP server that generates and revises 3D models from text or reference images as GLB; requires a Mint account and uses paid Mint Credits.
 - [Mockit MCP](https://github.com/karyaboyraz/mockit-mcp) - Creates iOS interface mockups from prompts using a Playwright-based renderer.
+- [uberdesigner](https://uberdesigner.ai/mcp) - Hosted Streamable HTTP server at `https://uberdesigner.ai/api/mcp` that connects AI coding tools to 400+ designed website templates; name a template or describe a site and the agent builds it from a finished design. OAuth sign-in, no API key; free tier with a paid Pro plan.
 
 ### Chemistry
 
