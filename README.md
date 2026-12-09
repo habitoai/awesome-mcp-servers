@@ -772,7 +772,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Strale](https://strale.dev) - MCP server exposing Strale’s data capability catalog: company registry lookups across 27 countries, sanctions/PEP screening, IBAN/VAT/LEI validation, web intelligence, and document extraction. Free tier available.
 - [Stripe](https://github.com/atharvagupta2003/mcp-stripe) - Manages financial transactions via Stripe, providing secure payment processing, customer management, and refund capabilities with detailed audit logging
 - [TastyTrade Agent](https://github.com/ferdousbhai/tasty-agent) - Let Claude manage your tastytrade portfolio.
-- [UnHideA Wall Street Research](https://unhidea.com/en/mcp) - Remote Streamable HTTP & OAuth 2.0 MCP server (`https://mcp.unhidea.com/mcp`) providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, sourced target-price/forecast history, and point-in-time replay.
+- [Unhidea Wall Street Research](https://unhidea.com/en/mcp) - Remote Streamable HTTP & OAuth 2.0 MCP server (`https://mcp.unhidea.com/mcp`) providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, sourced target-price/forecast history, and point-in-time replay.
 - [Uniswap PoolSpy](https://github.com/kukapay/uniswap-poolspy-mcp) - An MCP server that tracks newly created liquidity pools on Uniswap across nine blockchain networks.
 - [vatnode](https://github.com/vatnode/vatnode-mcp) - Official MCP server for EU VAT validation via VIES, offline VAT rates for 45 European countries, and VAT number format checks.
 - [WhaleTracker MCP](https://github.com/kukapay/whale-tracker-mcp) - A mcp server for tracking cryptocurrency whale transactions.
