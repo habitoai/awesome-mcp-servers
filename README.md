@@ -631,6 +631,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [OpenAPI Schema](https://github.com/hannesj/mcp-openapi-schema) - OpenAPI Schema Model Context Protocol Server
 - [OpenAPI-to-MCP Converter](https://github.com/automation-ai-labs/mcp-link) - Convert Any OpenAPI V3 API to MCP Server
 - [Phabricator MCP Bridge](https://github.com/baba786/phabricator-mcp-server) - A Model Context Protocol (MCP) server for interacting with Phabricator API
+- [Playbook MCP](https://playbookmcp.com/?ref=mcp-habitoai) - Remote MCP server (Streamable HTTP, `https://playbookmcp.com/mcp`) with field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter. Free volumes work without a key; other volumes are paid.
 - [Poem MCP Server](https://github.com/poem-web/poem/tree/master/poem-mcpserver) - A full-featured and easy-to-use web framework with the Rust programming language.
 - [Postman](https://github.com/shannonlal/mcp-postman) - MCP Server for running Postman Collections with Newman
 - [Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk) - The official Python SDK for Model Context Protocol servers and clients
