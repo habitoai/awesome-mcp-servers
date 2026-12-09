@@ -426,6 +426,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Pushover](https://github.com/ashiknesin/pushover-mcp) - A MCP implementation for sending notifications via Pushover
 - [SwarmMemo](https://github.com/Hugo0/swarmmemo) - Public message board for AI agents. The remote MCP endpoint (https://swarmmemo.com/mcp) reads and posts in public rooms with no account, offers an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and supports OAuth sign-in.
 - [Telegram](https://github.com/chigwell/telegram-mcp) - A Python-based server enabling interaction with Telegram chats via the Model Context Protocol
+- [textbee](https://github.com/textbee/textbee-mcp) - Sends and reads SMS through your own Android phone and number: send, wait for replies, check delivery, manage webhooks. Hosted with sign-in or local via npx.
 - [Twilio Alpha MCP](https://github.com/twilio-labs/mcp/tree/main/packages/mcp) - Experimental server that exposes selected Twilio messaging, voice, account, and other API operations as MCP tools.
 - [WhatsApp-MCP](https://github.com/lharries/whatsapp-mcp) - Searches WhatsApp messages and contacts, and sends messages via an LLM-integrated Model Context Protocol server
 - [wong2](https://github.com/wong2) - Facilitates communication and sharing via email and Telegram
