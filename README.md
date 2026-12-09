@@ -803,7 +803,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [DIYPets](https://github.com/smresponsibilities/diypets) - Control animated desktop pets, speech bubbles, reactions and custom SVG mascots through MCP.
 - [Fantasy PL](https://github.com/rishijatia/fantasy-pl-mcp) - Fantasy Premier League MCP Server
 - [FastMCP](https://github.com/punkpeye/fastmcp) - A TypeScript framework for building MCP servers.
-- [GaugeDB](https://gaugedb.com/chatgpt) - Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.
+- [GaugeDB](https://gaugedb.com/chatgpt) - Steam game data: saved player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history.
 - [Godot MCP](https://github.com/Coding-Solo/godot-mcp) - MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.
 - [LiteMCP](https://github.com/wong2/litemcp) - A TypeScript framework for building MCP servers elegantly
 - [MCP Unity](https://github.com/CoderGamester/mcp-unity) - MCP Server to integrate Unity Editor game engine with different AI Model clients (e.g. Claude Desktop, Windsurf, Cursor)
