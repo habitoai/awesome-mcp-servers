@@ -877,6 +877,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Lara Translate MCP](https://github.com/translated/lara-mcp) - Translates text, detects languages, and manages translation memories and glossaries through the Lara API.
 - [Live Translate MCP](https://github.com/waxberry-dev/live-translate-mcp) - Translates English and Mandarin speech in real time using Whisper, Claude, and Piper.
+- [MorseKit MCP](https://github.com/First-Point/morsekit-mcp) - Translates text to and from Morse code in nine alphabets, renders Morse audio as WAV, and looks up Q codes, prosigns and Morse messages in video games, through a hosted read-only server with no auth.
 - [Pronounce MCP](https://github.com/anzy-renlab-ai/pronounce) - Returns sourced pronunciation guidance and audio for developer terminology.
 - [xCOMET MCP Server](https://github.com/shuji-bonji/xcomet-mcp-server) - Evaluates translation quality with explainable xCOMET scores.
 
