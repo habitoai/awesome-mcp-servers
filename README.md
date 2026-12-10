@@ -1103,6 +1103,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Scholarly](https://github.com/adityak74/mcp-scholarly) - A MCP server to search for accurate academic articles.
 - [SearXNG MCP](https://github.com/ihor-sokoliuk/mcp-searxng) - Provides web search functionality via the SearXNG API using the Model Context Protocol
 - [SearxNG MCP Server](https://github.com/SecretiveShell/MCP-searxng) - MCP server for connecting agentic systems to search systems via searXNG
+- [SF Tech Events (Luma)](https://github.com/KishSiva/luma-events-mcp) - Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price. Hosted Streamable HTTP endpoint (`https://rynelabs.com/luma/mcp`), no API key.
 - [Tavily MCP Server](https://github.com/kshern/mcp-tavily.git) - Provides advanced search and content extraction via the Tavily API, using the Model Context Protocol (MCP)
 - [Tavily search](https://github.com/RamXX/mcp-tavily) - An MCP server for Tavily's search API
 - [Tavily Search Server](https://github.com/Tomatio13/mcp-server-tavily) - Provides AI-powered search results, including text, URIs, and titles, via the Tavily API
