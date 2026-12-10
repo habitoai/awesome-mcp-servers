@@ -804,6 +804,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Fantasy PL](https://github.com/rishijatia/fantasy-pl-mcp) - Fantasy Premier League MCP Server
 - [FastMCP](https://github.com/punkpeye/fastmcp) - A TypeScript framework for building MCP servers.
 - [Godot MCP](https://github.com/Coding-Solo/godot-mcp) - MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.
+- [Ink & Torch](https://github.com/rowhousesoftware/ink-and-torch) - Remote MCP server (https://maps.rowhousesoftware.com/mcp, no key) that draws tabletop battle maps from a seed, with a numbered room key and a VTT file with walls and doors.
 - [LiteMCP](https://github.com/wong2/litemcp) - A TypeScript framework for building MCP servers elegantly
 - [MCP Unity](https://github.com/CoderGamester/mcp-unity) - MCP Server to integrate Unity Editor game engine with different AI Model clients (e.g. Claude Desktop, Windsurf, Cursor)
 - [ObsidianMCP](https://github.com/StevenStavrakis/obsidian-mcp) - A simple MCP server for Obsidian
@@ -821,6 +822,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Healthcare
 
 - [Apple Health MCP](https://github.com/the-momentum/apple-health-mcp-server) - Imports and queries exported Apple Health records using DuckDB, ClickHouse, or Elasticsearch.
+- [Bill Check](https://github.com/rowhousesoftware/bill-check) - Free remote MCP server (https://billcheckhelp.com/mcp, no key) for US medical bills: checks a bill against the insurance EOB, looks up hospital charity care income limits, and finds state unclaimed money sites.
 - [CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp) - Remote OAuth MCP server for tracking symptoms, mood, medications, and wellness check-ins.
 - [FHIR MCP](https://github.com/the-momentum/fhir-mcp-server) - Queries FHIR healthcare resources, including patients, conditions, encounters, and observations, through a configured FHIR server.
 - [Fulcra Context MCP](https://github.com/fulcradynamics/fulcra-context-mcp) - Queries Fulcra workouts, health metrics, and contextual time-series data and manages user annotations.
