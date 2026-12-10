@@ -871,6 +871,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [deja-vu](https://github.com/vshulcz/deja-vu) - Indexes local coding-agent histories and shares relevant memories across agent clients.
 - [MCP Memory Service](https://github.com/doobidoo/mcp-memory-service) - Self-hosted shared memory for AI agents with MCP, REST, CLI, and a dashboard.
 - [TeleMem](https://github.com/TeleAI-UAGI/telemem) - Long-term multimodal memory service for agent workflows, with semantic deduplication.
+- [Ultra](https://github.com/ultramcp/ultra-plugins) - Remote MCP server for a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards within that person's workspace permissions. Hosted endpoint https://www.ultramcp.com/mcp (Streamable HTTP, per-user OAuth).
 - [Waggle MCP](https://github.com/Abhigyan-Shekhar/Waggle-mcp) - Stores project decisions, context, and rationale for humans and AI agents across sessions.
 
 ### Language and Translation
