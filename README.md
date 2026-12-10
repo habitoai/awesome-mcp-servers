@@ -1,6 +1,5 @@
 # Awesome MCP Servers [![Awesome](https://camo.githubusercontent.com/8693bde04030b1670d5097703441005eba34240c32d1df1eb82a5f0d6716518e/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667)](https://github.com/sindresorhus/awesome)
 
-- [Neuro Home](https://github.com/Neurlead/neuro-home-mcp) - Books home services (handyman, TV mounting, furniture assembly, plumbing and electrical fixtures) in 8 US cities: matches the job, shows the price, offers arrival times and books a technician.
 A categorized directory of Model Context Protocol (MCP) servers for connecting AI applications to external tools and data sources. Browse the [official MCP Registry](https://registry.modelcontextprotocol.io/) for published server manifests.
 
 ## Table of Contents
@@ -700,6 +699,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### E-Commerce
 
+- [Neuro Home](https://github.com/Neurlead/neuro-home-mcp) - Books home services (handyman, TV mounting, furniture assembly, plumbing and electrical fixtures) in 8 US cities: matches the job, shows the price, offers arrival times and books a technician.
 - [Shopify](https://github.com/GeLi2001/shopify-mcp) - MCP server for Shopify api, usable on mcp clients such as Anthropic's Claude and Cursor IDE
 - [WooCommerce MCP Server](https://github.com/techspawn/woocommerce-mcp-server) - Manages WooCommerce products, orders, customers, and store data through its REST API.
 
