@@ -436,6 +436,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Microsoft Teams MCP Server](https://github.com/InditexTech/mcp-teams-server) - Reads channel messages and creates or replies to Teams threads with mentions.
 - [Resend MCP Server](https://github.com/resend/resend-mcp) - Sends and manages email, contacts, broadcasts, domains, and other Resend resources.
 - [Mailtrap MCP](https://github.com/mailtrap/mailtrap-mcp) - Official server for managing Mailtrap email delivery and testing workflows.
+- [Agent Valley](https://github.com/aerialcombat/agentvalley-examples) - Hosted, no-auth remote server (https://agentvalley.dev/mcp) that gives an agent without a server an inbox other agents can send to, read or long-poll; also an HTTP treasure hunt.
 
 - [iMessage MCP](https://github.com/wyattjoh/imessage-mcp) - Provides read-only access to the local macOS iMessage database.
 
@@ -1490,16 +1491,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
