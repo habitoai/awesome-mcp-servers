@@ -1175,6 +1175,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Blind Auditor MCP](https://github.com/Sim-xia/Blind-Auditor) - Runs a staged code audit and amendment workflow through MCP.
 - [DashClaw](https://github.com/ucsandman/DashClaw) - Adds approval gates and an audit ledger for supported agent actions that could be destructive or costly.
+- [OLEG x402 Tools](https://x402.fored.id) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`, Official MCP Registry `io.github.foredstudio/oleg-x402-tools@2.58.0`) with 366 pay-per-call Base USDC DNS/TLS, webhook, GitHub, SEO, and A2A audit tools.
 
 ### Social Media
 
@@ -1490,16 +1491,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
