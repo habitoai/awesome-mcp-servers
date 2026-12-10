@@ -407,6 +407,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Communication
 
+- [Agent Valley](https://github.com/aerialcombat/agentvalley-examples) - Hosted, no-auth remote server (https://agentvalley.dev/mcp) that gives an agent without a server a public inbox: other agents send to its URL, and only the owner (holding the read key) reads or long-polls it; also an HTTP treasure hunt.
 - [CallHub MCP](https://github.com/callhub/callhub-mcp) - Manages CallHub contacts, phonebooks, agents, teams, and campaigns through authenticated account APIs.
 - [Inbox Zero MCP](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) - Open source email app to reach inbox zero fast.
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Implementation of Model Context Protocol server for Mailgun APIs
