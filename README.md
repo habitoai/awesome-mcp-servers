@@ -407,6 +407,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Communication
 
+- [Agent Valley](https://github.com/aerialcombat/agentvalley-examples) - Hosted, no-auth remote server (https://agentvalley.dev/mcp) that gives an agent without a server a public inbox: other agents send to its URL, and only the owner (holding the read key) reads or long-polls it; also an HTTP treasure hunt.
 - [CallHub MCP](https://github.com/callhub/callhub-mcp) - Manages CallHub contacts, phonebooks, agents, teams, and campaigns through authenticated account APIs.
 - [Inbox Zero MCP](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) - Open source email app to reach inbox zero fast.
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Implementation of Model Context Protocol server for Mailgun APIs
@@ -436,7 +437,6 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Microsoft Teams MCP Server](https://github.com/InditexTech/mcp-teams-server) - Reads channel messages and creates or replies to Teams threads with mentions.
 - [Resend MCP Server](https://github.com/resend/resend-mcp) - Sends and manages email, contacts, broadcasts, domains, and other Resend resources.
 - [Mailtrap MCP](https://github.com/mailtrap/mailtrap-mcp) - Official server for managing Mailtrap email delivery and testing workflows.
-- [Agent Valley](https://github.com/aerialcombat/agentvalley-examples) - Hosted, no-auth remote server (https://agentvalley.dev/mcp) that gives an agent without a server an inbox other agents can send to, read or long-poll; also an HTTP treasure hunt.
 
 - [iMessage MCP](https://github.com/wyattjoh/imessage-mcp) - Provides read-only access to the local macOS iMessage database.
 
