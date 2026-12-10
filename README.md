@@ -984,6 +984,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [.NET Diagnostics MCP](https://github.com/aayushmdesai/mcp-dotnet-diagnostics) - Exposes .NET runtime health and diagnostic information to AI assistants.
 - [Grafana Loki MCP](https://github.com/tumf/grafana-loki-mcp) - Queries Grafana Loki logs through a FastMCP server.
 - [Logs Sieve MCP](https://github.com/Oluwatunmise-olat/mcp-server-logs-sieve) - Queries observability-backend logs to support natural-language debugging.
+- [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) - Self-hosted server for the complete Zabbix API: hosts, items, triggers, problems, graphs, capacity forecasts and PDF reports, with OAuth 2.1 and read-only controls
 
 ### Networking
 
