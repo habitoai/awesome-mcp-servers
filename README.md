@@ -158,6 +158,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [GTasks MCP](https://github.com/zcaceres/gtasks-mcp) - A Google Tasks Model Context Protocol Server for Claude
 - [Henry Mao](https://github.com/calclavia) - Builds Smithery AI
 - [Heurist Mesh network](https://github.com/heurist-network/heurist-agent-framework/tree/main/mesh) - A decentralized network of modular AI agents offering flexible, cost-efficient solutions via REST API and MCP
+- [AI News MCP](https://github.com/aidrivelab/ai-news-mcp) - Hosted read-only industry/AI news MCP server: Streamable HTTP endpoint, zero-auth, 8 myhot_* tools covering latest items, search, hot topics, daily/weekly/monthly reports and picture galleries.
 - [Higress](https://github.com/alibaba/higress) - 🤖 AI Gateway | AI Native API Gateway
 - [Higress MCP Server Hosting](https://github.com/alibaba/higress/tree/main/plugins/wasm-go/mcp-servers) - 🤖 AI Gateway | AI Native API Gateway
 - [HubSpot](https://github.com/buryhuang/mcp-hubspot) - Integrates AI models with HubSpot CRM via a standardized interface for data interaction and operations
