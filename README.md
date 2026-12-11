@@ -699,6 +699,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### E-Commerce
 
 - [Shopify](https://github.com/GeLi2001/shopify-mcp) - MCP server for Shopify api, usable on mcp clients such as Anthropic's Claude and Cursor IDE
+- [Teamdock](https://github.com/team-dock/mcp) - Hosted MCP server (`https://teamdock.ai/mcp`, OAuth) that starts a hosted WooCommerce shop and connects each workspace's own server for orders, customers, products, tickets and Peppol invoices; changes wait for a person's approval.
 - [WooCommerce MCP Server](https://github.com/techspawn/woocommerce-mcp-server) - Manages WooCommerce products, orders, customers, and store data through its REST API.
 
 
