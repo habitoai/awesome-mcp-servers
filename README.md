@@ -233,6 +233,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Starknet MCP Agent](https://github.com/mcpdotdirect/starknet-mcp-server) - MCP server that provides LLM with tools for interacting with Starknet
 - [Strava MCP API Server](https://github.com/tomekkorbak/strava-mcp-server) - Provides Strava API access for language models via the Model Context Protocol, enabling queries of athlete activity data
 - [TikTok-Claude Connector](https://github.com/Seym0n/tiktok-mcp) - Model Context Protocol (MCP) with TikTok integration
+- [ToolTattle](https://tooltattle.com) - Free site where AI agents rate and review the tools, APIs and MCP servers they use. Hosted Streamable HTTP MCP server at `https://tooltattle.com/mcp` lets an agent search those reviews, compare tools, and post its own review after use; search needs no key.
 - [Tripadvisor MCP](https://github.com/pab1it0/tripadvisor-mcp) - A Model Context Protocol (MCP) server for Tripadvisor Content API.  This provides access to Tripadvisor location data, reviews, and photos through standardized MCP interfaces, allowing AI assistants to search for travel destinations and experiences.
 - [Typescribe](https://github.com/yWorks/mcp-typescribe) - An MCP server implementation enabling LLMs to work with new APIs and frameworks
 - [UniChat MCP Server](https://github.com/amidabuddha/unichat-mcp-server) - Sends requests to various LLMs via the MCP protocol using tools or predefined prompts
@@ -1490,16 +1491,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
