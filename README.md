@@ -1274,6 +1274,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Search, scrape, crawl, and map websites, and return structured data from page content through Firecrawl's API.
 - [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) - Provides public web search, page scraping, structured data extraction, and browser automation tools.
 - [Olostep MCP](https://github.com/olostep/olostep-mcp-server) - Searches the web, scrapes pages, crawls sites, maps URLs, and runs batch extraction through the Olostep API.
+- [proxy.monster](https://github.com/proxy-monster/mcp) - Remote MCP server to buy and manage residential, ISP, datacenter and IPv6 proxies: check the balance, list products and prices, get quotes, generate proxy lines and connection code, and buy or renew only when the user allows spending.
 - [Supadata MCP](https://github.com/supadata-ai/mcp) - Retrieves video transcripts and media metadata, scrapes or crawls websites, and extracts structured content through the Supadata API.
 
 ### Workflow Automation
