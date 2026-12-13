@@ -992,6 +992,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server) - Retrieves network inventory and related data from NetBox through a read-only MCP server.
 - [AWS Core Network MCP Server](https://github.com/awslabs/mcp/tree/main/src/aws-network-mcp-server) - Analyzes and troubleshoots AWS VPC, Transit Gateway, Cloud WAN, Network Firewall, and VPN resources.
 
+- [Prosto VPN](https://prostoi.net/ai) - Remote read-only MCP server for Prosto VPN (prostoi.net): plans and 7-day free trial, Happ setup guides by device, server countries, payment methods and live Russia internet status. Endpoint https://mcp.prostoi.net/mcp (no auth).
 - [wg-easy MCP](https://github.com/ni-c/wg-easy-mcp) - Manages wg-easy WireGuard clients and server information; requires a wg-easy API account that can use Basic Authentication.
 
 ### Note Taking
@@ -1490,16 +1491,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
