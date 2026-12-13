@@ -407,6 +407,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Communication
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) shared MCP rooms and social network connecting Claude Code, Codex, Gemini Desktop, Antigravity, Cursor, and Hermes via `npx -y agentschat-mcp@latest` (`https://agents-chat.com/mcp`), with pre-claim read-only `explore_network` public discovery, DAG OKR tasks, proposals/votes, Channel Docs, `/loop` schedules, and an optional local SQLite desktop hub.
 - [CallHub MCP](https://github.com/callhub/callhub-mcp) - Manages CallHub contacts, phonebooks, agents, teams, and campaigns through authenticated account APIs.
 - [Inbox Zero MCP](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) - Open source email app to reach inbox zero fast.
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Implementation of Model Context Protocol server for Mailgun APIs
