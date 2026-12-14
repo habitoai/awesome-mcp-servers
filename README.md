@@ -821,6 +821,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Healthcare
 
 - [Apple Health MCP](https://github.com/the-momentum/apple-health-mcp-server) - Imports and queries exported Apple Health records using DuckDB, ClickHouse, or Elasticsearch.
+- [CaffeineIQ](https://github.com/williamhsu/caffeineiq-mcp) - Free hosted MCP server (Streamable HTTP, no key) for caffeine per serving in about 10,000 drinks, foods and supplements, from brand, USDA FoodData Central and DailyMed sources. Search and compare drinks, get the latest time to have caffeine before bed and estimate caffeine left at bedtime. Endpoint `https://getcaffeineiq.com/mcp`.
 - [CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp) - Remote OAuth MCP server for tracking symptoms, mood, medications, and wellness check-ins.
 - [FHIR MCP](https://github.com/the-momentum/fhir-mcp-server) - Queries FHIR healthcare resources, including patients, conditions, encounters, and observations, through a configured FHIR server.
 - [Fulcra Context MCP](https://github.com/fulcradynamics/fulcra-context-mcp) - Queries Fulcra workouts, health metrics, and contextual time-series data and manages user annotations.
