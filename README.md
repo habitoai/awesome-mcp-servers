@@ -966,6 +966,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Edge Delta MCP](https://github.com/edgedelta/edgedelta-mcp-server) - Queries observability logs, metrics, traces, and dashboards and manages pipeline configuration, deployment, and live captures.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - Provides programmatic access to Grafana dashboards, data sources, and alerting features via the Model Context Protocol
 - [Inspektor Gadget MCP](https://github.com/inspektor-gadget/ig-mcp-server) - Exposes eBPF-powered diagnostic tools for inspecting containers and Kubernetes workloads.
+- [LLM Cost MCP Server](https://github.com/rxlee123/llm-cost-mcp-server) - Detects retry storms in saved agent traces and estimates LLM spend from token counts and custom rates, offline.
 - [Logfire Telemetry Analyzer](https://github.com/pydantic/logfire-mcp) - The Logfire MCP Server is here! :tada:
 - [openITCOCKPIT MCP](https://github.com/openITCOCKPIT/openITCOCKPIT-MCP-Server) - Investigates monitoring problems, service health, and recent changes, with optional tools for configuration and acknowledgements.
 - [OpenTelemetry MCP Server](https://github.com/traceloop/opentelemetry-mcp-server) - Searches and analyzes traces and spans from Jaeger, Tempo, and Traceloop backends, with filters for LLM models, errors, and token usage.
