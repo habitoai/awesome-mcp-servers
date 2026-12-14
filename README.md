@@ -1075,6 +1075,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Robotics
 
 - [Arduino MCP](https://github.com/vishalmysore/choturobo) - Integrates AI assistants with Arduino-based robotics boards.
+- [HUMANOIDS.ORG MCP](https://github.com/FlicLabs/humanoids-mcp) - Hosted zero-auth Streamable HTTP server (`https://humanoids.org/api/mcp`) with 36 tools for searching 1,640 robotics companies, 66 humanoid robot dossiers and 1,619 datasheet-verified parts, plus actuator, battery-pack and wire/bus sizing, BOM auditing and fleet ROI/TCO calculators.
 - [ROS MCP Server](https://github.com/robotmcp/ros-mcp-server) - Connects MCP clients to ROS robots to work with topics, services, actions, parameters, and sensor data.
 
 ### Search
