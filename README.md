@@ -1247,6 +1247,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [FlightRadar24](https://github.com/sunsetcoder/flightradar24-mcp-server) - Model Context Protocol server for Flight Tracking
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill) - Hosted MCP server providing live flight prices, booking links, and airport lookup for AI agents.
+- [Hotels and Pets](https://github.com/williamhsu/hotelsandpets-mcp) - Free hosted MCP server (Streamable HTTP, no key) for pet friendly US hotels: about 2,200 hotels with each pet policy read into pet fee, weight limit, pets per room and cat rule. Search by your pets, compare hotels, town summaries and chain pet policies. Endpoint `https://www.hotelsandpets.com/mcp`.
 - [MAQAMI Travel](https://github.com/negm17111995/mcp-server) - Official MAQAMI MCP server for hotel and flight booking: search live rates across 3M+ hotels, then prebook and book. Hosted Streamable HTTP endpoint, no API key.
 - [NS Travel Information MCP Server](https://github.com/r-huijts/ns-mcp-server) - A Model Context Protocol (MCP) server that provides access to NS (Dutch Railways) travel information through Claude AI. This server enables Claude to fetch real-time train travel information and disruptions using the official Dutch NS API.
 - [OneBusAway MCP Server](https://github.com/cyanheads/onebusaway-mcp-server) - Queries OneBusAway transit APIs for stops, routes, real-time arrivals, vehicle positions, schedules, and service alerts.
