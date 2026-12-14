@@ -919,6 +919,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Nevent](https://github.com/nevent-dev/mcp-nevent) - Hosted MCP server for marketing analytics, audience segments, campaigns, templates, deliverability, and paid media.
 - [OrbiAds](https://github.com/OrbiAds/Orbiads-GAM-MCP) - Hosted OAuth MCP server for managing Google Ad Manager networks.
 - [Revenue Scout](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved social media leads and their source posts and preparing replies for review. Requires a Revenue Scout account and scoped authorization.
+- [betterfind AI](https://github.com/Spirallab-official/betterfind-mcp) - Hosted MCP server that shows how often ChatGPT, Gemini, Perplexity and Claude recommend your business, which competitors they name instead, and what to change; remote MCP at https://app.betterfind.ai/mcp with OAuth sign-in, plus a free no-account check of what ChatGPT says about a website.
 - [Robot Speed](https://github.com/robot-speed/mcp) - Hosted MCP server for SEO audits, keyword research, site content management, and client reports.
 - [SiteAudit](https://github.com/vdalhambra/siteaudit-mcp) - MCP server for website SEO, performance, security, and broken-link audits.
 - [DataForSEO MCP Server](https://github.com/dataforseo/mcp-server-typescript) - Provides search results, keyword research, and related SEO data through the DataForSEO API.
