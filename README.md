@@ -416,6 +416,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Discord](https://github.com/v-3/discordmcp) - Discord MCP Server for Claude Integration
 - [Discord](https://github.com/SaseQ/discord-mcp) - A Model Context Protocol (MCP) server for the Discord integration with MCP-compatible applications like Claude Desktop.
 - [Email](https://github.com/Shy2593666979/mcp-server-email) - Sends and receives emails, manages attachments, and searches files via pattern matching
+- [email-validation.org](https://email-validation.org/docs/mcp/) - Official hosted MCP server that checks whether recipient addresses can receive mail before a campaign, import, or sign-up, without sending a message; single checks and bulk list jobs over Streamable HTTP with an API key or OAuth.
 - [Ethora](https://github.com/dappros/ethora-mcp-server) - MCP server for the open-source Ethora chat and messaging platform: create apps, rooms and users, send and search messages, deploy AI agents and RAG chatbots, and generate a website chat widget.
 - [GitHub Discussions](https://github.com/orgs/modelcontextprotocol/discussions) - Facilitates community discussion and collaboration on GitHub repositories
 - [Gmail](https://github.com/GongRzhe/Gmail-MCP-Server) - A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop with auto authentication support. This server enables AI assistants to manage Gmail through natural language interactions.
@@ -1490,16 +1491,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
