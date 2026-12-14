@@ -830,6 +830,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [BioThings MCP](https://github.com/longevity-genie/biothings-mcp) - Provides MCP access to BioThings biomedical APIs and their research datasets.
 - [Google Health MCP](https://github.com/davidmosiah/google-health-mcp) - Reads user-authorized Google Health data locally through OAuth, including Fitbit and Pixel Watch data.
 - [Health Export MCP](https://github.com/PhilipAD/health-export-mcp) - Read-only, local access to 190 Apple Health metrics through an MCP server.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp) - Zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`) offering 15-language medical search, a medical knowledge graph, 16 WHO Asia-Pacific clinical calculators, and 5 installable `SKILL.md` skills.
 - [SynergyAge MCP](https://github.com/longevity-genie/synergy-age-mcp) - Queries SynergyAge data on genetic interventions and aging.
 
 ### Home Automation
