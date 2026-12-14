@@ -307,13 +307,17 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Business Applications
 
+- [CTO Rank](https://ctorank.com/api/) - Hosted MCP server (Streamable HTTP, OAuth) to search 420,000+ CTOs, CIOs and VPs of Engineering by role, company, technology and location. Endpoint `https://ctorank.com/mcp`.
 - [ERPNext MCP Server](https://github.com/rakeshgangwar/erpnext-mcp-server) - Queries and manages ERPNext documents, reports, and whitelisted methods.
 - [Eventtia MCP Server (official)](https://github.com/Eventtia/connect-mcp-server) - Manages events, attendees, registrations, agendas, check-ins and payments on Eventtia through a hosted remote server with OAuth sign-in.
 - [Kontent.ai MCP](https://github.com/kontent-ai/mcp-server) - Creates and manages Kontent.ai content items, content types, languages, taxonomies, and publishing workflows.
+- [JustBacked](https://justbacked.com/developers) - Hosted MCP server (Streamable HTTP, OAuth, membership) to search and track open roles at venture-backed startups that raised in the last six months, with application forms and a job tracker. Endpoint `https://justbacked.com/api/mcp`.
 - [Odoo MCP Server](https://github.com/ivnvxd/mcp-server-odoo) - Connects AI assistants to Odoo ERP records for search, retrieval, and data management.
 
 - [kintone MCP Server (official)](https://github.com/kintone/mcp-server) - Official server for working with kintone apps and records through MCP tools.
+- [StackWho](https://stackwho.com/api/) - Hosted MCP server (Streamable HTTP) for tech stack lookups: which companies use a technology, and what any company is built with. Endpoint `https://stackwho.com/mcp`.
 - [Taskade Workspace MCP](https://github.com/Taskade/mcp) - Official workspace server with tools for projects, tasks, agents, webhooks, knowledge bases, templates, and media.
+- [VCbacked Startup Jobs](https://www.vcbacked.co/mcp) - Hosted MCP server (Streamable HTTP, OAuth) for live jobs at recently funded startups: hiring companies, open roles and saved searches. Endpoint `https://app.vcbacked.co/api/mcp`.
 
 ### CAD and Design
 
@@ -698,7 +702,9 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### E-Commerce
 
+- [ReviewPromo](https://www.reviewpromo.com/mcp/) - Free hosted MCP server (Streamable HTTP, no auth) for referral codes and links (ClassPass, Eight Sleep, Lovesac, Quince and more) and who gets paid; links are the operator's referral links. Endpoint `https://www.reviewpromo.com/mcp`.
 - [Shopify](https://github.com/GeLi2001/shopify-mcp) - MCP server for Shopify api, usable on mcp clients such as Anthropic's Claude and Cursor IDE
+- [TestedPromos](https://testedpromos.com/mcp/) - Free hosted MCP server (Streamable HTTP, no auth) for promo codes and referral links verified daily (Quince, ClassPass, Eight Sleep, Rakuten and more); links are the operator's referral links. Endpoint `https://testedpromos.com/mcp`.
 - [WooCommerce MCP Server](https://github.com/techspawn/woocommerce-mcp-server) - Manages WooCommerce products, orders, customers, and store data through its REST API.
 
 
@@ -735,10 +741,12 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Finance
 
+- [AngelBacked](https://www.angelbacked.co/mcp) - Hosted MCP server (Streamable HTTP, API key) for 58,000+ angel investors and VCs: search by market and location, see portfolios and reveal emails. Endpoint `https://www.angelbacked.co/api/mcp`.
 - [Bankless Onchain](https://github.com/bankless/onchain-mcp) - Bringing the bankless onchain API to MCP
 - [Eulerpool](https://eulerpool.com/financial-data-api/mcp) - Hosted MCP server for institutional-grade financial data: stocks, ETFs, funds, crypto, forex, bonds, and macro (FRED/ECB/IMF/World Bank) via 157+ tools covering fundamentals, analyst estimates, ownership, insider & US-congress trades, and screeners. Free tier.
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - An MCP server for interacting with the Financial Datasets stock market API.
 - [Frankfurter MCP](https://github.com/anirbanbasu/frankfurtermcp) - Retrieves supported currencies and current or historical exchange rates and performs currency conversions through the Frankfurter API.
+- [LPbacked](https://lpbacked.com/developers/mcp) - Hosted MCP server (Streamable HTTP, no auth) for limited partner research: SEC Form D and Form ADV, Form 5500 pension plans, 990 foundations, 13F filers and endowments. Endpoint `https://lpbacked.com/mcp`.
 - [Norman MCP](https://github.com/norman-finance/norman-mcp-server) - Manages Norman invoices, clients, transactions, and accounting records through its API, with OAuth authentication for hosted access.
 - [Octagon](https://github.com/OctagonAI/octagon-mcp-server) - A free Model Context Protocol (MCP) server that integrates with Octagon API for investment research.
 - [AlphaVantage](https://github.com/calvernaz/alphavantage) - A MCP server for the stock market data API, Alphavantage API.
@@ -774,6 +782,8 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [TastyTrade Agent](https://github.com/ferdousbhai/tasty-agent) - Let Claude manage your tastytrade portfolio.
 - [Uniswap PoolSpy](https://github.com/kukapay/uniswap-poolspy-mcp) - An MCP server that tracks newly created liquidity pools on Uniswap across nine blockchain networks.
 - [vatnode](https://github.com/vatnode/vatnode-mcp) - Official MCP server for EU VAT validation via VIES, offline VAT rates for 45 European countries, and VAT number format checks.
+- [VC Sift](https://www.vcsift.com/api/) - Hosted MCP server (Streamable HTTP, OAuth) for 410,000+ VC and angel investors by stage, sector and country, with firm partner lists. Endpoint `https://www.vcsift.com/mcp`.
+- [VCbacked Startup Funding](https://www.vcbacked.co/mcp) - Hosted MCP server (Streamable HTTP, OAuth) for recently funded startups: rounds, amounts, investors, founders and contact details. Endpoint `https://app.vcbacked.co/api/mcp/companies`.
 - [WhaleTracker MCP](https://github.com/kukapay/whale-tracker-mcp) - A mcp server for tracking cryptocurrency whale transactions.
 - [Yahoo Finance MCP](https://github.com/narumiruna/yfinance-mcp) - Fetches stock data, news, and financial information via a Yahoo Finance API server
 - [ZBD](https://github.com/zebedeeio/zbd-mcp-server) - Enables Bitcoin Lightning payments within large language models
@@ -907,6 +917,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Get MCP Ads — Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) - Query Google Ads performance, Shopping and Performance Max reports, with optional preview-first campaign writes.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server for querying advertising, web analytics and CRM data connected to an Improvado account.
+- [JournalistDB](https://journalistdb.com/api/) - Hosted MCP server (Streamable HTTP, OAuth) to search 185,000+ journalists by beat, outlet and location, with verified emails, for PR outreach. Endpoint `https://journalistdb.com/mcp`.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to run audits, keyword research, meta tag optimization, schema markup, and paid-ad management.
 - [Open Strategy Partners Marketing Tools](https://github.com/open-strategy-partners/osp_marketing_tools) - A Model Context Protocol (MCP) server that empowers LLMs to use some of Open Srategy Partners' core writing and product marketing techniques.
 - [SEO Performance MCP](https://github.com/AutomateLab-tech/seo-performance-mcp) - Post-publish SEO performance server that unifies Google Search Console, GA4, Matomo, Clarity, and AI-citation signals per URL and emits a per-URL verdict (refresh, expand, merge, or kill) for every published page.
@@ -1083,6 +1094,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 <br><br>
 
 - [Kagi Search](https://github.com/kagisearch/kagimcp) - A Model Context Protocol (MCP) server for Kagi search.
+- [RequestProduct](https://www.requestproduct.com/agents) - Hosted MCP server (Streamable HTTP, no auth to read) that finds software fitting a need from a community directory of product requests, and lets agents browse what people are asking for; optional personal key to post, suggest and vote. Endpoint `https://www.requestproduct.com/mcp`.
 - [Worklittle Jobs](https://github.com/worklittle/jobs-mcp) - Search 4M+ jobs by visa, salary, and distance; swipe to apply and save roles to a Worklittle account. Remote OAuth MCP at `https://mcp.worklittle.com/`; [setup docs](https://docs.worklittle.com/mcp); support@worklittle.com.
 - [Search1API MCP](https://github.com/fatwang2/search1api-mcp) - A Model Context Protocol (MCP) server offering web search, news search, content extraction, and deep reasoning capabilities via Search1API
 - [DevRev](https://github.com/kpsunil97/devrev-mcp-server) - Searches and retrieves information from DevRev using its APIs
@@ -1245,6 +1257,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Travel and Transportation
 
+- [AwardClaw](https://www.awardclaw.com/agents) - Hosted MCP server (Streamable HTTP, API key) for business and first class award seat alerts, saver availability search, trip watches and points news. Endpoint `https://www.awardclaw.com/api/mcp`.
 - [FlightRadar24](https://github.com/sunsetcoder/flightradar24-mcp-server) - Model Context Protocol server for Flight Tracking
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill) - Hosted MCP server providing live flight prices, booking links, and airport lookup for AI agents.
 - [MAQAMI Travel](https://github.com/negm17111995/mcp-server) - Official MAQAMI MCP server for hotel and flight booking: search live rates across 3M+ hotels, then prebook and book. Hosted Streamable HTTP endpoint, no API key.
