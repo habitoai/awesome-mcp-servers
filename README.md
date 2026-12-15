@@ -1009,6 +1009,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [CalDAV MCP](https://github.com/dominik1001/caldav-mcp) - Lists calendars and manages calendar events and tasks on authenticated CalDAV servers.
 - [ExcelMCP](https://github.com/haris-musa/excel-mcp-server) - Reads and writes Microsoft Excel workbooks through MCP.
+- [KiteTasks](https://github.com/Kitetasks/kitetasks-mcp) - Hosted server for Google Tasks and read-only Google Calendar: plans a day around your events and manages tasks, with Google OAuth sign-in.
 - [Microsoft 365 MCP Server](https://github.com/Softeria/ms-365-mcp-server) - Connects MCP clients to Microsoft 365 and Office services through Microsoft Graph, with a read-only mode.
 - [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) - Connects AI clients to Gmail, Calendar, Drive, Docs, Sheets, and other Google Workspace services.
 - [Paperless-NGX MCP](https://github.com/baruchiro/paperless-mcp) - Searches and manages Paperless-NGX documents, tags, correspondents, document types, notes, and custom fields through its API.
