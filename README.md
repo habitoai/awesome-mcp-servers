@@ -886,6 +886,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [CanLII MCP](https://github.com/Vaquill-AI/canlii-mcp) - Browses Canadian court decisions and legislation metadata and retrieves citation relationships; requires a CanLII API key.
 - [Fonciq](https://github.com/fonciq-dev/fonciq-mcp) - Connecteur MCP indépendant pour consulter le Registre foncier du Québec (index des immeubles, lots, documents) depuis votre assistant IA. / Independent MCP connector for Québec land registry lookups from your AI assistant.
 - [OpenAgreements Checklist MCP](https://github.com/open-agreements/open-agreements/tree/main/packages/checklist-mcp) - Creates and updates deal checklists, validates proposed changes, and imports or renders DOCX checklist documents.
+- [OpenFile](https://joinopenfile.com/docs/mcp?ref=awesome-mcp-habitoai) - Hosted MCP server to form a U.S. company or file a U.S. trademark: state fees, quotes, live USPTO search, and drafts the owner signs.
 
 ### Location Services
 
