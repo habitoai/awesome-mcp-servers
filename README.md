@@ -294,6 +294,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [FireCrawl](https://github.com/vrknetha/mcp-server-firecrawl) - Official Firecrawl MCP Server - Adds powerful web scraping to Cursor, Claude and any other LLM clients.
 - [MCP Playwright Server](https://github.com/Automata-Labs-team/MCP-Server-Playwright) - MCP server for browser automation using Playwright
 - [Mobile MCP](https://github.com/mobile-next/mobile-mcp) - Model Context Protocol Server for Mobile Automation and Scraping
+- [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - Runs browser checks in local Chromium profiles that keep each test user signed in separately.
 - [OmniParser AutoGUI MCP](https://github.com/NON906/omniparser-autogui-mcp) - Automatic operation of on-screen GUI.
 - [Playwright MCP Server](https://github.com/executeautomation/mcp-playwright) - Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌
 - [Playwright Plus MCP Server](https://github.com/blackwhite084/playwright-plus-python-mcp) - A server providing Playwright-based web automation tools and a simple note storage system for prompt generation
