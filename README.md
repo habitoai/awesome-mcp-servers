@@ -905,6 +905,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Marketing
 
+- [FastestRank](https://github.com/fastestrank/fastestrank) - Hosted MCP server for live SEO data, SERP analysis, keyword metrics, rank tracking, and site audits for AI agents.
 - [Get MCP Ads — Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) - Query Google Ads performance, Shopping and Performance Max reports, with optional preview-first campaign writes.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server for querying advertising, web analytics and CRM data connected to an Improvado account.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to run audits, keyword research, meta tag optimization, schema markup, and paid-ad management.
