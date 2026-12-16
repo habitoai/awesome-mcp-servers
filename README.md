@@ -304,6 +304,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Safari MCP](https://github.com/achiya-automation/safari-mcp) - Automates native Safari on macOS through browser-control tools.
 - [SnapDiff MCP](https://github.com/corralimited/snapdiff-mcp) - Visually compares web pages and reports highlighted differences.
 - [UI-TARS Browser MCP Server](https://github.com/bytedance/UI-TARS-desktop/tree/main/packages/agent-infra/mcp-servers/browser) - Automates browsers with Puppeteer, using accessibility data for navigation and interaction with optional screenshot-based vision tools.
+- [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local Rust MCP server and Chrome extension for driving your signed-in Chrome and desktop apps in the background.
 
 ### Business Applications
 
