@@ -317,19 +317,19 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### CAD and Design
 
-- [FreeCAD MCP](https://github.com/neka-nat/freecad-mcp) - Connects MCP clients to FreeCAD for creating and editing 3D models.
-- [KiCad MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server) - Connects MCP clients to KiCad for schematic and printed circuit board design workflows.
-- [Revit MCP Server](https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python) - Connects MCP clients to Autodesk Revit models through a pyRevit integration.
 - [3ds Max MCP Server](https://github.com/cl0nazepamm/3dsmax-mcp) - Creates and edits 3ds Max scenes, objects, materials, and renders through MCP.
-- [OpenSCAD MCP Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) - Creates, edits, and renders local OpenSCAD models and exports geometry.
-- [TouchDesigner MCP](https://github.com/8beeeaaat/touchdesigner-mcp) - Provides tools, prompts, and resources for TouchDesigner creative coding workflows.
-
 - [Altium Designer MCP](https://github.com/embedded-society/altium-designer-mcp) - Creates and manages Altium component-library files through MCP.
 - [build123d MCP](https://github.com/pzfreo/build123d-mcp) - Exposes build123d CAD modeling and inspection tools to AI clients.
+- [CADground](https://github.com/flatlogic/cadground) - Connects MCP clients to a local 3D workspace for inspecting real-world scans, taking measurements and reconstructing editable CAD.
 - [Design Token Bridge MCP](https://github.com/kenneives/design-token-bridge-mcp) - Imports and exports design tokens between supported design tools and formats.
 - [Figwright](https://github.com/awdr74100/figwright) - Provides two-way Figma integration through an MCP server and companion plugin.
+- [FreeCAD MCP](https://github.com/neka-nat/freecad-mcp) - Connects MCP clients to FreeCAD for creating and editing 3D models.
+- [KiCad MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server) - Connects MCP clients to KiCad for schematic and printed circuit board design workflows.
 - [Mint MCP Server](https://mcp.mint.gg/) - Hosted Streamable HTTP server that generates and revises 3D models from text or reference images as GLB; requires a Mint account and uses paid Mint Credits.
 - [Mockit MCP](https://github.com/karyaboyraz/mockit-mcp) - Creates iOS interface mockups from prompts using a Playwright-based renderer.
+- [OpenSCAD MCP Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) - Creates, edits, and renders local OpenSCAD models and exports geometry.
+- [Revit MCP Server](https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python) - Connects MCP clients to Autodesk Revit models through a pyRevit integration.
+- [TouchDesigner MCP](https://github.com/8beeeaaat/touchdesigner-mcp) - Provides tools, prompts, and resources for TouchDesigner creative coding workflows.
 
 ### Chemistry
 
