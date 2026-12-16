@@ -68,6 +68,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Aerospace and Space
 - [Orbit Sentinel MCP](https://github.com/viventine-space/orbit-sentinel-mcp) - Queries space regulatory filings and licensing data from FCC, ITU, UNOOSA, and FAA sources through the Orbit Sentinel API.
+- [Vigi-Sky FR MCP](https://github.com/drakkB/vigisky-fr-mcp) - Free French & European remote MCP server (`https://vigi-sky.fr/mcp`, 29 tools, no auth) for ISS & Starlink SGP4 passes (325 FR/BE/CH cities), NOAA aurora France, JPL DE421 2027 solar eclipse & rational sky-light verification.
 
 ### AI Services
 
