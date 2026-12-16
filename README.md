@@ -1004,6 +1004,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Google Calendar](https://github.com/v-3/google-calendar) - Manages and schedules events, meetings, and free time slots
 
 - [Inkra MCP Server](https://github.com/juergenkoller-software/inkra-mcp) - Connects MCP clients to the native macOS Inkra Markdown editor.
+- [Relay MCP](https://relay.md/mcp) - Obsidian MCP server for Claude and ChatGPT. Read and edit notes in selected Relay Cloud folders.
 
 ### Office Productivity
 
