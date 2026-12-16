@@ -267,6 +267,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Placid.app](https://github.com/felores/placid-mcp-server) - Generate image and video creatives using Placid.app templates in MCP compatible hosts
 - [Rijksmuseum MCP](https://github.com/r-huijts/rijksmuseum-mcp) - Rijksmuseum MCP integration for artwork exploration and analysis
 - [ScoreLook](https://scorelook.fr/scorelook-mcp) - French AI styling atelier (Capucine): complete sourced outfits, piece hubs, shopping criteria and weather-aware looks. Remote MCP at https://scorelook.fr/mcp (no auth, read-only).
+- [ScoreLook US](https://scorelook.style/mcp-server) - US real-leather label decoder (FTC 16 CFR Part 24), 226 verified US real-leather pieces across 44 brands, 50-state NOAA climate & clothing sales-tax atlas, Rust price watch & outfit makeup engine. Remote MCP at https://scorelook.style/mcp (15 tools, no auth, read-only).
 - [VideoOverlayKit](https://github.com/alichherawalla/video-overlay-kit) - Local MCP server for rendering animated b-roll overlays for short-form and landscape videos.
 - [ElevenLabs (hosted MCP)](https://elevenlabs.io/docs/agents-platform/operate/hosted-mcp) - Official OAuth-hosted MCP server for speech generation and audio processing. Endpoint: `https://api.elevenlabs.io/v1/mcp`.
 
