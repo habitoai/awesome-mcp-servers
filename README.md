@@ -1176,6 +1176,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Posthive](https://github.com/AstaBlackClove/posthive) - Self-hosted social media scheduling and publishing with MCP tools for managing posts.
 - [Velog MCP](https://github.com/milcho0604/velog-mcp) - Reads, drafts, publishes, and backs up Velog articles.
 - [Wenyan MCP Server](https://github.com/caol64/wenyan-mcp) - Formats Markdown and prepares content for publication to WeChat and other supported platforms.
+- [XFeedAPI](https://github.com/xfeedapi/xfeedapi-mcp) - Hosted Streamable HTTP and stdio MCP server for public X (Twitter) profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists.
 
 ### Sports and Fitness
 
