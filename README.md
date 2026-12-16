@@ -678,6 +678,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [EvalView](https://github.com/hidai25/eval-view) - Snapshot-tests AI agent behavior and detects regressions between runs.
 - [GodotLens MCP](https://github.com/pzalutski-pixel/godotlens-mcp) - Queries Godot project symbols, signatures, references, and scene wiring.
 - [LynxMCP](https://github.com/lorenzo-cambiaghi/LynxMCP) - Answers local code relationship questions such as call sites and change impact.
+- [TestMu Embody](https://github.com/LambdaTest/embody) - Hosted MCP server that leases machines to AI agents by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops. Agents see the screen, tap, type, run commands and read device logs. OAuth sign-in; free plan with 500 credits, then paid per minute. Endpoint: https://embody-mcp.lambdatest.com/mcp
 
 ### Diagramming and Visualization
 
