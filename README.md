@@ -1069,6 +1069,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Hacker News MCP](https://github.com/imprvhub/mcp-claude-hackernews) - Browses Hacker News stories, rankings, searches, and comments.
 - [OmniSeek](https://github.com/Battam1111/omniseek) - Self-hosted research tools for searching podcasts, social discussions, web sources, and multilingual content.
 - [OpenPitch](https://github.com/Avierovich/openpitch) - Read-only, source-backed intelligence on AI startups, companies, and industry events.
+- [Restaurant Web Presence](https://github.com/Samjyw/restaurant-web-presence) - Compare restaurant website coverage across 11 cities and fetch cited reports from Porch & Paige over Streamable HTTP without an API key.
 - [Scholar RAG MCP](https://github.com/notwhiteblank/scholar-rag-mcp) - Builds a searchable academic-paper knowledge base from local PDFs.
 - [TechTrend MCP](https://github.com/salwks/mcp-techTrend) - Collects academic, code, and medical-device regulatory trends from multiple sources.
 
