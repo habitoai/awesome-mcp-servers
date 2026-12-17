@@ -875,6 +875,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Language and Translation
 
+- [Korean Romanize](https://korean-romanize.pages.dev/home) - Free hosted MCP server (no API key) that converts Korean Hangul addresses, place names and text to the official Revised Romanization of Korean.
 - [Lara Translate MCP](https://github.com/translated/lara-mcp) - Translates text, detects languages, and manages translation memories and glossaries through the Lara API.
 - [Live Translate MCP](https://github.com/waxberry-dev/live-translate-mcp) - Translates English and Mandarin speech in real time using Whisper, Claude, and Piper.
 - [Pronounce MCP](https://github.com/anzy-renlab-ai/pronounce) - Returns sourced pronunciation guidance and audio for developer terminology.
