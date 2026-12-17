@@ -272,6 +272,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [AlphaBanana MCP](https://github.com/tasopen/mcp-alphabanana) - Generates image assets through Google Gemini for MCP clients.
 - [Aseprite MCP](https://github.com/diivi/aseprite-mcp) - Controls Aseprite for pixel art and sprite animation through a broad set of tools.
+- [Claude Codex MCP](https://github.com/x0doit/claude-codex-mcp) - Bridge from Claude Code / Claude Desktop to the OpenAI Codex desktop app for image generation and edits with verified transparency, GIF/APNG animations, second opinions and delegated tasks through your ChatGPT account (no API key).
 - [gen-image MCP](https://github.com/yuluo688/gen-image-mcp) - Generates and edits project images through a user-selected OpenAI-compatible or Gemini endpoint.
 
 ### Bioinformatics
