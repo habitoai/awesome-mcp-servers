@@ -962,6 +962,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" alt="Monitoring animation" width="400">
 <br><br>
 
+- [Agnost AI MCP](https://docs.agnost.ai/agnost-mcp-server) - Hosted MCP server (`https://mcp.agnost.ai/mcp`, OAuth) for querying production AI agent conversations, tool-call failures, patterns, alerts and eval experiments in Agnost AI.
 - [ax](https://github.com/Necmttn/ax) - Local-first telemetry and memory MCP server for AI coding agents, exposing recall, session drill-down, cost analytics, skill and hook usage, dispatches, and workflow evidence
 - [Edge Delta MCP](https://github.com/edgedelta/edgedelta-mcp-server) - Queries observability logs, metrics, traces, and dashboards and manages pipeline configuration, deployment, and live captures.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - Provides programmatic access to Grafana dashboards, data sources, and alerting features via the Model Context Protocol
