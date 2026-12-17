@@ -1349,6 +1349,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Ashra MCP Server](https://github.com/getrupt/ashra-mcp) - A Model Context Protocol server for Ashra
 - [Awesome MCP Clients](https://github.com/punkpeye/awesome-mcp-clients/) - A collection of MCP clients.
 - [Awesome MCP Servers by appcypher](https://github.com/appcypher/awesome-mcp-servers) - Awesome MCP Servers - A curated list of Model Context Protocol servers
+- [Awesome MCP Servers by open-lists](https://github.com/open-lists/awesome-mcp-servers) - Open-source MCP servers grouped by what they give an AI client access to
 - [Awesome MCP Servers by punkpeye](https://github.com/punkpeye/awesome-mcp-servers) - A collection of MCP servers.
 - [Awesome MCP Servers by wong2](https://github.com/wong2/awesome-mcp-servers) - A curated list of Model Context Protocol (MCP) servers
 - [BearMCP](https://github.com/bart6114/my-bear-mcp-server/) - Provides read-only access to Bear notes for AI assistants via the Model Context Protocol (MCP)
