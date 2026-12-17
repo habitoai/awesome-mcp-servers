@@ -730,6 +730,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Backup](https://github.com/hexitex/MCP-Backup-Server) - A Model Context Protocol (MCP) server implementation that provides file backup and restoration capabilities
 - [fast-filesystem-mcp](https://github.com/efforthye/fast-filesystem-mcp) - Advanced filesystem operations with large file handling capabilities and Claude-optimized features. Provides fast file reading/writing, sequential reading for large files, directory operations, file search, and streaming writes with backup & recovery.
+- [Formise PDF MCP](https://github.com/leonvarga-dev/formise-pdf-mcp) - Zero-upload local PDF MCP server and CLI to detect Dynamic XFA ("Please wait...") forms, catch leaked SSNs/PII under black-box redactions, and strip PDF JavaScript.
 - [MarkItDown MCP](https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp) - Convert local files, data URIs, and web resources into Markdown through Microsoft's MarkItDown library.
 - [MCP Filesystem Server](https://github.com/mark3labs/mcp-filesystem-server) - Go server implementing Model Context Protocol (MCP) for filesystem operations.
 
@@ -875,6 +876,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Language and Translation
 
+- [ContextCat Stories MCP](https://github.com/leonvarga-dev/contextcat-stories-mcp) - Zero-dependency MCP server giving AI assistants access to 118 free interactive graded mystery stories across 39 languages with word-in-context glosses.
 - [Lara Translate MCP](https://github.com/translated/lara-mcp) - Translates text, detects languages, and manages translation memories and glossaries through the Lara API.
 - [Live Translate MCP](https://github.com/waxberry-dev/live-translate-mcp) - Translates English and Mandarin speech in real time using Whisper, Claude, and Piper.
 - [Pronounce MCP](https://github.com/anzy-renlab-ai/pronounce) - Returns sourced pronunciation guidance and audio for developer terminology.
@@ -1490,16 +1492,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
