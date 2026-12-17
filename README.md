@@ -314,6 +314,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [kintone MCP Server (official)](https://github.com/kintone/mcp-server) - Official server for working with kintone apps and records through MCP tools.
 - [Taskade Workspace MCP](https://github.com/Taskade/mcp) - Official workspace server with tools for projects, tasks, agents, webhooks, knowledge bases, templates, and media.
+- [Trades-Runtime](https://github.com/AzielEliab/trades-runtime) - Local-first BYO MCP runtime for HVAC, plumbing, electrical, sewer, and cross-trades shop operations, with approval-gated local writes and a public read-only demo endpoint that holds no tenant data.
 
 ### CAD and Design
 
