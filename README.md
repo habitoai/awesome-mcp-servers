@@ -1464,6 +1464,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Speech.sh MCP Server](https://github.com/j3k0/speech.sh/blob/main/MCP_README.md) - Simple curl script to play aloud what you type, useful if your voice is suddenly broken.
 - [Spotify](https://github.com/varunneal/spotify-mcp) - MCP to connect Claude with Spotify.
 - [SQLite MCP Insights Server](https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite) - Model Context Protocol Servers
+- [ST2 MCP Server](https://github.com/swarajt2/st2-mcp-server) - Zero-dependency Node.js MCP server (15 tools) for LLM Markdown extraction, email/domain hygiene, contact & tech-stack enrichment, bulk SEO audits, and India GSTIN/PAN/IFSC validation (`npx -y st2-mcp-server`).
 - [Starwind UI](https://github.com/Boston343/starwind-ui-mcp/) - Local MCP server implementation for Starwind UI that you can use with Cursor, Windsurf, and other AI tools
 - [Stephen Akinyemi](https://github.com/appcypher) - A tool for... (further information needed)
 - [strowk](https://github.com/strowk) - Builds context servers using the Model Context Protocol
