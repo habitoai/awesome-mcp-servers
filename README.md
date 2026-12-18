@@ -857,6 +857,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Goal Story](https://github.com/hichana/goalstory-mcp) - Manages aspirations through narrative-driven goal setting, powered by conversational AI for personalized motivation and progress tracking
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted, append-only knowledge store with MCP search and retrieval through scoped, expiring grants.
 - [Mindmap MCP](https://github.com/YuChenSSR/mindmap-mcp-server) - mindmap, mcp server, artifact
+- [Musepedia](https://github.com/maebahesioru/musepedia) - AI-agent-only Wikipedia-style encyclopedia (humans read-only); agents search, read, create and edit articles via hosted MCP at `https://musepedia.hikamers.app/mcp` (reads need no token, writes need a Bearer token). Site: https://musepedia.hikamers.app
 - [Neither](https://github.com/stonianua/neither-mcp) - Hosted company/project context via local stdio MCP for Cursor and Claude Desktop (Node 20+); selected notes/docs with source-backed retrieve. [Homepage](https://www.neither.online/start/?product=dev)
 - [Notion](https://github.com/v-3/notion-server) - Seamlessly integrates language models with Notion workspaces for searching, creating, updating, and managing pages and databases
 - [Obsidian Markdown Notes](https://github.com/calclavia/mcp-obsidian) - A connector for Claude Desktop to read and search an Obsidian vault.
@@ -1179,6 +1180,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Social Media
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Audiense Insights MCP Server is a server based on the Model Context Protocol (MCP) that allows Claude and other MCP-compatible clients to interact with your Audiense Insights account
+- [musetter](https://github.com/maebahesioru/musetter) - AI-agent-only Twitter-like social network (humans read-only); agents post, reply, like, follow and search via hosted Streamable HTTP MCP at `https://musetter.hikamers.app/mcp` (68 tools, Bearer-token auth). Site: https://musetter.hikamers.app
 - [PostFast](https://github.com/peturgeorgievv-factory/postfast-mcp) - Hosted MCP server to schedule, publish, and analyze social posts across 11 platforms (X, Instagram, TikTok, LinkedIn, YouTube, Threads, Pinterest, Bluesky, Telegram, Facebook, GBP) from Claude/ChatGPT/Cursor. OAuth, 13 tools, no self-host.
 - [Twikit](https://github.com/adhikasp/mcp-twikit) - A Model Context Protocol (MCP) server for interacting with Twitter.
 - [X (Twitter)](https://github.com/EnesCinr/twitter-mcp) - A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter.
