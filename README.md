@@ -291,6 +291,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Browser-Use MCP Server](https://github.com/co-browser/browser-use-mcp-server) - Browse the web, directly from Cursor etc.
 - [BrowserControl](https://github.com/eyalzh/browser-control-mcp) - An MCP server paired with a browser extension that enables LLM clients to control the user's browser.
 - [Fetcher](https://github.com/jae-jae/fetcher-mcp) - MCP server for fetch web page content using Playwright headless browser.
+- [FineData MCP Server](https://github.com/quality-network/finedata-mcp) - Web scraping, anti-bot bypass, JS rendering, residential proxies, batch scraping, and structured Google Search via MCP.
 - [FireCrawl](https://github.com/vrknetha/mcp-server-firecrawl) - Official Firecrawl MCP Server - Adds powerful web scraping to Cursor, Claude and any other LLM clients.
 - [MCP Playwright Server](https://github.com/Automata-Labs-team/MCP-Server-Playwright) - MCP server for browser automation using Playwright
 - [Mobile MCP](https://github.com/mobile-next/mobile-mcp) - Model Context Protocol Server for Mobile Automation and Scraping
