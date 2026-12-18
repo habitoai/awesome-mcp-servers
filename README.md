@@ -259,6 +259,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Amazon Translate MCP Server](https://github.com/awslabs/mcp/tree/main/src/amazon-translate-mcp-server) - Translates text and documents with Amazon Translate and supports batch and custom terminology workflows.
 - [DeepL MCP Server](https://github.com/DeepL/deepl-mcp-server) - Translates text and documents, rephrases content, and looks up glossary and style rules through DeepL.
 - [MiniMax MCP](https://github.com/MiniMax-AI/MiniMax-MCP) - Exposes MiniMax text-to-speech, image-generation, and video-generation APIs through MCP.
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ### Art and Culture
 
