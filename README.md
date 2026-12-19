@@ -722,6 +722,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Environment and Nature
 - [Ambee MCP](https://github.com/ambeelabs/ambee-mcp) - Retrieves current and forecast air quality, pollen, and weather data through the Ambee API; requires an API key.
 - [BirdNET-Go MCP](https://github.com/zax0rz/birdnet-go-mcp) - Provides read-only access to BirdNET-Go detections, species summaries, observatory health, and recorded audio clips.
+- [EUDR GeoJSON Compliance Validator](https://apify.com/nathanmyers/eudr-geojson-compliance-validator) - Validates EU Deforestation Regulation (EUDR) TRACES GeoJSON files for geometry, 6-decimal WGS84, and 4ha rules. (Streamable HTTP, OAuth, $25/1k PPE, $5/mo free credit, Remote MCP: https://mcp.apify.com/?tools=nathanmyers/eudr-geojson-compliance-validator)
 - [GBIF Biodiversity MCP](https://github.com/cyanheads/gbif-biodiversity-mcp-server) - Searches GBIF taxonomy, species occurrences, datasets, and publishers through read-only MCP tools.
 - [iNaturalist MCP Server](https://github.com/cyanheads/inaturalist-mcp-server) - Searches iNaturalist wildlife observations and taxa by place and date, with tools for identification threads, species counts, phenology, and similar taxa.
 - [NEPA MCP Toolkit](https://github.com/pnnl/nepa-mcp) - Provides MCP tools for federal environmental and regulatory data research, geospatial screening, and interactive mapping in NEPA workflows.
@@ -822,6 +823,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Apple Health MCP](https://github.com/the-momentum/apple-health-mcp-server) - Imports and queries exported Apple Health records using DuckDB, ClickHouse, or Elasticsearch.
 - [CareClinic Health Tracker](https://github.com/tandemloop/careclinic_mcp) - Remote OAuth MCP server for tracking symptoms, mood, medications, and wellness check-ins.
+- [EU CTIS Clinical Trials](https://apify.com/nathanmyers/eu-ctis-clinical-trials) - Searches the EMA EU Clinical Trials Information System (CTIS) and returns normalized trial JSON records. (Streamable HTTP, OAuth, $5/1k PPE, Remote MCP: https://mcp.apify.com/?tools=nathanmyers/eu-ctis-clinical-trials)
 - [FHIR MCP](https://github.com/the-momentum/fhir-mcp-server) - Queries FHIR healthcare resources, including patients, conditions, encounters, and observations, through a configured FHIR server.
 - [Fulcra Context MCP](https://github.com/fulcradynamics/fulcra-context-mcp) - Queries Fulcra workouts, health metrics, and contextual time-series data and manages user annotations.
 - [WSO2 FHIR MCP Server](https://github.com/wso2/fhir-mcp-server) - Connects to FHIR APIs to discover capabilities, search and read resources, and create, update, or delete them with OAuth2 authorization.
@@ -1016,6 +1018,8 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Open Data
 
+- [Israel Companies KYB API](https://apify.com/nathanmyers/israel-companies-kyb-api) - Queries Israeli Corporations Authority (רשם החברות) via data.gov.il for live KYB, חברה מפרה, and liquidation status. (Streamable HTTP, OAuth, $10/1k PPE, Remote MCP: https://mcp.apify.com/?tools=nathanmyers/israel-companies-kyb-api)
+- [Israel Gov Tenders API](https://apify.com/nathanmyers/israel-gov-tenders-api) - Extracts structured Israeli government tenders and sole-source exemption notices (הודעות פטור) from mr.gov.il. (Streamable HTTP, OAuth, $4/1k PPE, Remote MCP: https://mcp.apify.com/?tools=nathanmyers/israel-gov-tenders-api)
 - [Israel Statistics MCP](https://github.com/reuvenaor/israel-statistics-mcp) - Queries Israeli Central Bureau of Statistics price indices, historical time series, index categories, and price-linkage calculations.
 - [KRS Poland MCP](https://github.com/pkolawa/krs-poland-mcp-server) - Retrieves current and historical entity records from Poland's National Court Register using a KRS number.
 - [MCP Brasil](https://github.com/Mcp-Brasil/mcp-brasil) - Connects to 70 Brazilian public-data sources covering government, finance, law, elections, health, education, and more.
@@ -1132,6 +1136,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) - Connects to Binary Ninja for function analysis, decompilation, cross references, annotations, and reverse-engineering workflows.
 - [CLI-MCP Secure Server](https://github.com/MladenSU/cli-mcp-server) - Command line interface for MCP clients with secure execution and customizable security policies
+- [Cloud & AI Crawler IP Lookup](https://apify.com/nathanmyers/cloud-ai-crawler-ip-lookup) - Verifies IP addresses against live AWS, Azure, GCP, Cloudflare, GPTBot, ClaudeBot, and PerplexityBot ranges. (Streamable HTTP, OAuth, $2/1k PPE, Remote MCP: https://mcp.apify.com/?tools=nathanmyers/cloud-ai-crawler-ip-lookup)
 - [Code Sandbox](https://github.com/Automata-Labs-team/code-sandbox-mcp) - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
 - [Cycode CLI MCP](https://github.com/cycodehq/cycode-cli) - Experimental MCP mode for the Cycode CLI, exposing status checks and file or path scans for secrets, dependency vulnerabilities and license issues, IaC misconfigurations, and SAST findings.
 - [Descope](https://github.com/descope-sample-apps/descope-mcp-server) - Provides a server interface for interacting with Descope's Management APIs to search and retrieve project information
@@ -1490,16 +1495,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
