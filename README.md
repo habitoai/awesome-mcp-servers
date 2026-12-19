@@ -747,6 +747,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Bankless Onchain MCP](https://github.com/Bankless/onchain-mcp/) - Bringing the bankless onchain API to MCP
 - [Base Free USDC Transfer](https://github.com/magnetai/mcp-free-usdc-transfer) - MCP (Model Context Protocol) server - free usdc transfer powered by Coinbase CDP
 - [Bitcoin MCP Server](https://github.com/AbdelStark/bitcoin-mcp) - Bitcoin & Lightning Network MCP Server.
+- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Hosted MCP server for getting swap quotes, checking bridge routes and comparing lending markets.
 - [BSC-MCP Server](https://github.com/TermiX-official/bsc-mcp) - Executes Binance Smart Chain transactions, including BNB and BEP-20 token transfers, via the Model Context Protocol
 - [Claude Crypto Trader](https://github.com/SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop.git) - Provides real-time cryptocurrency market data and historical charts via the CoinGecko API for Claude Desktop
 - [Claude YFinance Trader](https://github.com/SaintDoresh/YFinance-Trader-MCP-ClaudeDesktop.git) - Provides real-time stock data, company information, and trading capabilities within Claude Desktop
