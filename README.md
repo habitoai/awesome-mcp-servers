@@ -1016,6 +1016,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Open Data
 
+- [Alertadata](https://alertadata.com/agents) - Remote MCP server at https://alertadata.com/mcp (no token needed for previews) that queries one normalized daily index of public tenders from 34 official portals in 27 jurisdictions, job postings from 155 sources, company registers and an economic calendar.
 - [Israel Statistics MCP](https://github.com/reuvenaor/israel-statistics-mcp) - Queries Israeli Central Bureau of Statistics price indices, historical time series, index categories, and price-linkage calculations.
 - [KRS Poland MCP](https://github.com/pkolawa/krs-poland-mcp-server) - Retrieves current and historical entity records from Poland's National Court Register using a KRS number.
 - [MCP Brasil](https://github.com/Mcp-Brasil/mcp-brasil) - Connects to 70 Brazilian public-data sources covering government, finance, law, elections, health, education, and more.
