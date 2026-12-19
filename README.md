@@ -1065,6 +1065,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Astronomy Oracle](https://github.com/gregario/astronomy-oracle) - Provides astronomical catalog data and observing-session visibility planning.
 - [Data Aggregator MCP](https://github.com/musharna/data-aggregator-mcp) - Searches and retrieves research data across archives, omics registries, and scholarly literature.
+- [Gradually AI Benchmarks](https://www.gradually.ai/) - Hosted read-only MCP for looking up the Gradually Meta-Score for language models and GraduallyBench results for image and speech models. Streamable HTTP at `https://mcp.gradually.ai/mcp`, no account or API key.
 - [Grounding AI](https://github.com/andyliszewski/grounding-ai) - Creates a local document corpus for evidence-grounded agent answers.
 - [Hacker News MCP](https://github.com/imprvhub/mcp-claude-hackernews) - Browses Hacker News stories, rankings, searches, and comments.
 - [OmniSeek](https://github.com/Battam1111/omniseek) - Self-hosted research tools for searching podcasts, social discussions, web sources, and multilingual content.
