@@ -1032,6 +1032,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Atlassian MCP Server (community)](https://github.com/sooperset/mcp-atlassian) - Integrates Confluence and Jira with MCP clients.
 - [Basecamp MCP Server](https://github.com/georgeantonopoulos/Basecamp-MCP-Server) - Connects to Basecamp 3 to search projects and manage to-dos, card tables, messages, documents, and comments through OAuth.
 - [Cue-Queue](https://cue-queue.com) - Turn business processes into AI workflows: one workspace where your team and its AI assistants do the work together. Hosted at `https://mcp.cue-queue.com` (OAuth).
+- [Grindmode](https://grindmode.app/en/connect-your-ai/) - Local MCP server built into the Grindmode Mac app: 28 tools to read the day, manage tasks, drive the per-task timer and review tracked time over stdio.
 - [Jira Context MCP](https://github.com/rahulthedevil/Jira-Context-MCP) - Provides Jira ticket information to AI coding agents.
 - [Linear MCP Server](https://github.com/jerhadf/linear-mcp-server) - Connects MCP clients to Linear for project and issue workflows.
 - [Linear MCP](https://github.com/tacticlaunch/mcp-linear) - Enables AI assistants to retrieve and manage Linear issues, projects, and teams.
