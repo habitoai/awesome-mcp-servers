@@ -927,6 +927,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Mureo](https://github.com/logly/mureo) - Local-first ad operations tools for finding waste, auditing changes, and safely managing accounts.
 - [Studio MCP](https://github.com/AIOProductOS/studio-mcp) - Records scripted walkthrough videos of a web app with cursor movement and visual highlights.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams with a hosted Streamable HTTP OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting, and launch LinkedIn and email outbound with optional user approval.
 
 ### Media and Audio
 
