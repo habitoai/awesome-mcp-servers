@@ -872,6 +872,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP Memory Service](https://github.com/doobidoo/mcp-memory-service) - Self-hosted shared memory for AI agents with MCP, REST, CLI, and a dashboard.
 - [TeleMem](https://github.com/TeleAI-UAGI/telemem) - Long-term multimodal memory service for agent workflows, with semantic deduplication.
 - [Waggle MCP](https://github.com/Abhigyan-Shekhar/Waggle-mcp) - Stores project decisions, context, and rationale for humans and AI agents across sessions.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd
 
 ### Language and Translation
 
