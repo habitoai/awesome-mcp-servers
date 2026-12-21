@@ -273,6 +273,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [AlphaBanana MCP](https://github.com/tasopen/mcp-alphabanana) - Generates image assets through Google Gemini for MCP clients.
 - [Aseprite MCP](https://github.com/diivi/aseprite-mcp) - Controls Aseprite for pixel art and sprite animation through a broad set of tools.
 - [gen-image MCP](https://github.com/yuluo688/gen-image-mcp) - Generates and edits project images through a user-selected OpenAI-compatible or Gemini endpoint.
+- [Veida AI](https://veida.ai/) - Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card. Hosted Streamable HTTP MCP server at `https://veida.ai/api/mcp` (`list_veida_models`, `find_veida_tool`, `generate_veida_image`, `check_veida_generation`) and MIT bridge at [Kirandai/veida-mcp-bridge](https://github.com/Kirandai/veida-mcp-bridge).
 
 ### Bioinformatics
 - [1000 Genomes MCP](https://github.com/dnaerys/onekgpd-mcp) - Queries 1000 Genomes variants, samples, and genotypes with coordinate, annotation, and population filters.
