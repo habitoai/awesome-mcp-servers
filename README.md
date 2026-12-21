@@ -1190,6 +1190,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Bluesky Social MCP](https://github.com/gwbischof/bluesky-social-mcp) - Connects MCP clients to Bluesky through the atproto client.
 - [Posthive](https://github.com/AstaBlackClove/posthive) - Self-hosted social media scheduling and publishing with MCP tools for managing posts.
+- [Publora](https://github.com/publora/mcp-server) - Hosted MCP server to draft, schedule and publish posts on 10 networks, including LinkedIn, X, Instagram and TikTok. [Documentation](https://docs.publora.com/mcp/client-setup)
 - [Velog MCP](https://github.com/milcho0604/velog-mcp) - Reads, drafts, publishes, and backs up Velog articles.
 - [Wenyan MCP Server](https://github.com/caol64/wenyan-mcp) - Formats Markdown and prepares content for publication to WeChat and other supported platforms.
 
