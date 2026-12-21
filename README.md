@@ -1146,6 +1146,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [operant-mcp](https://github.com/operantlabs/operant-mcp) - Security testing MCP server with 51 tools for penetration testing, network forensics, memory analysis, and vulnerability assessment.
 - [ORKL MCP Server](https://github.com/fr0gger/MCP_Security) - This is a repository to experiment with MCP for security
 - [OSV MCP](https://github.com/StacklokLabs/osv-mcp) - Queries the Open Source Vulnerabilities database by package version or commit, supports batch checks, and retrieves vulnerability details.
+- [Phishnoo Sandbox](https://api.phishnoo.nl/docs/awesome-habitoai/) - Hosted Streamable HTTP MCP server returning synthetic cybersecurity awareness data (Human Firewall Score from Deep Reporting, sample phishing campaigns, training progress, and threat reports) for testing and demos, with a keyless read-only endpoint.
 - [RAD Security MCP](https://github.com/rad-security/mcp-server) - Queries cloud and Kubernetes security findings, container inventories, and runtime data through RAD Security, with configurable tool scopes and read-only access.
 - [Rubrik MCP](https://github.com/rubrikinc/rubrik-mcp) - Supports offline Rubrik Security Cloud API discovery and authenticated queries for workloads, events, clusters, and SLA domains; write tools require local policy enablement.
 - [SafePythonExecutor](https://github.com/maxim-saplin/mcp_safe_local_python_executor) - Stdio MCP Server wrapping custom Python runtime (LocalPythonExecutor) from Hugging Faces' `smolagents` framework. The runtime combines the ease of setup (compared to docker, VM, cloud runtimes) while providing safeguards and limiting operations/imports that are allowed inside the runtime.
@@ -1490,16 +1491,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
