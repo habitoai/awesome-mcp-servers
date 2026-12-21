@@ -1001,6 +1001,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [BearMCP](https://github.com/akseyh/bear-mcp-server) - MCP Server integration for Bear note app
 - [EVC Team Relay MCP](https://github.com/entire-vc/evc-team-relay-mcp) - Collaborative Obsidian vault access via Team Relay — read, write, and sync notes with real-time CRDT-based conflict resolution
+- [EazyReader](https://eazyreader.ai/agents/setup/) - Hosted MCP server at https://eazyreader.ai/mcp that lets an agent show Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. No sign-in.
 - [Google Calendar](https://github.com/v-3/google-calendar) - Manages and schedules events, meetings, and free time slots
 
 - [Inkra MCP Server](https://github.com/juergenkoller-software/inkra-mcp) - Connects MCP clients to the native macOS Inkra Markdown editor.
