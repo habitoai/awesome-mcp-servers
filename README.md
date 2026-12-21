@@ -791,6 +791,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [freee MCP](https://github.com/freee/freee-mcp) - Official server for freee accounting, HR, invoicing, and other business APIs.
 - [TradingView Market Data MCP](https://github.com/atilaahmettaner/tradingview-mcp) - Open-source server for market data, screeners, technical indicators, sentiment tools, and backtesting across stocks, crypto, forex, and futures.
 
+- [MyPropEdge MCP](https://github.com/Desmath3/MyPropEdge-MCP) - Open-source stdio connector and hosted Streamable HTTP endpoint for prop-firm plan/rule research, payout, drawdown, refund, and trading-day evidence. Public research tools need no key; private features use OAuth or Bearer auth.
 - [Copilot Money MCP](https://github.com/ignaciohermosillacornejo/copilot-money-mcp) - Queries and manages locally stored Copilot Money data for personal finance assistance.
 
 ### Gaming
