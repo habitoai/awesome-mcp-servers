@@ -402,6 +402,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP-Chat](https://github.com/3choff/mcp-chatbot) - A simple CLI chatbot that demonstrates the integration of the Model Context Protocol (MCP).
 - [opentoolsteam](https://github.com/opentoolsteam) - A command-line interface (CLI) tool
 - [Shell](https://github.com/rusiaaman/wcgw) - Shell and coding agent on claude desktop app
+- [ShellLeap](https://github.com/shareefsakk2/shellleap) - Desktop SSH and SFTP client for Windows, Linux and macOS (Apple silicon) with a built-in MCP server, so a coding agent can use the servers saved in the app, at a per-server access level, without seeing their passwords or keys.
 - [WCWG Client](https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md) - Shell and coding agent on claude desktop app
 - [Windows CLI](https://github.com/SimonB97/win-cli-mcp-server) - Model Context Protocol server for secure command-line interactions on Windows systems
 
