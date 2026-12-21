@@ -937,6 +937,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Imagician](https://github.com/flowy11/imagician) - Edits local images with resizing, cropping, format conversion, compression, rotation, flipping, metadata inspection, and batch resizing.
 - [Klaket](https://github.com/huseyinstif/klaket) - Turns video files or URLs into timestamped, structured data for LLM workflows.
 - [Kokoro TTS MCP Server](https://github.com/mberg/kokoro-tts-mcp) - Generates MP3 speech using the Kokoro text-to-speech model.
+- [NENE Video Claude Motion MCP](https://mcp.nene.video/mcp) - Zero-auth Streamable HTTP remote MCP for 60fps code-rendered motion graphics storyboards, HTML/CSS/JS motion snippets, and free AI preview images; [Claude Motion Studio](https://nene.video/claude-motion) and [setup guide](https://github.com/tengbot/ai-motion-graphics-claude-mcp-benchmark).
 - [Oh My Cassette](https://github.com/Cassette-Editor/oh-my-cassette) - MCP-assisted video editing for turning raw clips into a finished cut.
 - [Sayglyph](https://github.com/DamienDrash/sayglyph) - Local dictation tools from the Sayglyph app: transcribes audio files with Whisper, cleans up text with a local LLM, and manages dictionary and snippets; offline, with no microphone or typing tools.
 - [Slideshot](https://github.com/06ketan/slideshot) - Converts HTML slides and carousels into PNG, WebP, PDF, or PPTX.
