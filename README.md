@@ -967,6 +967,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - Provides programmatic access to Grafana dashboards, data sources, and alerting features via the Model Context Protocol
 - [Inspektor Gadget MCP](https://github.com/inspektor-gadget/ig-mcp-server) - Exposes eBPF-powered diagnostic tools for inspecting containers and Kubernetes workloads.
 - [Logfire Telemetry Analyzer](https://github.com/pydantic/logfire-mcp) - The Logfire MCP Server is here! :tada:
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) - Measures AI responses and retrieves observations through the NeoMundi API
 - [openITCOCKPIT MCP](https://github.com/openITCOCKPIT/openITCOCKPIT-MCP-Server) - Investigates monitoring problems, service health, and recent changes, with optional tools for configuration and acknowledgements.
 - [OpenTelemetry MCP Server](https://github.com/traceloop/opentelemetry-mcp-server) - Searches and analyzes traces and spans from Jaeger, Tempo, and Traceloop backends, with filters for LLM models, errors, and token usage.
 - [PostHog MCP](https://github.com/PostHog/posthog/tree/master/services/mcp) - Query analytics and product data, manage feature flags and experiments, and investigate errors through PostHog.
