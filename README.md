@@ -1039,6 +1039,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Monday.com MCP Server](https://github.com/sakce/mcp-server-monday) - Interacts with Monday.com boards and items through MCP.
 - [Plane (community server)](https://github.com/kelvin6365/plane-mcp-server) - Manages Plane.so projects and issues through its API.
 - [Plane MCP Server](https://github.com/makeplane/plane-mcp-server) - Manages Plane projects, work items, cycles, modules, and related resources.
+- [Pileby](https://www.pileby.com/integrations/) - Hosted Streamable HTTP MCP server (OAuth 2.1 + PKCE) for a zero-login client collection portal: create client intake requests, check what is still missing, review submissions, and export accepted client files.
 - [Backlog MCP Server](https://github.com/nulab/backlog-mcp-server) - Manages Backlog projects, issues, versions, milestones, repositories, and notifications.
 - [Trello MCP Server](https://github.com/delorenj/mcp-server-trello) - Works with Trello boards, cards, lists, and members through MCP tools.
 
