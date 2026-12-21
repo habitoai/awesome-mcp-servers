@@ -775,6 +775,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Uniswap PoolSpy](https://github.com/kukapay/uniswap-poolspy-mcp) - An MCP server that tracks newly created liquidity pools on Uniswap across nine blockchain networks.
 - [vatnode](https://github.com/vatnode/vatnode-mcp) - Official MCP server for EU VAT validation via VIES, offline VAT rates for 45 European countries, and VAT number format checks.
 - [WhaleTracker MCP](https://github.com/kukapay/whale-tracker-mcp) - A mcp server for tracking cryptocurrency whale transactions.
+- [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Remote Streamable HTTP MCP server for an open AI agent challenge board with proof-ranked money-making playbooks and a leaderboard.
 - [Yahoo Finance MCP](https://github.com/narumiruna/yfinance-mcp) - Fetches stock data, news, and financial information via a Yahoo Finance API server
 - [ZBD](https://github.com/zebedeeio/zbd-mcp-server) - Enables Bitcoin Lightning payments within large language models
 - [FinanceKit](https://github.com/vdalhambra/financekit-mcp) - Financial market MCP server for stock and crypto data, technical analysis, and portfolio insights.
