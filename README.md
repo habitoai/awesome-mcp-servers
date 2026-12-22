@@ -906,6 +906,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Marketing
 
 - [Get MCP Ads — Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) - Query Google Ads performance, Shopping and Performance Max reports, with optional preview-first campaign writes.
+- [HookTrack](https://hooktrack.app/docs/agents) - Grow your app on TikTok, Instagram and YouTube right from your AI: find viral formats, watch competitors, track your accounts, schedule posts, and see installs next to them. Hosted, OAuth.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server for querying advertising, web analytics and CRM data connected to an Improvado account.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to run audits, keyword research, meta tag optimization, schema markup, and paid-ad management.
 - [Open Strategy Partners Marketing Tools](https://github.com/open-strategy-partners/osp_marketing_tools) - A Model Context Protocol (MCP) server that empowers LLMs to use some of Open Srategy Partners' core writing and product marketing techniques.
