@@ -1040,6 +1040,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Plane (community server)](https://github.com/kelvin6365/plane-mcp-server) - Manages Plane.so projects and issues through its API.
 - [Plane MCP Server](https://github.com/makeplane/plane-mcp-server) - Manages Plane projects, work items, cycles, modules, and related resources.
 - [Backlog MCP Server](https://github.com/nulab/backlog-mcp-server) - Manages Backlog projects, issues, versions, milestones, repositories, and notifications.
+- [Sajel](https://sajel.om/docs/connect-ai) - Hosted MCP server for Sajel, a no-code work platform: read and build boards, records, views, forms and automations. Streamable HTTP at `https://api.sajel.om/mcp` with OAuth or an API key.
 - [Trello MCP Server](https://github.com/delorenj/mcp-server-trello) - Works with Trello boards, cards, lists, and members through MCP tools.
 
 - [Epoch](https://github.com/KyaniteLabs/Epoch) - Estimates project duration and schedule risk with PERT, COCOMO II, and Monte Carlo methods.
