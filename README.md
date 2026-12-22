@@ -787,6 +787,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Alpha Vantage MCP Server](https://github.com/alphavantage/alpha_vantage_mcp) - Provides financial market data tools through Alpha Vantage APIs.
 - [Zerodha Kite MCP Server](https://github.com/zerodha/kite-mcp-server) - Provides portfolio, market data, and order tools for Zerodha Kite accounts.
 - [Massive MCP Server](https://github.com/massive-com/mcp_massive) - Retrieves market data, reference data, and financial information through the Massive API.
+- [Mooncatcher Wire](https://github.com/TEA-Core/mooncatcherwire-mcp) - Free MCP server for live crypto news ranked by market impact, with search and a daily AI digest; no API key required.
 - [Razorpay MCP Server](https://github.com/razorpay/razorpay-mcp-server) - Provides payment, order, refund, and other Razorpay API operations through MCP.
 - [freee MCP](https://github.com/freee/freee-mcp) - Official server for freee accounting, HR, invoicing, and other business APIs.
 - [TradingView Market Data MCP](https://github.com/atilaahmettaner/tradingview-mcp) - Open-source server for market data, screeners, technical indicators, sentiment tools, and backtesting across stocks, crypto, forex, and futures.
@@ -1490,16 +1491,42 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-#### What is an MCP server?
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-#### How do I connect to a server?
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-#### Where can I find published server manifests?
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-<!-- MCP_LIST_END -->
-
+## Frequently Asked Questions
+
+
+
+
+
+#### What is an MCP server?
+
+
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+
+
+
+
+#### How do I connect to a server?
+
+
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+
+
+
+
+#### Where can I find published server manifests?
+
+
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+
+
+
+
+<!-- MCP_LIST_END -->
+
+
+
+
+
