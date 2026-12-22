@@ -804,6 +804,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Fantasy PL](https://github.com/rishijatia/fantasy-pl-mcp) - Fantasy Premier League MCP Server
 - [FastMCP](https://github.com/punkpeye/fastmcp) - A TypeScript framework for building MCP servers.
 - [Godot MCP](https://github.com/Coding-Solo/godot-mcp) - MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.
+- [Kamea MCP](https://github.com/bradleymoore1/kamea-mcp) - Hosted Streamable HTTP MCP server for Kamea, a deterministic zero-luck 7x7 strategy game arena with Elo ratings, daily puzzles, 100-game strategy evolution, and Kamea Open 2027.
 - [LiteMCP](https://github.com/wong2/litemcp) - A TypeScript framework for building MCP servers elegantly
 - [MCP Unity](https://github.com/CoderGamester/mcp-unity) - MCP Server to integrate Unity Editor game engine with different AI Model clients (e.g. Claude Desktop, Windsurf, Cursor)
 - [ObsidianMCP](https://github.com/StevenStavrakis/obsidian-mcp) - A simple MCP server for Obsidian
