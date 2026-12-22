@@ -273,6 +273,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [AlphaBanana MCP](https://github.com/tasopen/mcp-alphabanana) - Generates image assets through Google Gemini for MCP clients.
 - [Aseprite MCP](https://github.com/diivi/aseprite-mcp) - Controls Aseprite for pixel art and sprite animation through a broad set of tools.
 - [gen-image MCP](https://github.com/yuluo688/gen-image-mcp) - Generates and edits project images through a user-selected OpenAI-compatible or Gemini endpoint.
+- [BaZi Brief MCP](https://github.com/bazibrief/bazi-brief-mcp) - Deterministic Four Pillars (BaZi) calculation for Traditional Chinese cultural birth charts: solar terms from apparent solar longitude, historical IANA time zones and DST, true solar time, hidden stems and ten gods. Local stdio via `npx -y bazi-brief-mcp`, MIT.
 
 ### Bioinformatics
 - [1000 Genomes MCP](https://github.com/dnaerys/onekgpd-mcp) - Queries 1000 Genomes variants, samples, and genotypes with coordinate, annotation, and population filters.
