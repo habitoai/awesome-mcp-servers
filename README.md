@@ -566,6 +566,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 <br><br>
 
 - [Agent QA](https://github.com/vostride/agent-qa) - Source-available MCP server for authoring and inspecting natural-language web and mobile tests.
+- [Agent Reliability Skills (Trustabl Forge)](https://github.com/trustabl/agent-reliability-skills) - Reads a repository's dependency manifests and generates a `SKILL.md` of reliability rules for the agent SDKs it uses, so a coding agent applies them while writing code.
 - [APIMatic MCP](https://github.com/apimatic/apimatic-validator-mcp) - APIMatic Validator MCP Server for validating OpenAPI specs via APIMatic's API with MCP
 - [Clojure MCP](https://github.com/bhauman/clojure-mcp) - Supports Clojure development through REPL evaluation, project inspection, code search, and structural file-editing tools.
 - [Comet Opik MCP](https://github.com/comet-ml/opik-mcp) - Model Context Protocol (MCP) implementation for Opik enabling seamless IDE integration and unified access to prompts, projects, traces, and metrics.
@@ -1130,6 +1131,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 <img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="400">
 <br><br>
 
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Local stdio MCP server (`trustabl mcp`) that scans AI agent and MCP server code with deterministic rules for reliability and security misconfigurations and returns the findings as JSON.
 - [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) - Connects to Binary Ninja for function analysis, decompilation, cross references, annotations, and reverse-engineering workflows.
 - [CLI-MCP Secure Server](https://github.com/MladenSU/cli-mcp-server) - Command line interface for MCP clients with secure execution and customizable security policies
 - [Code Sandbox](https://github.com/Automata-Labs-team/code-sandbox-mcp) - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
@@ -1152,6 +1154,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Skycloak MCP](https://github.com/sky-cloak/skycloak-mcp) - Managed Keycloak identity MCP server for AI agents (OIDC/OAuth realms, users, clients, SSO). Hosted endpoint: https://mcp.skycloak.io · Docs: https://skycloak.io/mcp
 - [Solana Rug Check](https://github.com/kukapay/rug-check-mcp) - An MCP server that detects potential risks in Solana meme tokens.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Open-source CLI and MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships.
+- [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Runs an agent tool in an OpenShell or Docker sandbox, records the network destinations it reaches, and drafts a least-privilege OpenShell network policy from them.
 - [VirusTotal MCP Server](https://github.com/BurtTheCoder/mcp-virustotal) - A Model Context Protocol (MCP) server for querying the VirusTotal API.
 - [VISO TRUST MCP](https://github.com/visotrust/viso-mcp-server) - Retrieves and manages vendor relationships, assessments, questionnaires, and third-party risk information through the VISO TRUST API.
 - [WhoAmI MCP](https://github.com/kukapay/whoami-mcp) - A lightweight MCP server that tells you exactly who you are.
