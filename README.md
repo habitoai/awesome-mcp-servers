@@ -324,6 +324,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [OpenSCAD MCP Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) - Creates, edits, and renders local OpenSCAD models and exports geometry.
 - [TouchDesigner MCP](https://github.com/8beeeaaat/touchdesigner-mcp) - Provides tools, prompts, and resources for TouchDesigner creative coding workflows.
 
+- [3Dstudio.co AI Render](https://3dstudio.co/tools/ai-render/) - Photoreal architectural renders from a 3D model screenshot, sketch or floor plan; hosted Streamable HTTP server at `https://app.3dstudio.co/api/mcp/auth` with OAuth 2.1 sign-in, 11 free renders, then paid plans.
 - [Altium Designer MCP](https://github.com/embedded-society/altium-designer-mcp) - Creates and manages Altium component-library files through MCP.
 - [build123d MCP](https://github.com/pzfreo/build123d-mcp) - Exposes build123d CAD modeling and inspection tools to AI clients.
 - [Design Token Bridge MCP](https://github.com/kenneives/design-token-bridge-mcp) - Imports and exports design tokens between supported design tools and formats.
