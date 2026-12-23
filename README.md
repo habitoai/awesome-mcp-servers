@@ -65,6 +65,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Accessibility
 - [a11y-toolkit](https://github.com/kinti/a11y-toolkit) - Audits web accessibility, checks color contrast and keyboard behavior, and generates WCAG evidence reports.
 - [Arteon Tools](https://arteontools.com/ai-assistants) - Free hosted MCP server (no API key) that checks WCAG contrast and converts colors, plus unit conversion, word counts and readability scores.
+- [Site Access Check](https://github.com/ricco020/siteaccesscheck-mcp) - Hosted MCP server (Streamable HTTP) that runs a WCAG 2.2 accessibility scan of a public URL with axe-core in a real headless Chrome and returns the violations with their selectors.
 
 ### Aerospace and Space
 - [Orbit Sentinel MCP](https://github.com/viventine-space/orbit-sentinel-mcp) - Queries space regulatory filings and licensing data from FCC, ITU, UNOOSA, and FAA sources through the Orbit Sentinel API.
@@ -792,6 +793,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [TradingView Market Data MCP](https://github.com/atilaahmettaner/tradingview-mcp) - Open-source server for market data, screeners, technical indicators, sentiment tools, and backtesting across stocks, crypto, forex, and futures.
 
 - [Copilot Money MCP](https://github.com/ignaciohermosillacornejo/copilot-money-mcp) - Queries and manages locally stored Copilot Money data for personal finance assistance.
+- [VAT Number API](https://github.com/ricco020/vatnumberapi-mcp) - Hosted MCP server (Streamable HTTP) that validates a VAT number before invoicing: format and checksum for FR, GB, XI, NO, CH and AU, plus live EU VIES status.
 
 ### Gaming
 
