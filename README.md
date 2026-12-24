@@ -923,6 +923,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [SiteAudit](https://github.com/vdalhambra/siteaudit-mcp) - MCP server for website SEO, performance, security, and broken-link audits.
 - [DataForSEO MCP Server](https://github.com/dataforseo/mcp-server-typescript) - Provides search results, keyword research, and related SEO data through the DataForSEO API.
 - [Google Tag Manager MCP Server](https://github.com/stape-io/google-tag-manager-mcp-server) - Manages Google Tag Manager accounts, containers, tags, triggers, and variables.
+- [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) - Hosted MCP server for review management: reads and searches a business's reviews across review sites and locations, drafts replies, sends review requests, and reports what AI assistants say about the business. Requires a Grades.com account.
 - [Microsoft Clarity MCP Server](https://github.com/microsoft/clarity-mcp-server) - Retrieves Clarity analytics and session insights for website projects.
 
 - [Mureo](https://github.com/logly/mureo) - Local-first ad operations tools for finding waste, auditing changes, and safely managing accounts.
