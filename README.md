@@ -380,6 +380,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Alibaba Cloud DataWorks MCP Server](https://github.com/aliyun/alibabacloud-dataworks-mcp-server) - Exposes Alibaba Cloud DataWorks project, data-development, and operations tools.
 
 - [PythonAnywhere MCP Server](https://github.com/pythonanywhere/pythonanywhere-mcp-server) - Manages PythonAnywhere files, websites, web apps, and scheduled tasks.
+- [Apidly Cloud](https://github.com/apidly-ltd/apidly-mcp) - MCP server to launch and manage GPU servers on Apidly Cloud
 
 ### Cloud Storage
 
