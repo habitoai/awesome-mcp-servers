@@ -1071,6 +1071,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [OpenPitch](https://github.com/Avierovich/openpitch) - Read-only, source-backed intelligence on AI startups, companies, and industry events.
 - [Scholar RAG MCP](https://github.com/notwhiteblank/scholar-rag-mcp) - Builds a searchable academic-paper knowledge base from local PDFs.
 - [TechTrend MCP](https://github.com/salwks/mcp-techTrend) - Collects academic, code, and medical-device regulatory trends from multiple sources.
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) - Hosted read-only UK public procurement intelligence MCP server (`https://mcp.tenderline.uk/mcp`, Streamable HTTP, OAuth 2.1) for searching Find a Tender and Contracts Finder notices, buyer and supplier profiles, CPV codes, and lot-level competition.
 
 ### Robotics
 
