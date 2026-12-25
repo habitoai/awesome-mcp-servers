@@ -776,6 +776,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [vatnode](https://github.com/vatnode/vatnode-mcp) - Official MCP server for EU VAT validation via VIES, offline VAT rates for 45 European countries, and VAT number format checks.
 - [WhaleTracker MCP](https://github.com/kukapay/whale-tracker-mcp) - A mcp server for tracking cryptocurrency whale transactions.
 - [Yahoo Finance MCP](https://github.com/narumiruna/yfinance-mcp) - Fetches stock data, news, and financial information via a Yahoo Finance API server
+- [ZapToll](https://zaptoll.com/docs) - Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents: stock and crypto quotes, SEC filings, US property and flood checks, web reading, plus Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels. MCP calls use a free API key with prepaid credits (new keys get 3 free tries and $1 of free credit); separate HTTP routes also accept USDC on Base over x402.
 - [ZBD](https://github.com/zebedeeio/zbd-mcp-server) - Enables Bitcoin Lightning payments within large language models
 - [FinanceKit](https://github.com/vdalhambra/financekit-mcp) - Financial market MCP server for stock and crypto data, technical analysis, and portfolio insights.
 - [OptionsAhoy](https://github.com/AlvisoOculus/optionsahoy-mcp) - Equity compensation calculations for ISO/AMT, NSO, RSU, QSBS, hedging, and sell planning.
