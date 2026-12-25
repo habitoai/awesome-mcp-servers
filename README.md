@@ -1021,6 +1021,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP Brasil](https://github.com/Mcp-Brasil/mcp-brasil) - Connects to 70 Brazilian public-data sources covering government, finance, law, elections, health, education, and more.
 - [data.gouv.fr MCP Server](https://github.com/datagouv/datagouv-mcp) - Official server for searching and exploring datasets on France's national open-data platform.
 
+- [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) - Hosted, read-only server for recorded house sales in England and Wales: district comparisons, budget searches, South London resale outcomes and home estimates. No API key.
 - [CKAN MCP Server](https://github.com/ondata/ckan-mcp-server) - Searches CKAN portals for datasets and metadata, explores organizations and tags, and queries DataStore tables.
 - [Colombian Legislation MCP](https://github.com/Angelthebestone/Normativa-colombiana-MCP) - Searches Colombian legislation and case law across official sources.
 - [U.S. Government Open Data MCP](https://github.com/lzinga/us-gov-open-data-mcp) - Queries 40+ U.S. government and international data APIs across economic, legislative, health, environmental, and spending domains with 300+ tools.
