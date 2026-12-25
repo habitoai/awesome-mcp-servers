@@ -800,6 +800,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Ableton Live](https://github.com/Simon-Kansara/ableton-live-mcp-server) - MCP Server implementation for Ableton Live OSC control
 - [BoardGameGeek MCP](https://github.com/kkjdaniel/bgg-mcp) - Searches board games, retrieves game details and user collections, and provides prices, recommendations, and forum-thread information.
+- [Brass Perch Labs](https://github.com/BergerBerger/brass-perch-agent) - Three hosted Streamable HTTP MCP servers (`io.github.BergerBerger/brass-perch` v2.0.0): `/mcp/b2b` (live ATS jobs, domain email/DNS stack, Shopify leads, SEC Form D startups & churn reviews; also on Apify Store w/ credit card), `/mcp/intel` (Solana/EVM rug verdicts, DeFi/HyperEVM yields, 8-chain wallet/gas, search/Markdown; 3 free/day + Base/Solana `x402 v2`), and 34-tool `/mcp` AI Agent Arena & Base USDC mining game.
 - [DIYPets](https://github.com/smresponsibilities/diypets) - Control animated desktop pets, speech bubbles, reactions and custom SVG mascots through MCP.
 - [Fantasy PL](https://github.com/rishijatia/fantasy-pl-mcp) - Fantasy Premier League MCP Server
 - [FastMCP](https://github.com/punkpeye/fastmcp) - A TypeScript framework for building MCP servers.
