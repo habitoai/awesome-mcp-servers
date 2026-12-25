@@ -764,6 +764,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Investor Agent](https://github.com/ferdousbhai/investor-agent) - A Model Context Protocol server for building an investor agent
 - [Invoice](https://github.com/theluckystrike/mcp-invoice) - Creates real A4 PDF invoices from chat: clients, sequential numbering with numbers never reused, discounts, per-rate VAT lines and totals in integer minor units, plus payment and overdue tracking. Data stays in local JSON files.
 - [Invompt](https://github.com/Invompt/invompt-mcp) - Create and revise invoices, quotes, and estimates through hosted OAuth, with guest access for users without an account; sending invoices by email requires a registered account.
+- [ISO 8583 & EMV Field 55 BER-TLV Decoder + PCI-DSS Masking MCP](https://github.com/CHInatsuShita/apify-compliance-mcp-servers/tree/main/servers/iso8583-emv-pci-decoder) - Offline deterministic ISO 8583:1987/1993/2003 & EMV Field 55 BER-TLV decoder with PCI-DSS safe-by-default PAN, Track 2, and PIN masking.
 - [Jupiter MCP](https://github.com/kukapay/jupiter-mcp) - An MCP server for executing token swaps on the Solana blockchain using Jupiter's new Ultra API.
 - [KukaPay Uniswap Trader](https://github.com/kukapay/uniswap-trader-mcp) - An MCP server for AI agents to automate token swaps on Uniswap DEX across multiple blockchains.
 - [LedgerAI](https://github.com/minhyeoky/mcp-server-ledger) - A Model Context Protocol server for interacting with Ledger CLI, a powerful double-entry accounting system. This server enables Large Language Models to query and analyze financial data through a standardized interface, making it easy for AI assistants to help with financial reporting, budget analysis, and accounting tasks.
@@ -886,6 +887,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [CanLII MCP](https://github.com/Vaquill-AI/canlii-mcp) - Browses Canadian court decisions and legislation metadata and retrieves citation relationships; requires a CanLII API key.
 - [Fonciq](https://github.com/fonciq-dev/fonciq-mcp) - Connecteur MCP indépendant pour consulter le Registre foncier du Québec (index des immeubles, lots, documents) depuis votre assistant IA. / Independent MCP connector for Québec land registry lookups from your AI assistant.
 - [OpenAgreements Checklist MCP](https://github.com/open-agreements/open-agreements/tree/main/packages/checklist-mcp) - Creates and updates deal checklists, validates proposed changes, and imports or renders DOCX checklist documents.
+- [PDF Signature, Tamper Forensics & PDF/A Compliance MCP](https://github.com/CHInatsuShita/apify-compliance-mcp-servers/tree/main/servers/pdf-signature-tamper-verifier) - Deterministic PAdES/eIDAS PDF signature verification, Shadow Attack & JavaScript threat detection, and ISO 19005 PDF/A preflight over Streamable HTTP.
 
 ### Location Services
 
@@ -1143,6 +1145,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP Security Auditor](https://github.com/qianniuspace/mcp-security-audit) - A powerful MCP (Model Context Protocol) Server that audits npm package dependencies for security vulnerabilities. Built with remote npm registry integration for real-time security checks.
 - [Okta](https://github.com/kapilduraphe/okta-mcp-server) - Manages Okta users and groups via a Claude-integrated server
 - [OpenCTI](https://github.com/Spathodea-Network/opencti-mcp) - A Model Context Protocol (MCP) server providing standardized access to OpenCTI threat intelligence data
+- [OpenVEX / CycloneDX / CSAF VEX Triage & EU CRA Gate MCP](https://github.com/CHInatsuShita/apify-compliance-mcp-servers/tree/main/servers/vex-sbom-cra-triage) - Reconciles CycloneDX/SPDX SBOMs with OpenVEX/CSAF VEX, live OSV/KEV/EPSS feeds, CISA Minimum Elements validation, and EU CRA Art. 14 gates.
 - [operant-mcp](https://github.com/operantlabs/operant-mcp) - Security testing MCP server with 51 tools for penetration testing, network forensics, memory analysis, and vulnerability assessment.
 - [ORKL MCP Server](https://github.com/fr0gger/MCP_Security) - This is a repository to experiment with MCP for security
 - [OSV MCP](https://github.com/StacklokLabs/osv-mcp) - Queries the Open Source Vulnerabilities database by package version or commit, supports batch checks, and retrieves vulnerability details.
