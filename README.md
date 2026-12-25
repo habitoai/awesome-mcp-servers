@@ -263,6 +263,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Art and Culture
 
 - [Blender](https://github.com/ahujasid/blender-mcp) - AI-powered 3D modeling and scene manipulation tool
+- [Bump.fm Artist Audio & Rig Tools MCP](https://github.com/BumpIntoPresent/bump-tools-mcp) - Official remote Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) exposing all 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI, and hardware DSP tools from tools.bump.fm (+ 8 modular Agent Skills).
 - [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first MCP server and CLI for planning and rendering videos from editable timeline files
 - [Placid.app](https://github.com/felores/placid-mcp-server) - Generate image and video creatives using Placid.app templates in MCP compatible hosts
 - [Rijksmuseum MCP](https://github.com/r-huijts/rijksmuseum-mcp) - Rijksmuseum MCP integration for artwork exploration and analysis
