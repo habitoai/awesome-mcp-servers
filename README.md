@@ -1152,6 +1152,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Skycloak MCP](https://github.com/sky-cloak/skycloak-mcp) - Managed Keycloak identity MCP server for AI agents (OIDC/OAuth realms, users, clients, SSO). Hosted endpoint: https://mcp.skycloak.io · Docs: https://skycloak.io/mcp
 - [Solana Rug Check](https://github.com/kukapay/rug-check-mcp) - An MCP server that detects potential risks in Solana meme tokens.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Open-source CLI and MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships.
+- [TxGuard](https://github.com/idioma/txguard) - Hosted Streamable HTTP MCP server that checks unsigned Web3 transactions, tokens and EIP-712 signatures before an AI agent signs them, across 10 EVM chains and Solana.
 - [VirusTotal MCP Server](https://github.com/BurtTheCoder/mcp-virustotal) - A Model Context Protocol (MCP) server for querying the VirusTotal API.
 - [VISO TRUST MCP](https://github.com/visotrust/viso-mcp-server) - Retrieves and manages vendor relationships, assessments, questionnaires, and third-party risk information through the VISO TRUST API.
 - [WhoAmI MCP](https://github.com/kukapay/whoami-mcp) - A lightweight MCP server that tells you exactly who you are.
