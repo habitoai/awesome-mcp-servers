@@ -1132,6 +1132,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Binary Ninja MCP](https://github.com/fosdickio/binary_ninja_mcp) - Connects to Binary Ninja for function analysis, decompilation, cross references, annotations, and reverse-engineering workflows.
 - [CLI-MCP Secure Server](https://github.com/MladenSU/cli-mcp-server) - Command line interface for MCP clients with secure execution and customizable security policies
+- [Clayton Cybersecurity MCP](https://github.com/claytoncybersecurity/claytoncyber-mcp) - Hosted read-only Streamable HTTP security, DevSecOps, and passive OSINT MCP server with scoped endpoints for SecOps, DevSecOps, OSINT, and privacy workflows.
 - [Code Sandbox](https://github.com/Automata-Labs-team/code-sandbox-mcp) - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
 - [Cycode CLI MCP](https://github.com/cycodehq/cycode-cli) - Experimental MCP mode for the Cycode CLI, exposing status checks and file or path scans for secrets, dependency vulnerabilities and license issues, IaC misconfigurations, and SAST findings.
 - [Descope](https://github.com/descope-sample-apps/descope-mcp-server) - Provides a server interface for interacting with Descope's Management APIs to search and retrieve project information
