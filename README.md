@@ -1187,6 +1187,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [ContHunt](https://github.com/Synthenova/conthunt-mcp) - Hosted OAuth MCP server for finding and researching trending short-form videos across TikTok, Instagram Reels, and YouTube Shorts.
 - [SocialClaw](https://github.com/ndesv21/socialclaw) - MCP server for scheduling, publishing, and tracking social posts across major social platforms.
 - [Reddit MCP Server](https://github.com/Hawstein/mcp-server-reddit) - Searches Reddit communities and retrieves posts, comments, and subreddit information.
+- [SeedTopic Reddit MCP](https://github.com/Pocketaigc/seedtopic-mcp) - Open-source stdio MCP server (MIT) for subreddit rule prechecks, self-serve Reddit post and reply scheduling, and logged-out visibility verification with zero-key offline `--demo` mode. [Documentation](https://seedtopic.com/en/features/reddit-mcp-server)
 
 - [Bluesky Social MCP](https://github.com/gwbischof/bluesky-social-mcp) - Connects MCP clients to Bluesky through the atproto client.
 - [Posthive](https://github.com/AstaBlackClove/posthive) - Self-hosted social media scheduling and publishing with MCP tools for managing posts.
