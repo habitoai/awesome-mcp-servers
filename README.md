@@ -1191,6 +1191,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Bluesky Social MCP](https://github.com/gwbischof/bluesky-social-mcp) - Connects MCP clients to Bluesky through the atproto client.
 - [Posthive](https://github.com/AstaBlackClove/posthive) - Self-hosted social media scheduling and publishing with MCP tools for managing posts.
 - [Velog MCP](https://github.com/milcho0604/velog-mcp) - Reads, drafts, publishes, and backs up Velog articles.
+- [Warmr](https://github.com/krug-mikhail/warmr-mcp) - Hosted OAuth MCP server to plan, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube, and to read statistics and reply to Instagram comments. Requires a Warmr account; the free plan includes the MCP server.
 - [Wenyan MCP Server](https://github.com/caol64/wenyan-mcp) - Formats Markdown and prepares content for publication to WeChat and other supported platforms.
 
 ### Sports and Fitness
