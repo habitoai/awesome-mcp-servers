@@ -711,6 +711,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Moodle MCP](https://github.com/csmediapro/moodle-mcp-server) - Reads Moodle courses, enrollments, assignments, categories, and site metadata through Moodle Web Services.
 - [Pronunciation MCP](https://github.com/JuhongPark/mcp-server-pronunciation) - Records local voice input and provides English pronunciation, fluency, and sentence-practice feedback using locally run speech models.
 - [SCORM MCP Server](https://github.com/giacomomaria81/scorm-mcp-server) - Builds SCORM 1.2 or 2004 packages from HTML course content and exports.
+- [Sidechair](https://sidechair.trading/mcp) - Read-only MCP server for Sidechair. Your assistant reads your lessons, price bars and watchlist.
 
 ### Embedded Systems
 - [Embedded Debugger MCP](https://github.com/adancurusul/embedded-debugger-mcp) - Debugs and programs embedded targets through probe-rs or OpenOCD, including memory access, breakpoints, fault diagnosis, and flash operations.
