@@ -348,6 +348,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [AzureDevOpsMCP](https://github.com/Tiberriver256/mcp-server-azure-devops) - An MCP server for Azure DevOps
 - [ESXi-MCP Manager](https://github.com/bright8192/esxi-mcp-server) - A VMware ESXi/vCenter management server based on MCP (Model Control Protocol), providing simple REST API interfaces for virtual machine management.
 - [Gcore MCP](https://github.com/G-Core/gcore-mcp-server) - Exposes selected Gcore cloud API operations through configurable tool sets and authenticated stdio or HTTP connections.
+- [GridRocket](https://gridrocket.dev/connect) - Hosted OAuth 2.1 MCP server for browsing cloud AI agent server plans, managing provisioned machines (including destructive destroy actions), and proxying requests to deployed agents; launching servers requires a paid monthly plan. Endpoint: `https://gridrocket.dev/mcp`.
 - [Hostinger API MCP](https://github.com/hostinger/api-mcp-server) - Manages Hostinger hosting, VPS, domains, DNS, mail, and account services through authenticated API tools.
 - [IONOS Cloud MCP](https://github.com/ionos-cloud/ionoscloud-mcp) - Inspects IONOS compute, networking, Kubernetes, DNS, and storage resources, with optional confirmed write operations.
 - [K8m AI Kubernetes Dashboard](https://github.com/weibaohui/k8m) - 一款轻量级、跨平台的 Mini Kubernetes AI Dashboard，支持大模型+智能体+MCP，集成多集群管理、智能分析、实时异常检测等功能，支持多架构并可单文件部署，助力高效集群管理与运维优化。
