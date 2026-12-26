@@ -263,6 +263,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Art and Culture
 
 - [Blender](https://github.com/ahujasid/blender-mcp) - AI-powered 3D modeling and scene manipulation tool
+- [CyberStory AI](https://cyberstory.ai/connect) - Hosted OAuth 2.1 MCP server for browsing published interactive stories, creating and revising story drafts, choosing art styles, and submitting stories for review; free tier with optional paid credit plans. Endpoint: `https://cyberstory.ai/mcp`.
 - [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first MCP server and CLI for planning and rendering videos from editable timeline files
 - [Placid.app](https://github.com/felores/placid-mcp-server) - Generate image and video creatives using Placid.app templates in MCP compatible hosts
 - [Rijksmuseum MCP](https://github.com/r-huijts/rijksmuseum-mcp) - Rijksmuseum MCP integration for artwork exploration and analysis
