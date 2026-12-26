@@ -1245,6 +1245,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Travel and Transportation
 
+- [CargoScope](https://cargoscope.io/ai-apps) - Check the latest ocean container move, estimated arrival and last free day for pickup in a connected CargoScope workspace.
 - [FlightRadar24](https://github.com/sunsetcoder/flightradar24-mcp-server) - Model Context Protocol server for Flight Tracking
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill) - Hosted MCP server providing live flight prices, booking links, and airport lookup for AI agents.
 - [MAQAMI Travel](https://github.com/negm17111995/mcp-server) - Official MAQAMI MCP server for hotel and flight booking: search live rates across 3M+ hotels, then prebook and book. Hosted Streamable HTTP endpoint, no API key.
