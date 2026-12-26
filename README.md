@@ -810,6 +810,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Open-Sourced MCP Servers Directory](https://github.com/chatmcp/mcp-directory) - directory for Awesome MCP Servers
 - [OpenDota](https://github.com/asusevski/opendota-mcp-server) - Provides real-time Dota 2 statistics and match data via a Model Context Protocol server
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) - Sports odds, player props, public event discovery, and account usage through a Python stdio server; account data tools use each user's own API key and allowances.
+- [Pulado Arcade Studio](https://www.pulado.com/connect) - Hosted OAuth 2.1 MCP server for creating, editing, play-testing, and publishing HTML5 browser arcade games with 35 tools; free tier with optional paid credit plans. Endpoint: `https://www.pulado.com/mcp`.
 - [SimpleMCP](https://github.com/ribeirogab/simple-mcp) - A simple TypeScript library for creating MCP servers.
 - [Unity Integration (Advanced)](https://github.com/quazaai/UnityMCPIntegration) - Enable AI Agents to Control Unity
 - [Live Tennis API](https://github.com/livetennisapi/livetennisapi-mcp) - Read-only live tennis scores, match state, rankings, Elo, and fixtures across ATP, WTA, Challenger, ITF, and junior tours.
