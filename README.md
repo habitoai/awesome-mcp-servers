@@ -927,6 +927,8 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Mureo](https://github.com/logly/mureo) - Local-first ad operations tools for finding waste, auditing changes, and safely managing accounts.
 - [Studio MCP](https://github.com/AIOProductOS/studio-mcp) - Records scripted walkthrough videos of a web app with cursor movement and visual highlights.
+- [Stepthrough AI Tools Directory](https://github.com/rbreen983/stepthrough-mcp) - Free remote MCP server (no auth) for submitting an AI tool to a hand-reviewed directory and checking its listing status.
+- [Stepthrough SaaS Directory](https://github.com/rbreen983/stepthrough-saas-mcp) - Free remote MCP server (no auth) for submitting a SaaS product to a hand-reviewed directory and checking its listing status.
 
 ### Media and Audio
 
