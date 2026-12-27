@@ -697,6 +697,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Network Sketcher](https://github.com/cisco-open/network-sketcher) - Creates network topology diagrams and device tables with an MCP-enabled edition.
 
 ### E-Commerce
+- [Fine Goods Gift Catalog](https://github.com/enigma-1111/gift-catalog) - Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget.
 
 - [Shopify](https://github.com/GeLi2001/shopify-mcp) - MCP server for Shopify api, usable on mcp clients such as Anthropic's Claude and Cursor IDE
 - [WooCommerce MCP Server](https://github.com/techspawn/woocommerce-mcp-server) - Manages WooCommerce products, orders, customers, and store data through its REST API.
