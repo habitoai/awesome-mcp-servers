@@ -926,7 +926,6 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Microsoft Clarity MCP Server](https://github.com/microsoft/clarity-mcp-server) - Retrieves Clarity analytics and session insights for website projects.
 - [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Hosted MCP server for Shopify and WooCommerce store leads, B2B website contact and tech-stack enrichment, ATS job posts as hiring signals, and PDF or website to Markdown with RAG chunks.
 
-
 - [Mureo](https://github.com/logly/mureo) - Local-first ad operations tools for finding waste, auditing changes, and safely managing accounts.
 - [Studio MCP](https://github.com/AIOProductOS/studio-mcp) - Records scripted walkthrough videos of a web app with cursor movement and visual highlights.
 
@@ -1492,42 +1491,16 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 
 
-## Frequently Asked Questions
-
-
-
-
-
-#### What is an MCP server?
-
-
-An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
-
-
-
-
-
-#### How do I connect to a server?
-
-
-Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
-
-
-
-
-
-#### Where can I find published server manifests?
-
-
-The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
-
-
-
-
-
-<!-- MCP_LIST_END -->
-
-
-
-
-
+## Frequently Asked Questions
+
+#### What is an MCP server?
+An MCP server exposes tools, resources, or prompts over the Model Context Protocol so an AI application can connect to a service or local capability.
+
+#### How do I connect to a server?
+Follow the server's setup guide. Local servers use a command and arguments; hosted servers use a remote URL and may require authorization. Client setup and transport support vary.
+
+#### Where can I find published server manifests?
+The [official MCP Registry](https://registry.modelcontextprotocol.io/) lists published server metadata.
+
+<!-- MCP_LIST_END -->
+
