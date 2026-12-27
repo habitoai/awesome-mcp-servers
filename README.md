@@ -569,6 +569,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [APIMatic MCP](https://github.com/apimatic/apimatic-validator-mcp) - APIMatic Validator MCP Server for validating OpenAPI specs via APIMatic's API with MCP
 - [Clojure MCP](https://github.com/bhauman/clojure-mcp) - Supports Clojure development through REPL evaluation, project inspection, code search, and structural file-editing tools.
 - [Comet Opik MCP](https://github.com/comet-ml/opik-mcp) - Model Context Protocol (MCP) implementation for Opik enabling seamless IDE integration and unified access to prompts, projects, traces, and metrics.
+- [ConquerStyles](https://github.com/ishankakkar/conquerstyles-mcp-server) - Hosted MCP server that turns a website, codebase or document into a design system and inserts matching UI components and website templates, with launch checks, analytics, hosted forms and uptime monitoring.
 - [Currents MCP](https://github.com/currents-dev/currents-mcp) - Retrieves CI test runs, failures, and performance data and manages Currents project settings, actions, and webhooks.
 - [Emisar](https://github.com/AndrewDryga/emisar) - Connects MCP clients to scoped infrastructure tools on self-hosted runners, with approval gates and audit history.
 - [Gemmein MCP](https://github.com/gemmeinhq/gemmein-release/tree/main/mcp) - Provides Gemmein builder guides, SDK references, rule and error explanations, and live app integration checks; checks with development credentials can create temporary test data.
