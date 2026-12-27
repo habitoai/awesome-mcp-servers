@@ -161,6 +161,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Higress](https://github.com/alibaba/higress) - 🤖 AI Gateway | AI Native API Gateway
 - [Higress MCP Server Hosting](https://github.com/alibaba/higress/tree/main/plugins/wasm-go/mcp-servers) - 🤖 AI Gateway | AI Native API Gateway
 - [HubSpot](https://github.com/buryhuang/mcp-hubspot) - Integrates AI models with HubSpot CRM via a standardized interface for data interaction and operations
+- [Humanizer PRO](https://github.com/khadinakbarlabs/humanizer-pro-mcp) - Rewrite text you may edit, check how AI-like it reads, and see your word balance, through a hosted server with OAuth sign-in
 - [Image Generation](https://github.com/GongRzhe/Image-Generation-MCP-Server) - This MCP server provides image generation capabilities using the Replicate Flux model.
 - [iMessage Query Server](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server) - An MCP server that provides safe access to your iMessage database through Model Context Protocol (MCP). This server is built with the FastMCP framework and the imessagedb library, enabling LLMs to query and analyze iMessage conversations with proper phone number validation and attachment handling.
 - [Ironben](https://github.com/nanbingxyz) - A cross-platform desktop AI assistant and MCP client
