@@ -1289,6 +1289,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [ClaudeTasks](https://github.com/arpitbatra123/mcp-googletasks) - Manages Google Tasks via Claude, enabling creation, updating, and deletion of tasks and lists
 - [Dify](https://github.com/YanxingLiu/dify-mcp-server) - Model Context Protocol (MCP) Server for dify workflows
 - [Dify Workflow Executor](https://github.com/gotoolkits/mcp-difyworkflow-server) - mcp-difyworkflow-server is an mcp server Tools application that implements the query and invocation of Dify workflows, supporting the on-demand operation of multiple custom Dify workflows.
+- [doffice](https://github.com/YaakovTzedek/doffice) - Hosted remote MCP server (OAuth) that coordinates Claude Code, ChatGPT, Grok and Muse on one shared task board, with cross-review and WhatsApp approval before big steps.
 - [iFlytek Workflow](https://github.com/iflytek/ifly-workflow-mcp-server) - This a simple implementation of an MCP server using iFlytek. It enables calling iFlytek workflows through MCP tools.
 - [kintone](https://github.com/macrat/mcp-server-kintone) - Connects AI tools to kintone data for querying and manipulation
 - [Maton](https://github.com/maton-ai/agent-toolkit/tree/main/modelcontextprotocol) - Integrates with various APIs via function calls for interacting with different services
