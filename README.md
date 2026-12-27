@@ -307,6 +307,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Business Applications
 
+- [AgencyX](https://agencyx.dev/developers) - Builds, edits and publishes small-business websites in AgencyX, including pages, blog posts, forms and SEO settings, through a hosted remote server.
 - [ERPNext MCP Server](https://github.com/rakeshgangwar/erpnext-mcp-server) - Queries and manages ERPNext documents, reports, and whitelisted methods.
 - [Eventtia MCP Server (official)](https://github.com/Eventtia/connect-mcp-server) - Manages events, attendees, registrations, agendas, check-ins and payments on Eventtia through a hosted remote server with OAuth sign-in.
 - [Kontent.ai MCP](https://github.com/kontent-ai/mcp-server) - Creates and manages Kontent.ai content items, content types, languages, taxonomies, and publishing workflows.
