@@ -700,6 +700,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Shopify](https://github.com/GeLi2001/shopify-mcp) - MCP server for Shopify api, usable on mcp clients such as Anthropic's Claude and Cursor IDE
 - [WooCommerce MCP Server](https://github.com/techspawn/woocommerce-mcp-server) - Manages WooCommerce products, orders, customers, and store data through its REST API.
+- [Sales Tax & VAT Landed-Cost Oracle](https://github.com/northstar-venture-studio/tax-oracle) - Hosted MCP server that estimates US sales tax and global VAT/GST and compares 2 to 6 jurisdictions, with dated sources and Ed25519-signed receipts. Endpoint: https://tax.northstarventurestudio.com/mcp
 
 
 ### Education
