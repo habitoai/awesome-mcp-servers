@@ -927,6 +927,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Mureo](https://github.com/logly/mureo) - Local-first ad operations tools for finding waste, auditing changes, and safely managing accounts.
 - [Studio MCP](https://github.com/AIOProductOS/studio-mcp) - Records scripted walkthrough videos of a web app with cursor movement and visual highlights.
+- [MentionMCP](https://mentionmcp.com) - Hosted remote MCP server for brand mention, review and competitor monitoring, lead discovery and AI visibility (GEO) across public sources. OAuth 2.1 or API key.
 
 ### Media and Audio
 
