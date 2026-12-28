@@ -886,6 +886,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [CanLII MCP](https://github.com/Vaquill-AI/canlii-mcp) - Browses Canadian court decisions and legislation metadata and retrieves citation relationships; requires a CanLII API key.
 - [Fonciq](https://github.com/fonciq-dev/fonciq-mcp) - Connecteur MCP indépendant pour consulter le Registre foncier du Québec (index des immeubles, lots, documents) depuis votre assistant IA. / Independent MCP connector for Québec land registry lookups from your AI assistant.
 - [OpenAgreements Checklist MCP](https://github.com/open-agreements/open-agreements/tree/main/packages/checklist-mcp) - Creates and updates deal checklists, validates proposed changes, and imports or renders DOCX checklist documents.
+- [SLA / ToS Red-Flag Analyzer](https://github.com/northstar-venture-studio/terms-oracle) - Hosted MCP server that scans SLAs and Terms of Service for auto-renewal, arbitration, AI-training use of content and other red flags, quoting each clause, with Ed25519-signed receipts. Endpoint: https://terms.northstarventurestudio.com/mcp
 
 ### Location Services
 
