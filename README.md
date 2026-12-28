@@ -1075,6 +1075,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Robotics
 
 - [Arduino MCP](https://github.com/vishalmysore/choturobo) - Integrates AI assistants with Arduino-based robotics boards.
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - Generates and modifies a 3D-printable robot dog for hobby servos, and finds and tests walks in MuJoCo for small legged robots from URDF or MJCF files.
 - [ROS MCP Server](https://github.com/robotmcp/ros-mcp-server) - Connects MCP clients to ROS robots to work with topics, services, actions, parameters, and sensor data.
 
 ### Search
