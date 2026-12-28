@@ -700,6 +700,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Shopify](https://github.com/GeLi2001/shopify-mcp) - MCP server for Shopify api, usable on mcp clients such as Anthropic's Claude and Cursor IDE
 - [WooCommerce MCP Server](https://github.com/techspawn/woocommerce-mcp-server) - Manages WooCommerce products, orders, customers, and store data through its REST API.
+- [Return-Policy Verifier](https://github.com/northstar-venture-studio/return-policy-oracle) - Hosted MCP server for pre-checkout return-policy checks: merchant return windows, return shipping, restocking fees and final-sale exceptions, plus return-risk ranking across 2 to 5 merchants, with Ed25519-signed receipts. Endpoint: https://returns.northstarventurestudio.com/mcp
 
 
 ### Education
