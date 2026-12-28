@@ -313,6 +313,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Odoo MCP Server](https://github.com/ivnvxd/mcp-server-odoo) - Connects AI assistants to Odoo ERP records for search, retrieval, and data management.
 
 - [kintone MCP Server (official)](https://github.com/kintone/mcp-server) - Official server for working with kintone apps and records through MCP tools.
+- [SaaS Pricing & Hidden-Tier Extractor](https://github.com/northstar-venture-studio/saas-pricing-oracle) - Hosted MCP server that extracts SaaS pricing tiers, seat and usage prices, billing cadence and hidden enterprise gates such as the SSO tax for 40 vendors, and compares 1 to 10 vendors by 12-month total cost of ownership, with sources and Ed25519-signed receipts. Endpoint: https://pricing.northstarventurestudio.com/mcp
 - [Taskade Workspace MCP](https://github.com/Taskade/mcp) - Official workspace server with tools for projects, tasks, agents, webhooks, knowledge bases, templates, and media.
 
 ### CAD and Design
@@ -1246,6 +1247,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Travel and Transportation
 
 - [FlightRadar24](https://github.com/sunsetcoder/flightradar24-mcp-server) - Model Context Protocol server for Flight Tracking
+- [Hotel Resort-Fee & Lodging-Tax Calculator](https://github.com/northstar-venture-studio/hotel-fees-oracle) - Hosted MCP server that computes the true all-in cost of a hotel stay, adding mandatory resort and destination fees and lodging taxes from official government sources, flags quotes that omit mandatory fees, and compares 2 to 5 offers by all-in cost, with Ed25519-signed receipts. Endpoint: https://hotels.northstarventurestudio.com/mcp
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill) - Hosted MCP server providing live flight prices, booking links, and airport lookup for AI agents.
 - [MAQAMI Travel](https://github.com/negm17111995/mcp-server) - Official MAQAMI MCP server for hotel and flight booking: search live rates across 3M+ hotels, then prebook and book. Hosted Streamable HTTP endpoint, no API key.
 - [NS Travel Information MCP Server](https://github.com/r-huijts/ns-mcp-server) - A Model Context Protocol (MCP) server that provides access to NS (Dutch Railways) travel information through Claude AI. This server enables Claude to fetch real-time train travel information and disruptions using the official Dutch NS API.
