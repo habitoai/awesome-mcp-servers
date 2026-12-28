@@ -1141,6 +1141,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP Audit](https://github.com/P4ST4S/mcp-audit) - Transparent stdio and HTTP proxy for MCP traffic that records signed audit logs, redacts payloads, and applies configurable tool policies and rate limits.
 - [MCP Guardian](https://github.com/eqtylab/mcp-guardian) - Manage / Proxy / Secure your MCP Servers
 - [MCP Security Auditor](https://github.com/qianniuspace/mcp-security-audit) - A powerful MCP (Model Context Protocol) Server that audits npm package dependencies for security vulnerabilities. Built with remote npm registry integration for real-time security checks.
+- [MCP Server Trust Oracle](https://github.com/northstar-venture-studio/mcp-trust-oracle) - Hosted MCP server that checks third-party MCP server identity, tools/list schema drift, permission scopes, and MCP client configs, returning Ed25519-signed ALLOW/WARN/BLOCK verdicts. Endpoint: https://mcptrust.northstarventurestudio.com/mcp
 - [Okta](https://github.com/kapilduraphe/okta-mcp-server) - Manages Okta users and groups via a Claude-integrated server
 - [OpenCTI](https://github.com/Spathodea-Network/opencti-mcp) - A Model Context Protocol (MCP) server providing standardized access to OpenCTI threat intelligence data
 - [operant-mcp](https://github.com/operantlabs/operant-mcp) - Security testing MCP server with 51 tools for penetration testing, network forensics, memory analysis, and vulnerability assessment.
