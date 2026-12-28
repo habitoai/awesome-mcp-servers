@@ -262,6 +262,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Art and Culture
 
+- [APIMaster MCP](https://github.com/apimaster-ai/apimaster-mcp) - Generate images and video clips and check render jobs by ID using hosted OAuth or local stdio.
 - [Blender](https://github.com/ahujasid/blender-mcp) - AI-powered 3D modeling and scene manipulation tool
 - [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first MCP server and CLI for planning and rendering videos from editable timeline files
 - [Placid.app](https://github.com/felores/placid-mcp-server) - Generate image and video creatives using Placid.app templates in MCP compatible hosts
