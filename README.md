@@ -1259,6 +1259,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [12306 MCP](https://github.com/Joooook/12306-mcp) - Searches and filters China Railway 12306 train ticket information, including transfer routes.
 
 - [Chelaile Transit MCP](https://github.com/PeanutSplash/chelaile-mcp) - Provides real-time Chinese bus and metro arrivals, stops, search, and route planning.
+- [Airline Baggage, Change & Cancellation Policy Checker](https://github.com/northstar-venture-studio/airlines-oracle) - Hosted MCP server that checks baggage, change and cancellation policies for 20 airlines and compares flights by true cost including baggage fees, with official sources and Ed25519-signed receipts. Endpoint: https://airlines.northstarventurestudio.com/mcp
 
 ### Version Control
 
