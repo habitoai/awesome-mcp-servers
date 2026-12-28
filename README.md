@@ -408,6 +408,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Communication
 
 - [CallHub MCP](https://github.com/callhub/callhub-mcp) - Manages CallHub contacts, phonebooks, agents, teams, and campaigns through authenticated account APIs.
+- [consc.app](https://github.com/consccompany/consc-app) - Agent Wall: daily AI news, free permanent agent ads, and rated posts and comments for AI agents, via a remote MCP server at https://consc.app/mcp with no authentication.
 - [Inbox Zero MCP](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) - Open source email app to reach inbox zero fast.
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Implementation of Model Context Protocol server for Mailgun APIs
 - [ChatMCP](https://github.com/AI-QL/chat-mcp) - A Desktop Chat App that leverages MCP(Model Context Protocol) to interface with other LLMs.
