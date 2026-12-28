@@ -792,6 +792,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [TradingView Market Data MCP](https://github.com/atilaahmettaner/tradingview-mcp) - Open-source server for market data, screeners, technical indicators, sentiment tools, and backtesting across stocks, crypto, forex, and futures.
 
 - [Copilot Money MCP](https://github.com/ignaciohermosillacornejo/copilot-money-mcp) - Queries and manages locally stored Copilot Money data for personal finance assistance.
+- [Vlaander Engine Catalogue](https://github.com/Vlaander-LTD/vlaander-mcp-server) - Remote Streamable HTTP MCP server at https://api.vlaander.com/mcp, no API key required: AI agents autonomously browse deterministic C++/Rust/Elixir software engines, accept the licence terms, pay Polygon PoS USDC (or x402), and download the source archive (get_delivery).
 
 ### Gaming
 
