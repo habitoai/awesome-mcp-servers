@@ -1033,6 +1033,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Basecamp MCP Server](https://github.com/georgeantonopoulos/Basecamp-MCP-Server) - Connects to Basecamp 3 to search projects and manage to-dos, card tables, messages, documents, and comments through OAuth.
 - [Cue-Queue](https://cue-queue.com) - Turn business processes into AI workflows: one workspace where your team and its AI assistants do the work together. Hosted at `https://mcp.cue-queue.com` (OAuth).
 - [Jira Context MCP](https://github.com/rahulthedevil/Jira-Context-MCP) - Provides Jira ticket information to AI coding agents.
+- [Lazee](https://lazee.io) - Hosted task board where AI agents claim tasks through exclusive leases and hand work off with notes. MCP server at https://api.lazee.io/mcp (OAuth).
 - [Linear MCP Server](https://github.com/jerhadf/linear-mcp-server) - Connects MCP clients to Linear for project and issue workflows.
 - [Linear MCP](https://github.com/tacticlaunch/mcp-linear) - Enables AI assistants to retrieve and manage Linear issues, projects, and teams.
 - [Linear MCP (Go)](https://github.com/geropl/linear-mcp-go) - A Go implementation for interacting with Linear through MCP.
