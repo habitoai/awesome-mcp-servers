@@ -856,6 +856,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Basic Memory is a knowledge management system that allows you to build a persistent semantic graph from conversations with AI assistants. All knowledge is stored in standard Markdown files on your computer, giving you full control and ownership of your data. Integrates directly with Obsidan.md
 - [Goal Story](https://github.com/hichana/goalstory-mcp) - Manages aspirations through narrative-driven goal setting, powered by conversational AI for personalized motivation and progress tracking
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted, append-only knowledge store with MCP search and retrieval through scoped, expiring grants.
+- [Kylrix](https://github.com/Kylrix/kylrix) - Local-first workspace and MCP server for persistent agent memory (ideas, goals, agent sessions) and an encrypted secret vault; hosted and self-hostable.
 - [Mindmap MCP](https://github.com/YuChenSSR/mindmap-mcp-server) - mindmap, mcp server, artifact
 - [Neither](https://github.com/stonianua/neither-mcp) - Hosted company/project context via local stdio MCP for Cursor and Claude Desktop (Node 20+); selected notes/docs with source-backed retrieve. [Homepage](https://www.neither.online/start/?product=dev)
 - [Notion](https://github.com/v-3/notion-server) - Seamlessly integrates language models with Notion workspaces for searching, creating, updating, and managing pages and databases
@@ -937,7 +938,6 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Imagician](https://github.com/flowy11/imagician) - Edits local images with resizing, cropping, format conversion, compression, rotation, flipping, metadata inspection, and batch resizing.
 - [Klaket](https://github.com/huseyinstif/klaket) - Turns video files or URLs into timestamped, structured data for LLM workflows.
 - [Kokoro TTS MCP Server](https://github.com/mberg/kokoro-tts-mcp) - Generates MP3 speech using the Kokoro text-to-speech model.
-- [Kylrix](https://github.com/Kylrix/kylrix) - Local-first workspace and MCP server for persistent agent memory (ideas, goals, agent sessions) and an encrypted secret vault; hosted and self-hostable.
 - [Oh My Cassette](https://github.com/Cassette-Editor/oh-my-cassette) - MCP-assisted video editing for turning raw clips into a finished cut.
 - [Sayglyph](https://github.com/DamienDrash/sayglyph) - Local dictation tools from the Sayglyph app: transcribes audio files with Whisper, cleans up text with a local LLM, and manages dictionary and snippets; offline, with no microphone or typing tools.
 - [Slideshot](https://github.com/06ketan/slideshot) - Converts HTML slides and carousels into PNG, WebP, PDF, or PPTX.
