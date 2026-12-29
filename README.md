@@ -387,6 +387,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Backblaze B2 MCP](https://github.com/backblaze-labs/b2-mcp) - Manages B2 buckets, application keys, object storage, and S3-compatible transfers, with storage and egress analytics.
 - [Cloudinary](https://github.com/felores/cloudinary-mcp-server) - MCP (Model Context Protocol) server for uploading media to Cloudinary using Claude Desktop
 - [Google Cloud Storage MCP Server](https://github.com/googleapis/gcloud-mcp/tree/main/packages/storage-mcp) - Manages Google Cloud Storage buckets and objects through MCP.
+- [Link in Seconds](https://linkinseconds.com/docs/mcp) - Publishes files and albums as browser links and reads their view analytics.
 - [Nextcloud MCP Server](https://github.com/cbcoutinho/nextcloud-mcp-server) - Connects MCP clients to Nextcloud apps including files, calendar, contacts, mail, notes, and Talk.
 - [Synology MCP Server](https://github.com/atom2ueki/mcp-server-synology) - Manages Synology NAS files, downloads, and system information through MCP.
 - [AWS S3 Tables MCP Server](https://github.com/awslabs/mcp/tree/main/src/s3-tables-mcp-server) - Works with S3 table buckets, namespaces, and tables, including Athena-backed queries; write access is opt-in.
