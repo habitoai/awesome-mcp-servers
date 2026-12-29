@@ -964,6 +964,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [ax](https://github.com/Necmttn/ax) - Local-first telemetry and memory MCP server for AI coding agents, exposing recall, session drill-down, cost analytics, skill and hook usage, dispatches, and workflow evidence
 - [Edge Delta MCP](https://github.com/edgedelta/edgedelta-mcp-server) - Queries observability logs, metrics, traces, and dashboards and manages pipeline configuration, deployment, and live captures.
+- [Evidova](https://evidova.com/docs/mcp) - Reads quality scores, failed rules and the conversations behind them for live AI agents through a hosted server with OAuth. Workspaces by invitation.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - Provides programmatic access to Grafana dashboards, data sources, and alerting features via the Model Context Protocol
 - [Inspektor Gadget MCP](https://github.com/inspektor-gadget/ig-mcp-server) - Exposes eBPF-powered diagnostic tools for inspecting containers and Kubernetes workloads.
 - [Logfire Telemetry Analyzer](https://github.com/pydantic/logfire-mcp) - The Logfire MCP Server is here! :tada:
