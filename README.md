@@ -287,6 +287,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Browserbase MCP Server](https://github.com/browserbase/mcp-server-browserbase) - Allow LLMs to control a browser with Browserbase and Stagehand
 - [Firecrawl](https://github.com/mendableai/firecrawl-mcp-server) - Official Firecrawl MCP Server - Adds powerful web scraping to Cursor, Claude and any other LLM clients.
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Provides web scraping capabilities for AI assistants, bypassing anti-scraping measures and geo-restrictions
+- [PageFacet](https://github.com/pagefacet/pagefacet-mcp) - Official stdio CLI and hosted Streamable HTTP MCP server for screenshots, clean Markdown, ComputedDesign tokens, and DNS/TLS site checks with per-request USD budget caps.
 - [Apify RAG Web Browser Server](https://github.com/apify/mcp-server-rag-web-browser) - A MCP Server for the RAG Web Browser Actor
 - [Browser-Use MCP Server](https://github.com/co-browser/browser-use-mcp-server) - Browse the web, directly from Cursor etc.
 - [BrowserControl](https://github.com/eyalzh/browser-control-mcp) - An MCP server paired with a browser extension that enables LLM clients to control the user's browser.
