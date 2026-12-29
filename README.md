@@ -777,6 +777,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [WhaleTracker MCP](https://github.com/kukapay/whale-tracker-mcp) - A mcp server for tracking cryptocurrency whale transactions.
 - [Yahoo Finance MCP](https://github.com/narumiruna/yfinance-mcp) - Fetches stock data, news, and financial information via a Yahoo Finance API server
 - [ZBD](https://github.com/zebedeeio/zbd-mcp-server) - Enables Bitcoin Lightning payments within large language models
+- [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/api-docs) - Free hosted read-only MCP server and REST API tracking official public status feeds for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS); no API key required.
 - [FinanceKit](https://github.com/vdalhambra/financekit-mcp) - Financial market MCP server for stock and crypto data, technical analysis, and portfolio insights.
 - [OptionsAhoy](https://github.com/AlvisoOculus/optionsahoy-mcp) - Equity compensation calculations for ISO/AMT, NSO, RSU, QSBS, hedging, and sell planning.
 - [Ulule](https://developers.ulule.com/docs/mcp) - OAuth 2.1 MCP server for crowdfunding workflows: create or update proposals, edit project titles and descriptions, and draft news updates.
