@@ -1098,6 +1098,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [LocalRAG](https://github.com/nkapila6/mcp-local-rag) - "primitive" RAG-like web search model context protocol (MCP) server that runs locally. ✨ no APIs ✨
 - [newsmcp](https://github.com/pranciskus/newsmcp) - Real-time world news for AI agents — events clustered from hundreds of sources, classified by 12 topics and 30+ geographic regions, ranked by importance. Free, no API key required.
 - [NYTimes Article Search Server](https://github.com/angheljf/nyt) - Searches New York Times articles from the past 30 days using keywords, returning titles, abstracts, URLs, dates, and authors
+- [Remote First Jobs](https://remotefirstjobs.com/mcp) - Searches remote jobs by role, country and salary over local stdio without an API key. Listings appear in the API after 24 hours.
 - [Scholarly](https://github.com/adityak74/mcp-scholarly) - A MCP server to search for accurate academic articles.
 - [SearXNG MCP](https://github.com/ihor-sokoliuk/mcp-searxng) - Provides web search functionality via the SearXNG API using the Model Context Protocol
 - [SearxNG MCP Server](https://github.com/SecretiveShell/MCP-searxng) - MCP server for connecting agentic systems to search systems via searXNG
