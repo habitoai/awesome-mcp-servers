@@ -1017,6 +1017,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 ### Open Data
 
 - [Israel Statistics MCP](https://github.com/reuvenaor/israel-statistics-mcp) - Queries Israeli Central Bureau of Statistics price indices, historical time series, index categories, and price-linkage calculations.
+- [KontragentPro MCP](https://github.com/kontragentpro/kontragentpro-mcp) - Looks up Russian companies by tax ID or name in open state registers: registration status, financial statements, insolvency, enforcement proceedings, public contracts, and sanctions lists.
 - [KRS Poland MCP](https://github.com/pkolawa/krs-poland-mcp-server) - Retrieves current and historical entity records from Poland's National Court Register using a KRS number.
 - [MCP Brasil](https://github.com/Mcp-Brasil/mcp-brasil) - Connects to 70 Brazilian public-data sources covering government, finance, law, elections, health, education, and more.
 - [data.gouv.fr MCP Server](https://github.com/datagouv/datagouv-mcp) - Official server for searching and exploring datasets on France's national open-data platform.
