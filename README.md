@@ -183,7 +183,6 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [MCP CLI](https://github.com/chrishayuk/mcp-cli) - A command-line interface for interacting with Model Context Provider servers, enabling LLM communication and tool usage
 - [MCP Client](https://github.com/rakesh-eltropy/mcp-client) - A REST API and CLI client for interacting with Model Context Protocol (MCP) servers, leveraging LangChain and various LLMs
 - [MCP Connect](https://github.com/EvalsOne/mcp-connect) - Enables cloud-based AI services to access local Stdio based MCP servers via HTTP requests
-- [MCP Connect](https://github.com/EvalsOne/MCP-Connect) - Enables cloud-based AI services to access local Stdio based MCP servers via HTTP requests
 - [MCP Get](https://github.com/michaellatman/mcp-get) - Installs, manages, and updates Model Context Protocol (MCP) servers connecting LLMs to various data sources
 - [MCP Go](https://github.com/mark3labs/mcp-go) - A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
 - [MCP-AOAI Web Browser](https://github.com/kimtth/mcp-aoai-web-browsing) - A minimal Model Context Protocol 🖥️ server/client🧑‍💻with Azure OpenAI and 🌐 web browser control via Playwright.
@@ -200,7 +199,6 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [OneNote](https://github.com/rajvirtual/MCP-Servers/tree/master/onenote) - A Model Context Protocol (MCP) server that provides AI assistants with access to Microsoft OneNote. This server enables AI models to read from and write to OneNote notebooks, sections, and pages.
 - [OpenAI MCP Assistant](https://github.com/andybrandt/mcp-simple-openai-assistant) - MCP server that gives Claude ability to use OpenAI's GPTs assistants
 - [OpenAI WebSearch MCP](https://github.com/ConechoAI/openai-websearch-mcp) - openai websearch tool as mcp server
-- [OpenAI WebSearch Tool](https://github.com/ConechoAI/openai-websearch-mcp/) - openai websearch tool as mcp server
 - [OpenAPI AnyApi](https://github.com/baryhuang/mcp-server-any-openapi) - Enables natural language API calls via semantic search of remote OpenAPI specifications
 - [OpenAPI Explorer](https://github.com/snaggle-ai/openapi-mcp-server) - Allow AI to wade through complex OpenAPIs using Simple Language
 - [OpenAPI MCP Bridge](https://github.com/gabfr/waha-api-mcp-server) - Allow AI to wade through complex OpenAPIs using Simple Language
