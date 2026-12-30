@@ -1106,7 +1106,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Tavily MCP Server](https://github.com/kshern/mcp-tavily.git) - Provides advanced search and content extraction via the Tavily API, using the Model Context Protocol (MCP)
 - [Tavily search](https://github.com/RamXX/mcp-tavily) - An MCP server for Tavily's search API
 - [Tavily Search Server](https://github.com/Tomatio13/mcp-server-tavily) - Provides AI-powered search results, including text, URIs, and titles, via the Tavily API
-- The [Jobs API](https://github.com/thejobsapi/mcp-server) - Search job postings by title, city and remote status with a daily US sample that requires no key.
+- [thejobsapi/mcp-server](https://github.com/thejobsapi/mcp-server) - Search job postings by title, city and remote status with The [Jobs API](https://thejobsapi.com). The daily US sample needs no key.
 - [Trieve MCP Server](https://github.com/devflowinc/trieve/tree/main/clients/mcp-server) - All-in-one infrastructure for search, recommendations, RAG, and analytics offered via API
 - [Typesense](https://github.com/suhail-ak-s/mcp-typesense-server) - Provides AI models with access to Typesense search capabilities for data discovery, search, and analysis
 - [Unsplash Image Server](https://github.com/hellokaton/unsplash-mcp-server) - 🔎 A MCP server for Unsplash image search.
