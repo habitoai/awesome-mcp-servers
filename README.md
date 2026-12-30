@@ -735,6 +735,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Finance
 
+- [AceChange Agent API](https://www.acechange.io/ai-agents/) - Hosted remote MCP server for crypto swaps, payouts, invoices and payment links for AI agents; non-custodial, the agent signs every transfer.
 - [Bankless Onchain](https://github.com/bankless/onchain-mcp) - Bringing the bankless onchain API to MCP
 - [Eulerpool](https://eulerpool.com/financial-data-api/mcp) - Hosted MCP server for institutional-grade financial data: stocks, ETFs, funds, crypto, forex, bonds, and macro (FRED/ECB/IMF/World Bank) via 157+ tools covering fundamentals, analyst estimates, ownership, insider & US-congress trades, and screeners. Free tier.
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - An MCP server for interacting with the Financial Datasets stock market API.
