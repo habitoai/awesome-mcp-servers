@@ -1071,6 +1071,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [OpenPitch](https://github.com/Avierovich/openpitch) - Read-only, source-backed intelligence on AI startups, companies, and industry events.
 - [Scholar RAG MCP](https://github.com/notwhiteblank/scholar-rag-mcp) - Builds a searchable academic-paper knowledge base from local PDFs.
 - [TechTrend MCP](https://github.com/salwks/mcp-techTrend) - Collects academic, code, and medical-device regulatory trends from multiple sources.
+- [Telegraph](https://github.com/telegraphprotocol/telegraph-mcp) - Open marketplace of specialist intelligence for AI agents through one MCP integration. Telegraph selects providers ranked by independently measured task performance and combines specialists to fulfil objectives, returning provider attribution, costs and fulfilment gaps. Discovery tools are free; intelligence requests are paid per request through an Anjoman account. Currently on public testnet.
 
 ### Robotics
 
