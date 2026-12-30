@@ -793,6 +793,8 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [Copilot Money MCP](https://github.com/ignaciohermosillacornejo/copilot-money-mcp) - Queries and manages locally stored Copilot Money data for personal finance assistance.
 
+- [AI K-Stock Data (aikstockdata)](https://github.com/na77tech-creator/aikstockdata) - Free, keyless Korean stock data MCP server (remote Streamable HTTP, 12 read-only tools): T+1 confirmed closing prices for KOSPI, KOSDAQ and KONEX, DART filing receipt times with market session, and earnings. No sign-up or API key; not real-time, ETFs not covered.
+
 ### Gaming
 
 <img src="https://user-images.githubusercontent.com/74038190/216644497-1951db19-8f3d-4e44-ac08-8e9d7e0d94a7.gif" width="400">
