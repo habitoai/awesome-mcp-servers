@@ -678,6 +678,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [EvalView](https://github.com/hidai25/eval-view) - Snapshot-tests AI agent behavior and detects regressions between runs.
 - [GodotLens MCP](https://github.com/pzalutski-pixel/godotlens-mcp) - Queries Godot project symbols, signatures, references, and scene wiring.
 - [LynxMCP](https://github.com/lorenzo-cambiaghi/LynxMCP) - Answers local code relationship questions such as call sites and change impact.
+- [Zipline](https://zipline.fast/docs/mcp) - Remote MCP server for finding failed GitHub Actions runs on Zipline, reading job logs, and rerunning jobs or cancelling runs.
 
 ### Diagramming and Visualization
 
