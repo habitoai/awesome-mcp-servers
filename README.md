@@ -1123,6 +1123,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Agent Search MCP](https://github.com/lennney/agent-search-mcp) - Performs free-first English and Chinese web search with inspectable multi-source evidence.
 - [Driflyte MCP Server](https://github.com/serkan-ozal/driflyte-mcp-server) - Retrieves topic-specific knowledge from recursively crawled and indexed web pages.
 - [Gopher and Gemini MCP](https://github.com/cameronrye/gopher-mcp) - Browses resources on the Gopher and Gemini protocols.
+- [Picked Fairly](https://pickedfairly.com/for-ai-agents) - Search a global directory of companies and software by keyword, category and country, and submit a business listing for free. Remote Streamable HTTP at `https://pickedfairly.com/mcp`, no API key.
 - [pdfmux](https://github.com/NameetP/pdfmux) - Extracts PDF content and flags pages that could not be read reliably.
 
 ### Security
