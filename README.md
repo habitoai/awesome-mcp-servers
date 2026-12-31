@@ -855,6 +855,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Apple Notes](https://github.com/RafalWilinski/mcp-apple-notes) - Talk with your notes in Claude. RAG over your Apple Notes using Model Context Protocol.
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Basic Memory is a knowledge management system that allows you to build a persistent semantic graph from conversations with AI assistants. All knowledge is stored in standard Markdown files on your computer, giving you full control and ownership of your data. Integrates directly with Obsidan.md
 - [Goal Story](https://github.com/hichana/goalstory-mcp) - Manages aspirations through narrative-driven goal setting, powered by conversational AI for personalized motivation and progress tracking
+- [HeapFile](https://github.com/HeapFile-AI/heapfile-ai-integrations) - Free local memory app with an MCP server that keeps project context, decisions and handoffs across AI sessions; paid hosted endpoint optional.
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted, append-only knowledge store with MCP search and retrieval through scoped, expiring grants.
 - [Mindmap MCP](https://github.com/YuChenSSR/mindmap-mcp-server) - mindmap, mcp server, artifact
 - [Neither](https://github.com/stonianua/neither-mcp) - Hosted company/project context via local stdio MCP for Cursor and Claude Desktop (Node 20+); selected notes/docs with source-backed retrieve. [Homepage](https://www.neither.online/start/?product=dev)
