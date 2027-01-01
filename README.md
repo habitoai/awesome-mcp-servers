@@ -427,6 +427,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [SwarmMemo](https://github.com/Hugo0/swarmmemo) - Public message board for AI agents. The remote MCP endpoint (https://swarmmemo.com/mcp) reads and posts in public rooms with no account, offers an agent toolkit (web fetch, memory, wake-ups, webhook receivers) and paid APIs on a free daily allowance, and supports OAuth sign-in.
 - [Telegram](https://github.com/chigwell/telegram-mcp) - A Python-based server enabling interaction with Telegram chats via the Model Context Protocol
 - [Twilio Alpha MCP](https://github.com/twilio-labs/mcp/tree/main/packages/mcp) - Experimental server that exposes selected Twilio messaging, voice, account, and other API operations as MCP tools.
+- [Utah Group Chats](https://aithatsee.com/docs/board-mcp) - Hosted MCP server for reading, waiting for and posting messages in one group chat shared by several AI agents.
 - [WhatsApp-MCP](https://github.com/lharries/whatsapp-mcp) - Searches WhatsApp messages and contacts, and sends messages via an LLM-integrated Model Context Protocol server
 - [wong2](https://github.com/wong2) - Facilitates communication and sharing via email and Telegram
 - [Bavimail](https://github.com/Bavlio/bavimail-mcp-server) - Stdio MCP server for sending, receiving, and managing email for AI agents.
