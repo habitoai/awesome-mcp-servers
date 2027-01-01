@@ -284,6 +284,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Browser Automation
 
+- [Black Label Browser](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/black-label-browser) - Runs web tasks in a hidden Chromium or WebKit on macOS, with its own profile, mouse and keyboard
 - [Browserbase MCP Server](https://github.com/browserbase/mcp-server-browserbase) - Allow LLMs to control a browser with Browserbase and Stagehand
 - [Firecrawl](https://github.com/mendableai/firecrawl-mcp-server) - Official Firecrawl MCP Server - Adds powerful web scraping to Cursor, Claude and any other LLM clients.
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Provides web scraping capabilities for AI assistants, bypassing anti-scraping measures and geo-restrictions
@@ -905,6 +906,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 ### Marketing
 
+- [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp) - Checks a public page, its robots.txt and its sitemap for crawl and indexing problems; hosted, read-only, no key.
 - [Get MCP Ads — Google Ads](https://github.com/get-mcp-ads/google-ads-mcp-server) - Query Google Ads performance, Shopping and Performance Max reports, with optional preview-first campaign writes.
 - [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server for querying advertising, web analytics and CRM data connected to an Improvado account.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to run audits, keyword research, meta tag optimization, schema markup, and paid-ad management.
