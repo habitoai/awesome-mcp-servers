@@ -314,6 +314,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 
 - [kintone MCP Server (official)](https://github.com/kintone/mcp-server) - Official server for working with kintone apps and records through MCP tools.
 - [Taskade Workspace MCP](https://github.com/Taskade/mcp) - Official workspace server with tools for projects, tasks, agents, webhooks, knowledge bases, templates, and media.
+- [iShine B2B MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) - Hosted Streamable HTTP MCP server with B2B sourcing data for home-use IPL and LED light-therapy devices: 10 keyless read-only tools, 2 keyless tools that forward buyer contact details to the vendor with explicit consent, and 2 tools that need a vendor-issued key.
 
 ### CAD and Design
 
