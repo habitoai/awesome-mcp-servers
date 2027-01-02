@@ -330,6 +330,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Figwright](https://github.com/awdr74100/figwright) - Provides two-way Figma integration through an MCP server and companion plugin.
 - [Mint MCP Server](https://mcp.mint.gg/) - Hosted Streamable HTTP server that generates and revises 3D models from text or reference images as GLB; requires a Mint account and uses paid Mint Credits.
 - [Mockit MCP](https://github.com/karyaboyraz/mockit-mcp) - Creates iOS interface mockups from prompts using a Playwright-based renderer.
+- [NX-Agent-Kit](https://github.com/wzsgdb-gth/NX-Agent-Kit) - Builds native Siemens NX parts on Windows and checks bore positions after reopening PRT files.
 
 ### Chemistry
 
