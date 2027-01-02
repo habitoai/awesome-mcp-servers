@@ -1025,6 +1025,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Colombian Legislation MCP](https://github.com/Angelthebestone/Normativa-colombiana-MCP) - Searches Colombian legislation and case law across official sources.
 - [U.S. Government Open Data MCP](https://github.com/lzinga/us-gov-open-data-mcp) - Queries 40+ U.S. government and international data APIs across economic, legislative, health, environmental, and spending domains with 300+ tools.
 - [Luxembourg MCP](https://github.com/amirdaraee/luxembourg-mcp) - Provides MCP access to Luxembourg public datasets from government data systems.
+- [Public Data Desk](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp) - Local MCP server for searching US federal contract opportunities, grants, awards, and CMS NPI healthcare providers. The federal and provider searches are free and need no account; optional paid tools use the user's own Apify account and are billed by Apify per result.
 
 ### Project Management
 
